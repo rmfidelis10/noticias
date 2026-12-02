@@ -40,31 +40,313 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 02/12/2026, 11:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 02/12/2026, 14:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (6)</button><button data-t="Varejo" onclick="tema(this)">Varejo (9)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (69)</button><button data-t="Outros" onclick="tema(this)">Outros (37)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (8)</button><button data-t="Varejo" onclick="tema(this)">Varejo (8)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (2)</button><button data-t="Economia" onclick="tema(this)">Economia (72)</button><button data-t="Outros" onclick="tema(this)">Outros (33)</button></div>
     <div id="ct"></div>
   </div>
   
-  <article class="card" data-t="Economia" data-b="pib no vermelho testa a tolerância de lula à desaceleração da economia neofeed ">
-    <small>NeoFeed · 02/12/2026, 10:55</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUpsZXo1aThCTG05YU50c3ZXWFUtbld6WmJuM0VQS09BaUNlZFhmQWo4V2NNSVkyblQxakFDaVVZSC1URXI0bUVYU3dsckFDUTF1MmltNXdmQVN2LTBfWFFoS24xWHllY0JfeUlvMXhuclNzcXcxS3puUUFVY2tWdzF5NXp0bkdyRjQwaWxLRDlPTVlwQmRvUTJWRkhBR3p0bW45VlhR?oc=5" target="_blank" rel="noopener">PIB no vermelho testa a tolerância de Lula à desaceleração da economia</a></h2>
+  <article class="card" data-t="Outros" data-b="governo ainda avalia envio de novo pacote fiscal neste ano, diz paulo pimenta times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 02/12/2026, 13:53</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkpYLTIxLTJSVXpsdXpXZG9ILTE0alk1a2NtMFVfM3c2U2Q2V2pwRGlNWlRiV2ZWbTNnN28wTXhvYXVwVG1ObjRDZkVlaDB1NFB6ZFRaNXJ5RjJpcVM5dXdUZkZYaENDQS1naDM2NS0yM2NsWWp4RFplVkw3a0Exak41QlUxcm1MOWM4VFdIWE81bFNJUmVKNmh3SlVFX2F0OEQxM2RlU3lZUDV0dEgySUN3cw?oc=5" target="_blank" rel="noopener">Governo ainda avalia envio de novo pacote fiscal neste ano, diz Paulo Pimenta</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Power BI|Varejo" data-b="ia já é usada por 53% dos supermercados no marketing, mas adoção depende do porte da empresa sb24horas ">
+    <small>SB24HORAS · 02/12/2026, 13:50</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lWU3VfZlBaN0JGcmZ5eEVDSFJtUk9seDNjTTdtS29SSFdlSmZXRTM5NzcxX1dKUUhrOXFxWUR5NUdlajFVU2lsRkt0WVVlSmVTYTdfbk9lZFJINGR0TWJpdEVCTmhDQjVMSGJkamxsaWZEVU9sblhXUncyd2N5WlZSQVNyQzBlZnNvWkt0T2FGWFVrLVI5eDZBSk4zeFhaS2k5NGVkbjk3amdlUmtmYnEtRnZnTFE?oc=5" target="_blank" rel="noopener">IA já é usada por 53% dos supermercados no marketing, mas adoção depende do porte da empresa</a></h2>
+    
+    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil tem queda de 0,4% no terceiro trimestre icl notícias ">
+    <small>ICL Notícias · 02/12/2026, 13:44</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE13WTVjREVfLTVoZkJ3VEZxZlRtOEdqM0hQc1d3eXJuWVVWUmhKalN0WWZLU1hOMTJPV1BsdG5aREVOZWxONi1IWHdCd1Q2R080YUhxSzdhRFlORWk4blVBZHg3TUNTcDJXa3IyeA?oc=5" target="_blank" rel="noopener">PIB do Brasil tem queda de 0,4% no terceiro trimestre</a></h2>
     
     <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="maílson da nóbrega defende ajuste fiscal de até r$ 350 bilhões - times brasil | cnbc times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 02/12/2026, 13:35</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3dHbE9kVnZ1RG5BMkJUdnZtV2R2QXpGd09SSmhrcmlsYnVVaXpuNzN2dFVEVmh6enJiS1lLeXlrZzlXYm5WTDA4NERKczdtNUdxM2dzdVNaYXFUQWlHbkw5MWw3Q25PXzVuYTV2Q2plbG0td3E1T202dmlsMzctT0xma2dMWXhORE9mUk5uR0RWSTJCMjhsaXdIVFJMSDZkTUlQU3QwZzBNU3Z4cUM4WHZQX3JySGM?oc=5" target="_blank" rel="noopener">Maílson da Nóbrega defende ajuste fiscal de até R$ 350 bilhões - Times Brasil | CNBC</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil cresce 1,9% no ano, mas economia encolhe no terceiro trimestre agora floripa ">
+    <small>Agora Floripa · 02/12/2026, 13:30</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVdpNVl5bVVrRXV3RDNDalNDUnI3SXNKV1R0cDV5VnZNOTIzMVprWDdkRDVOWUVTZG9lRnVmUG12alA4aU92LTMtb3RHNWhNSFlCQXFnUVdTRC1rM2FhbjR3MXphbEpxZG9tVFlVczNOUGNTOVRDV0dSVjNJU1hLaWgwSWgzNnFVOU13aV9CVjlrQkpabHh3V0c0RFROa1loMmVvdw?oc=5" target="_blank" rel="noopener">PIB do Brasil cresce 1,9% no ano, mas economia encolhe no terceiro trimestre</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="wolney queiroz diz que governo alertou fundos sobre banco master agência brasil ">
+    <small>Agência Brasil · 02/12/2026, 13:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2RYZUItQkc5SlJiQXAzbEJUOF9DaS05a2R6OHdBQnI3Mk9lazkxejBaNFNlcmc1QUxoeWh3LXhFV0ZSRTVOTHAtYzlHcUZwb2tqRi1EakR3VGZDbFI4RXFSUXF3ekZGZ3RUTDRhVHlySTczMFJaMkE1amU4LU9PcGxtNWpTYktJME9ZZFlqRHlBUXNJTzdhWGhkUlhRd0ZNRFYtRkppTUl1dXNWbDRrQlg3aC1DOFpYM2xhdWtTZw?oc=5" target="_blank" rel="noopener">Wolney Queiroz diz que governo alertou fundos sobre Banco Master</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre e registra primeira queda em cinco anos meon ">
+    <small>MEON · 02/12/2026, 13:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2VEOV9vVVVSOHdjcEh5YjlncE0zSjJZWmpneEVZbWF1d0REbnd2QUFab2NpdUVGbDFqcllUd0wyeGhBQVd3SUYyR0dybko4UHU1LUc5NC12cWNJcF9SRFRzUzcteXdKZkJNZDFfc1hxYjFvckYzNE9KdW5KSmpYaUg5Q2hZaTRkOVlUcUFNY3V3SV84cWJGVDZrZHdDSzd3Qk1TYVJ3amhGWEpLS2JjSFY0Wkgxb3VoSjlOMzUySjhzVmgxb3hzSkZDenlDU1VzSEdR?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre e registra primeira queda em cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Power BI" data-b="excel ganha 11 funções para simplificar dados, relatórios no copilot e integração com power bi tudocelular.com ">
+    <small>TudoCelular.com · 02/12/2026, 13:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5fbFZZeUxYaEZ5WWNEME5pNnJYU3VlZnFOUXVjVnNZQ2VkX2dvd0pRM3R5aHhiZThpdjRvMjFhTHVVNzk2UHByUnhEUXVXVEFIWURmSjVuS0RLLXFwS3ZfR2wwVjJxSDBpbURTWDh1UDc5a3hZS3RIbHk0eWdweHZsYzVMNl9rSTM5b3dvaFQyYWxDS3ZEM1J0SzMtOG1hWlNFa1VsM29YdEVHcmc?oc=5" target="_blank" rel="noopener">Excel ganha 11 funções para simplificar dados, relatórios no Copilot e integração com Power BI</a></h2>
+    
+    <div class="tg"><span>Power BI</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="ibge revisa o crescimento do pib em 2025 de 2,3% para 2,5% cartacapital ">
+    <small>CartaCapital · 02/12/2026, 12:59</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnhWekxoOWxZaU9hTzZfemJqUjJNYUFJOUZXR0lPUFhuTUdmdEx3MEZYV2VCZmo5WDFjaF9SWFFreHFRRmVhZlViQi1QdVh4LV9OeWZkZFpuYnh3NXhpSndpNkQtVmZod1kyaDBTeHQ5djJCUWZIWC1NaTQwM2M5OG96cS1xSlJLOVEtbWNQdWUtQng4MDY3OEdwcXI?oc=5" target="_blank" rel="noopener">IBGE revisa o crescimento do PIB em 2025 de 2,3% para 2,5%</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="após recuo do pib, durigan diz que vai trabalhar para reduzir juros cnn brasil ">
+    <small>CNN Brasil · 02/12/2026, 12:52</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2owWUhJU0h5b21CQmlmQk1SNjJrZnIwbzhmLUNhV0EwYVRGSHFBSXd0M2ZPV25oSXZaTWJMT0hhalQ5RklMODlicmJodzJOZ0tBTGRsNHBfVmNUZXo2QWlnTEFOenhZM1A1UmYtUEtIajdEemY0QWdUR1k3cXlaWEtPMHN3RlNaUFRGbW9VR2tseVZIZzdWSF9MQTBUNGZTR180eGlwa1Q4aGttQjUwTUo5VlB3RndkM3Yzc1Q1UkozWkU?oc=5" target="_blank" rel="noopener">Após recuo do PIB, Durigan diz que vai trabalhar para reduzir juros</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="the economist: o novo ‘homem do dinheiro’ de lula precisa resgatar o brasil da beira do abismo estadão ">
+    <small>Estadão · 02/12/2026, 12:47</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmlhYVBJSGdyNWIwaFZYcnV2WHgwS0xPYU5rZGpyb1dkeWpsWFlRVGRtaF9tVjVJZVdmVTM1OHpUUkNyMmVqUGxDb1ZHZnJjWmR4a2pvcHNFNTUwWFgwRkJXd3Nsajdqc2VKX2sxZ19EcDR2YnVLSlM5NFFpZ3VQcC1tV1VocHZyckY3cHh1ZVh4MHF0V3fSAZsBQVVfeXFMUHRqTzFycy1DUFZFaDY0OTBrTE5rV1YxSVF0Qm94Yk94Nkk4d0Y5aDJGR3JvOUhXNDk3TENvcUR5ek1GWEZKNkRTREIxUll5ZVZhSmpfb1JFOWc5NWpBczFNaGFlOTRSd09VdkdvU05DZHdjN2NBZTFUTkZhbEx1Nm0zODRsdlRiUTl6aVlIZV9sV1NQWlhvYnNyVGc?oc=5" target="_blank" rel="noopener">The Economist: O novo ‘homem do dinheiro’ de Lula precisa resgatar o Brasil da beira do abismo</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="corrida dos pibs: brasil voltará ao posto de 10ª maior economia em 2026, diz fmi o globo ">
+    <small>O GLOBO · 02/12/2026, 12:44</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2laNHVuSmc2cnJOeHhfcjh5bDhsakplSTVEdTBmU2k5dXd3YnpKZzIwXzV4MUxIek94QVVqdi1TVUJfSTM2WC1pUG1jSnRJRTFfZlRjYTJIb29Remp3NGFiRll1VVNvcld4LWRaWUlxeGxRNXdScnhZcEtVUUtETWhDci10eTRJeTZLQ0dxUDlHXzlzZmFqLW1aTkdLa1NseE51eDVza3ktdVpKYXdjY0h3dUVzaXhoeHdJd1hwU2drMmxCRzRGMTJCNFVpMjBEYWhhT3Bka2cwc3pkRGpjUXhYa9IB8gFBVV95cUxONE9wTUNoM0JTNncyU2RVbWhIT0QwNXJSLXpMdWlxem9VMFF4aEhheGFiazZMa2JyRTFVckxkS0U3RmRFWUcyRHExMVd3blI1eU1SNmw5Z1Q5QjZDVUwtX3haQjVYNWZxbWkwTHRNQmZKQlJmX3MyU1NwZ1l1Z2NLRjBra2Vld1ZUb2VyMzFLQjRIeUJRM3FoVWtkOW1xMzUyeWtKM290V2FlZlNpLUpVTk1TbWFQcGpGTWFtR3NTalQ0Q1FJT3lubVBOOGY3Q0FHLTR2blNsLVc3bVlTTnJPQ2xGRll3UTFpTi04WHlNVVYzUQ?oc=5" target="_blank" rel="noopener">Corrida dos PIBs: Brasil voltará ao posto de 10ª maior economia em 2026, diz FMI</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="previdência terá ajustes, mas sem mudança na idade mínima, diz wolney agência brasil ">
+    <small>Agência Brasil · 02/12/2026, 12:38</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX00tS2FIRkx6NTF1M05OZXktSVNPSkxGVDNyaExpTXBzcUkya0xmYVZkQ2dXa0dJM3BZVVFqM2F1d3djQnRuS2hrSG9aLWJqaVl4bUdCUjJoRnNySEpJU21Sc2U1YUJpcTJ5MGY1ZTF5WHBhUXNZRldoTlp1Y0l0dGt0QUZBMzNNNmlvN1ZoUTNvM2Z4MDYtUnZ1bUh1Sm55SFUxNmI3NlR3Y2l3VURPbXNadzhrTGlsd1NTWTc4VDNuSFE?oc=5" target="_blank" rel="noopener">Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="a economia brasileira em uma encruzilhada: o caminho para uma retomada mais rápida valor econômico ">
+    <small>Valor Econômico · 02/12/2026, 12:36</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOFVuMzV4Q0ltU1V3X0dXS3pfdUpCdlNkQTRscVBvdkN5SnppUHUyb3lya25sZ1lUSWxCLWgxcV9TaTR0NWl3b1NSVmcxbWtnTExNMHB6cVRXN2pjQ2dSNlE5YXJncl9lU2NKU3pZOGlPaDlmVjl0T3laTWliaVdtRWtMSkxOQURia3NUNHJYUHgxR2pEMTFIVDZOVzBhN3VpMjlaZWxMUFpLME5ya0RWRTFCSzhhRDN3cUdhYVNvUmtXZ05jYTk4emFKcXRGSmtpbUHSAdIBQVVfeXFMTThVbjM1eENJbVNVd19HV0t6X3VKQnZTZEE0bHFQb3ZDeUp6aVB1Mm95cmtubGdZVElsQi1oMXFfU2k0dDVpd29TUlZnMW1rZ0xMTTBwenFUVzdqY0NnUjZROWFyZ3JfZVNjSlN6WThpT2g5ZlY5dE95Wk1pYmlXbUVrTEpMTkFEYmtzVDRyWFB4MUdqRDExSFQ2TlcwYTd1aTI5WmVsTFBaSzBOcmtEVkUxQks4YUQzd3FHYWFTb1JrV2dOY2E5OHphSnF0RkpraW1B?oc=5" target="_blank" rel="noopener">A economia brasileira em uma encruzilhada: o caminho para uma retomada mais rápida</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="lindbergh: ajuste fiscal pode jogar economia brasileira na recessão sindsprev/rj ">
+    <small>sindsprev/rj · 02/12/2026, 12:28</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXRjeW0xUC1WZ195XzFLd2lJRjVNaDV3X0MtVE1TbXNTa3Zka3E1NVc4bkpJRFhUWG02SjQta0tBeWZsR2ZXOXFFM1AzQ1VHeGlRVWZGdmNOSTFPSk9ySUJpNHlPZFIwNGV6d2tScGs4QTA2ZF9tUDYtZTA3dy1WTEVxTVZEOVI3SUVPZ1lPd0hWc0w0RGc?oc=5" target="_blank" rel="noopener">Lindbergh: ajuste fiscal pode jogar economia brasileira na recessão</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="brasil perde 42 posições em ranking global do pib; veja lista ig economia ">
+    <small>iG Economia · 02/12/2026, 12:28</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2dLdnd5dkFldkFtUklsRHpjWEJNd2ZqZ2NZUVJ4UVZmQWx2T1RaYVpsNll3SUZIMXRYRUxHZ3k5YzFuY3VtYjAtS3duNnZkdXhnRFExZlFqTkJieTBlVDhhbVdWTjR4ZDdDS0ZZTHRLLTdsYUxwdGY5azdvZ1ZfNkZ6all6V2hXQVBNQnJHN2R3MXZqNG1JYUFWSXlpSGdTU2xWUTd30gGrAUFVX3lxTFBTNWF2NWR3ZXpXRmExMjBybWJlS1UxcDUwRDlnVjFHUXJsZlp2QnloVkNTTGluM09UajZKVlBqbWNmMFZlZ1hvaGozcGZlakdmeXFoZDRYREJoVFhrelBVekYtWm1HYWo2MGlKVVFRWWN1eWZrZTJIQUJGZkoya2dZaFRJWHJMVGp5cFE3M3pTRmNDbUtZTjIwVjYxYVVRSlU4dFZocl9xSHEtNA?oc=5" target="_blank" rel="noopener">Brasil perde 42 posições em ranking global do PIB; veja lista</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos o globo ">
+    <small>O GLOBO · 02/12/2026, 12:27</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0llRGY1dERCZ1JOMVNMX0lMXzNkQ1llR0ZhRzVqMl9jVEdsSEJDNzdITEV4Smx1N2R5cGlRS3N2aElFNlBiM3FqcTlmNlV0N1hzMmZQdGtvczZzbzZPVW9vVlRaaURaTTQ2czEyZmpyQkNJOEFvQ3ZvaFZGdmd3TnU0alFuTm9XLW1iWmR0VFJLaGJjd1ZFWThOcHVLQzVYQUMxU1ByNTZsUDRYSGRN0gG-AUFVX3lxTE1CelhhdzFMdE96SW12WVhNbkJPMTVzS1R6UnB1MXd3aFJpSXYtdVhfb2s5NEN0MDd3WU8zU3YxWDN2bDVyWWgwaDZGenVmZnBuZWtlLTJheGw0TEwydmNfZ0ZSNzVMcFoxYlhKZ0JUblUwUHliVkdsN1dvV3ZXQjZkN2JfakdVazM0RHh0UmU5ZDZtU0xmMWx5NWJQV0gyVXRydFpZa0gyX1BLb29zbHl1Qkp3dk8wcEMwUTh3LVE?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="trabuco terá de evitar uma estagflação? btg prevê economia quase parada, inflação acima de 6% e juros altos em 2027 money times ">
+    <small>Money Times · 02/12/2026, 12:23</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVsRXNnN2xCbnRiVGhwTFBsRl9URmhwaGxSMjZYSkR0U1JjbE1yU1hrV1FHaWxKRmMyNS1FY3BIdzBDLVBRR005TTNyMW9DeF9uR1dDa0dmc011d3N1c1l5LW0zRnRkX29SaDdJOWFnMzVPRTNiTGhwZ1Vhbm8xd2tRUzZ2anN3Zm5Nc3pUYlF2TE5SV1NzUktLVW5EWmtJSEFPaTNhYVloX2Y2Z0NPcjcyRVlsSlVfUF9JT0JfRmhNZVdBdnlqZHh5TzBmS3hiWWhPMWl3Tm0xMWZRV3ptTkpB?oc=5" target="_blank" rel="noopener">Trabuco terá de evitar uma estagflação? BTG prevê economia quase parada, inflação acima de 6% e juros altos em 2027</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil sobe no idh, mas patina em novo índice ambiental da onu folha de s.paulo ">
+    <small>Folha de S.Paulo · 02/12/2026, 12:19</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOOG95Y3Q4c0FFUkZJbUpKaEdjVEVwMkdBMzZhTkIzMjlwUHEyVUlhQjN5ZWhZS09jMVZIVENMWUkxOU1VeUdudWpsd0IwdmstTEZtVm1QLXlocmFac1FlX3pfSnd1OE9oREpxLTdkN1VtbUFRZXU3Z3U0WEdHeUhWOHBRRFd1cHI4bmlOQW0wQ0ZxLTNYN0VNTzI5OHNiMUxKY1EyNl9aZGpramdlb0stQXlyWQ?oc=5" target="_blank" rel="noopener">Brasil sobe no IDH, mas patina em novo índice ambiental da ONU</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil não pratica dumping e defenderá setor em investigação saudita, diz abpa infomoney ">
+    <small>InfoMoney · 02/12/2026, 12:16</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0ZMaGJ2ZG93NWZYS21qbjJyT2lDbk00VHRIbkFYRWVuUXlablhlaldZX09SOXYxR2NLWjFLZzdYOHNHS3UzcGdiLXlNZnhDMHdzSnBac1EwSEdFaEhOYVoxc1MxaEtXY3IyaHBEWGRFLVZBTDc3LWRLMmt5a2pvTlZQOFFxOHFSeFg2Y2REdnFVcTZvQUpxUmV5ZW5HV09yNDFMUmtyTnNHb2ZrSFJVS3hpM1B2WkXSAbwBQVVfeXFMTUE1QjBLM1NlMERjSGpGMWJVc3pFVlJ5OWh1QzllZVRXN2YtTlJXQjBKYzJRYWlIXzFBY2x6V3NmUEZndE90UVZlZGd3R21zdi1Eajcwd08xWXgyb0dPVmd3NTlDSHNlTUw0cmpBbmdfc2k0c0RnV21oaC01d3VVRWJEV3QxZlprbDBIZXdKZVlWNndPU3E1OVNpQTM5bzNjU1JDal9kbkU3aEtkdEJsamNQTl8wTmhsM0xLMTA?oc=5" target="_blank" rel="noopener">Brasil não pratica dumping e defenderá setor em investigação saudita, diz ABPA</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="brasil cai da 5ª para a 47ª posição em ranking do pib após recuo no 3º trimestre bpmoney ">
+    <small>BPMoney · 02/12/2026, 12:08</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUlDc2xCeTZyWkdvQmlvdG9LN0RNWVAwNkVRY0dfZ2RKME1jNXpPQzBtODJHX1pkRERRMWo3MVlmUHNUOThTNUx5VkhPY25lbVRWdGE3alhOdHdVdjdqNjJTWl9pSkNzRUNIenF5S2xJNThmcnl2VEJqeUVWWFJhYWVsUkVOZmtWaUIyXw?oc=5" target="_blank" rel="noopener">Brasil cai da 5ª para a 47ª posição em ranking do PIB após recuo no 3º trimestre</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil cresce 2,5% em 2025 após revisão do ibge tribuna do paraná ">
+    <small>Tribuna do Paraná · 02/12/2026, 12:07</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWY3aFVIa1dyekFsaDZzOGdjWkdQYzhlSDhTbWtsUlZ5TGRaSkNScUgxWGFPVDJSS1Rtd1dmSlFvNW1hMUNsUWMzb2pIQnBRY2VCamdZaWwtcXJEMF9GNjh4OFJwUzhBWVNGcUV3NHNhSDJUV3JfOXBvVl80enZ4N3NqOUQyaTMxZWZiTUVYMEUwMnMtNFlKeENyU3JKWjhCQ1HSAacBQVVfeXFMUHMzZTJSYnNybTlEVUloUkJOTFlKdng4M0Flc1pNSk5vR1dvNlU4TmpELU9rRDVKZ1RyQmVvdlF1alp5QnFpU2tfZ0huMm5zWkR0WWtfWThuc0djTTFnT0FMN1U4c001aHhCRnVjQVFBWFV5RXZpRFlMQzlOX1FyOWkzdU5PVXFWVjJ6eUJFTDQwdEt6WUtGNTF6WlNYNHBZM1JLOWRQUk0?oc=5" target="_blank" rel="noopener">PIB do Brasil cresce 2,5% em 2025 após revisão do IBGE</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil sobe para 83º lugar no idh mundial em 2025 tribuna do paraná ">
+    <small>Tribuna do Paraná · 02/12/2026, 12:07</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQblAxeFVCVUF1S0liSmRiM0NJYTBhV09ENTJhVG9SM0ZuN29qQzA1MGJ0UEVERmN6LXo0MGtDeGdPT1ZrM3BPNHpnUVNYblE3eE5EckN3OHF5b0lpSk13NG9KTUFjNEFsbEdlRnNVQUc4TXpOaFUtWTR2b3dXaEEwQWY5RnNVQTdld2l3Vkc0ZHBmMV95SmFWOUtqVHBLd9IBowFBVV95cUxPZW54V2VjV0o0c1NmT21TMUtXNUhYbWZqalpuazlHUlRSZWV4S0ZrOGVFdlREMS1mREFUc19kVkdzbnlUcjl0amwydjhsZjd0YV93MUttazkxTHh3TWFmUldWQ004bVl5U3ZZdDY1SzVGeDNDeVFOb3hGVGVRZnBWUDlJd2gwZENIWmRuWDBoUWZVWlBMOHhoc295V3hnWmdJSThZ?oc=5" target="_blank" rel="noopener">Brasil sobe para 83º lugar no IDH mundial em 2025</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="ministro admite que queda do pib superou previsão da fazenda sbt news ">
+    <small>SBT News · 02/12/2026, 12:04</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxORFd1YXBjMlNTdFF2RWZNMXEtQWo3U2pBRGxoeEVWQTlHMmFvLWUyaEZnTGdkYnFnU2xlQ1VfX2tDM09oTjdPM0tINEF1TWZWcjZpamZjTncyelJTSDdNSzFRUzk1UV9XbU5iR29OWkRRdEVfSkh5Uk9WTW0zejBJUVdFZ09OZTBRZ1g1Rl80NDF5Vm96SVRfZEdveWgzSjdpeDY3TzlOUQ?oc=5" target="_blank" rel="noopener">Ministro admite que queda do PIB superou previsão da Fazenda</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% e afeta projeção da fazenda para 2027 clickpb ">
+    <small>ClickPB · 02/12/2026, 12:02</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9hVHBfUnlIclJCbHBTcndxVlRTYjBMVXF3bFBvR3B5QVpzWjBFRXE0RHJNSjFoYUlNZ0RmYW5YRDZFM1J5bUtUM1ZGMjVlbXJTNUhacFRhNU9tU2dlb2tkMEV1cmw2b3BuVWdNdWhHTQ?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% e afeta projeção da Fazenda para 2027</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="o savegnago supermercados estima inaugurar na primeira quinzena de dezembro, uma nova unidade em campinas (sp), localizada no parque dom pedro. a operação contará com 240 postos de trabalho e terá como novidade a adoção de diferentes mod instagram ">
+    <small>Instagram · 02/12/2026, 12:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZXJqY0xzMkkxakNIZ0dmV3hIVmVOMk5jMV8wUWhDOFlYeldNSGlDNTFkRjd4bE52N08xeG03RTNBWTVzem9GOXJGZG4zUGN3ckE?oc=5" target="_blank" rel="noopener">O Savegnago Supermercados estima inaugurar na primeira quinzena de dezembro, uma nova unidade em Campinas (SP), localizada no Parque Dom Pedro. A operação contará com 240 postos de trabalho e terá como novidade a adoção de diferentes mod</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="economia brasileira recua 0,4% no terceiro trimestre, aponta ibge agência brasil ">
+    <small>Agência Brasil · 02/12/2026, 12:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU1E3ZVQ2THVNUXNRdmhGZDhscDFwV2FwRjN1WU1yVEw3dUExQk1JZmRkQnZXaUE0ZW9DanViLVI3dUxUcHRlZ2lUdnc1dExnVzFFUTNNRy04eU1aYTN3M1htY1d2c3YtVTB5NVUzQ3ZVSmFERzhiQnBERGU4bTBaUnd6ajlKNl9oM3dhWllYT1pWazRUc1lUM0FMOWppdlNnX1JLeUdjNlFsVFNYdngzWXdFLVBueDZxY1dkeGZQcmI1RXhPSVlhT25NNzBqOENnTGRUWWVCcw?oc=5" target="_blank" rel="noopener">Economia brasileira recua 0,4% no terceiro trimestre, aponta IBGE</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos tribuna do sertão ">
+    <small>Tribuna do Sertão · 02/12/2026, 12:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT3JYc2N4NGpWVEZCUldZSWUxYXFRaFB0Yy1rTVduUEZ4NVFydDEzRGVnRW9VbWlHVG1hcU1MN1YxMkkwZzNPWVk1RUVZbFY4NXNicGFjamxWbUh4MjlQSktsenFhLUFaeEpwS1ZnRW9rREZ4YmlVZkdrcldFVnRBSlJiZFhxQThiM0VvT2lJTmJidVlkb1ZFc2ZfcmhScHQ3ZWM5UGQ3SkNoeExReS1TTm43SmRFNWI0aktvWjhCcWdJb1NBbGJLdGlIQkpINXFfWFE?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="após período de desabastecimento, prefeitura de rio branco recebe novo lote de insulina humana nph a gazeta do acre ">
+    <small>A Gazeta do Acre · 02/12/2026, 11:59</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX0I2c2tjVnN6VDE1WWpUd01MelEySXloc0dKZ0ZfM290cXBrblhCOVR6T1JfdkJ0X3hNbFdhUWNhUjQwaG5oWTlBa2hJNVNMeHkza185NDJMSXRWSjZWLUpnbWtERFdHWGtqamZ3ZV96SjVNdWhsYTNvM0tGX1ljaklkZHRPTWFlUzRqY0ttQnRzOE54SFB3U2M0V1k4R3ZidlpWa3VCRTA3Yy04Y3h4MEhXX24tUEFGTDNTemxmZnFLQWZpS0VFQ1BSR3k1T0hHT0R5anQta1ZVcTlNSFdXNQ?oc=5" target="_blank" rel="noopener">Após período de desabastecimento, Prefeitura de Rio Branco recebe novo lote de insulina humana NPH</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="ibge revisa crescimento da economia em 2025 de 2,3% para 2,5% agência brasil ">
+    <small>Agência Brasil · 02/12/2026, 11:59</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTlmQURZcEhBeld1WEJVOTA2VXpHNjhDOFlzdDVLMTJnd2ZBZkhVSXA1c0RKdjZ5dFVEd0ZWWEJCaXhEVWRZZUUwTVVpbG1LcWhmczJHR3JDdUZmQnBkMHNWSVpubVNjZjZvclJzSXNqVzNaOEVXRkNtQndzeTM5WDhEUVQyYmw0SzF3X1RGZm9iWFpZSE1iRHhTb3B3Qk50Y2xPRXJfRS1yVm9CWTZ2b3AzNTJTZw?oc=5" target="_blank" rel="noopener">IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do terceiro trimestre recua 0,4%, aponta o ibge es brasil ">
+    <small>ES Brasil · 02/12/2026, 11:55</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSFFDcXdpU3BpV2FUU19oUy1VM0ZuYUxiTk1QR3FDdjVJSDJrVWhWWUtxekd4dHRheV80SjJkck9jX0R0WEdQcUpIT1V6dUVaTmhUUnppRjlhM2pUTFNOYnpyVTlScFJQeXdJ?oc=5" target="_blank" rel="noopener">PIB do terceiro trimestre recua 0,4%, aponta o IBGE</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil entrará em 2027 em meio a uma desaceleração econômica bnamericas ">
+    <small>BNamericas · 02/12/2026, 11:48</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHNIc3phSGJwNU12QVBva1lqWEl5aUxWTi1zZnJ2X2xtUElKTGZCZDNZQkkwZEZTckdWYk9UOUVoWTNjZVpJbHBHWHZNczJvSHRGbFNpZlN1TmZvOEZvcGVITkZNS2pfSUpWSi1ydXpUM2VXeXI3TV83eDgtWi1vR1VJUjlEeHdnOWliWnV4am9DcmNVQXBwNkZsa1A5SDJseE9n?oc=5" target="_blank" rel="noopener">Brasil entrará em 2027 em meio a uma desaceleração econômica</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil avança no índice de desenvolvimento humano mundial, mas desigualdade ainda preocupa gazeta do povo ">
+    <small>Gazeta do Povo · 02/12/2026, 11:47</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFBWRENjTnVBMWM2U1FrVnJyalJNaENpb054cmhEMlVZeU9ldEJCbEluRkhSWGdXTWR2b29oNWh5RDl4ZVU5TXc2dC1hR2tqQm5CS2d4Vi12ZE90SWZqX1pnbTI4ZnkzMWpmbHVTNEpMeTEzYTgzU1QxX0VYWUFfQ2kwZTI5Uk1HZDNLMU5CN2RpY00tZ1RmZEo0cw?oc=5" target="_blank" rel="noopener">Brasil avança no índice de desenvolvimento humano mundial, mas desigualdade ainda preocupa</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="prefeitura recebe novo lote de insulina nph após reclamações de falta em rio branco acreonline ">
+    <small>AcreOnline · 02/12/2026, 11:26</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXVRR0Zjakc3QnM1VzhFM1FjdV9DaVgwY1hHaDEwUG1FRm9JS1hPWDlscTBpazlzMHRBYlM0OXdfdVdPSm5WMUdIY2NjU1JZN2FCYWNYdHVhb0pIY1hFSTRLNkFRQmp5SF9OZXdzdnhrTnRhTWVUVkdTeklpNXEwaTVLMWgtaEZJcVpGWVdHa20zYkpkYks0d19ZQmVwbUJzaEhpdVJJWEo4TkJEQ1piMHYyZDZvSzAwdkxXd1BwVUN6Zw?oc=5" target="_blank" rel="noopener">Prefeitura recebe novo lote de insulina NPH após reclamações de falta em Rio Branco</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="economia do brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos tradingview ">
+    <small>TradingView · 02/12/2026, 11:26</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GdFFJWnByNVBkWk1aWDV1SnFfZWNrVzY1SGVoQl9aeU8xaUZsLTlQVWJ1b3NTYlo5WE9ZWVRtMmMyYUlhbkFrdk9fOHlYU3dOT0QyOUJRcHh4bFlweXVhdnRR?oc=5" target="_blank" rel="noopener">Economia do Brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="governo atribui retração no pib aos juros altos sbt news ">
+    <small>SBT News · 02/12/2026, 11:19</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFExdkVoTGJQc3Itc2txdS1mZHBISUxmdFhtVTdSemtoZG5sT1Bhbkg1OWY5ODllYnhiODVZMHdqa1Y2OTlGSlpSQVFmVFJHQmFsMnlGTlJNbDhPTlZqTXNUNFQwdVI1QnBLSHJFUWtrQi1XUFI5R2M0Mmg2ZUQ1N3pkYVhiX2hxYXNpS1F6eVJKWk9mc3c?oc=5" target="_blank" rel="noopener">Governo atribui retração no PIB aos juros altos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="ipatinga promove ação de combate ao trabalho infantil neste sábado (5) vox97.com.br ">
+    <small>vox97.com.br · 02/12/2026, 11:17</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVVIZ1U4TFMyRGZMMXBNQ2Jub2dkcDRBUHdkTEY0dnk0X0tpQ0Ytdm16LWFVQ0VZQ0hNYVhsVlcwUFJUWTdybndZYmNENmxzUkRWa0NVc3ZfdmUwTTE0TTI5N01zd0U5MHhTWk1qVmNGdm9ENW8wMXZ4bktSenNISC13STBmQU1Ib3FoNXp1OU1ObURqVEFVM3BmUWM2ODYyUHRMTWhn?oc=5" target="_blank" rel="noopener">Ipatinga promove ação de combate ao trabalho infantil neste sábado (5)</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="prefeitura inicia acompanhamento personalizado para pessoas com diabetes na ubs do parque do lago ii msemfoco.com.br ">
+    <small>msemfoco.com.br · 02/12/2026, 11:15</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDV0RjVSQ1g5RlpIVm1aNFJPOE5zNjNCOWtPYm1Vb1BLMVRVZFRHSkJRaGh3U1ZGYkRta2VQMFhDYXNfcTl1WHc2MlI3dWktYkQyVVBTeFpmX2xRRzJGMS1CWWtJNmRDM1dodE5KQ3NDakFYTk9zRjNZNUhBT2NEaGsybEhtM3lzU0lib09RUXQ5ZUhkSjdQVFpueU53TUhPQlgycjh2N1dkckdhWU1pRmhBRWJudnI4cnR5NXpHeGlFVkRZWlJqenl2Q2dvWGRhbEhV?oc=5" target="_blank" rel="noopener">Prefeitura inicia acompanhamento personalizado para pessoas com diabetes na UBS do Parque do Lago II</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib veio abaixo do esperado e afeta perspectivas para 2027, diz fazenda cnn brasil ">
+    <small>CNN Brasil · 02/12/2026, 11:14</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFBMUDhBay1rcWlydTZaM1EtZGE0U0tBY2VqbjZjV0c0aDlBazdNTGI1ZGcwNHZXWjhRRmtDNTUzanhiTnVfZmUwYXpDb2wwaWNlQ05FQXNfZXBScEFqQ21mdVV1UUdEMDdWNWwxa3ktSjZORnpXZ3U0NXhuVDFiUWJUYVdqVWx6SlR6U2RJR1haeHE5bnBOOHU3dUpLc09UX3R5ZWpSSURQYU1hTGNxTzlneGs0dy1kNXNuVDFnVWhRcy1pTmFfNQ?oc=5" target="_blank" rel="noopener">PIB veio abaixo do esperado e afeta perspectivas para 2027, diz Fazenda</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib encolhe e brasil caminha para a estagnação em 2027; o que dizem os economistas money times ">
+    <small>Money Times · 02/12/2026, 11:14</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNndnU09ma08tMndwbmNjRV9DYlBRcTN4OVV2SVVMeGsyQjJfV0c0ZEFYOVQxcUc0OUMwQXRoMDREMnFWdlo3NlNjV1V6eFktVk13d0d0Zk9yMXFheWljMXVjaWVQZ2hwV2FaZlpYV2xjLU55ZXJiREhQS2tVQ2oyLXFVemZkVkRURXdLb1d0c1NNVF9mY2pRYjc2eFR5MWJ5aEx2dzVFWXZ2aHM1MVNUTGhIVU9pWEIx?oc=5" target="_blank" rel="noopener">PIB encolhe e Brasil caminha para a estagnação em 2027; o que dizem os economistas</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="brasil despenca em ranking do pib e encerra 3º trimestre em 47º entre 52 países; consulte lista estadão ">
+    <small>Estadão · 02/12/2026, 11:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGo3RjY3am8yX19kXzNweUlIMXZxLUowd3h3UlBUaUptdWN1eUs0bzlFZG9lRUtQb2dyYkdjdHRNOG1FaHJFbGdHT1h1amlWMFc5cHlQamlzd1JnQXZhTG1jSnA4c2lwTWp6MEpQbHl4UG9jMC16dGJ2T3lDbmx6bU41SnJlZ2ZNdHY2Vk0yZ2ZGWDFVYUozMkhB0gGfAUFVX3lxTE5WdXF1V3lLeHhORG1aTzFWeGYwRmlOSGEzYWdGOEdtaHFENkp0Ukxxa3UydzJEbDBLaHNkSlIweU9jMlF1RjhHNEZlbjg2a2NtdzItZHdzd1dpMWxSZVpyOHhoN25taFZucFFBbHlyMWpha25SQTRSYms2V3RWVEhpU25EZldqLV93ZEF2OXNMZF8wZ0wxLWFndG1tU05yZw?oc=5" target="_blank" rel="noopener">Brasil despenca em ranking do PIB e encerra 3º trimestre em 47º entre 52 países; consulte lista</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre portal viu ">
+    <small>Portal Viu · 02/12/2026, 11:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHZYM1JPNHYyOUxQVDJNRHM1S1JRWTNfNS1fcHBEb3VfbHJVLV9nMXUwczIwOGlQNmZyWHFmblZFQTctb2RncGFEY1FyMDNiUjNBdWpjd2RpaFJFNUZncTJUakNxUTBpbC1PN1BEZi1XdW1Db3AxY0tfMzgzV2sxdzhzNDVlX3N6WEE?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="função para agendar mensagens no whatsapp é lançada no brasil; veja como usar extra online ">
+    <small>Extra online · 02/12/2026, 11:04</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWpXck8zRmRVaExjMVlpY1F6SllDN3F6LTJsTXdTR19QWHE4M2Z3QmxFYXpreWdFRU9zS3pZOUQxbGowSXhkTXlUZTFpdXpQVE9lZll1bGp2dnRvamhOQktPeHNsVkViN2lDdzhDRVJEUk9aQ183QXNPZk1PbWR6UUJreC1tREdtTUlQZ2VJWm5tT2ZOZXNDSkNGRWh1ZmVSNHByV2VGR1VqTWZWOGx2TDRhMW8yM0ZqTHBCNmdmcnBwX0N3b3o1NVgxYlM2RWpneUFjVFNvWnpJd9IB6AFBVV95cUxOYW9uS095QkdqVHJpY1VKR3E1VHViR3pOQnBQbG9JR05TQ2NLcmlNVnlOTW5nclpEdVZyQ3F2eWJHTGVnTGx3RUpBX2VBZW5hR0wwUVpzU0pSMkFWMFpIa0JaVGNrdXJqOW4tSEhfbERxSXpfWVMwZnV2bkRSOUtJY08xSFhQOThad0Rld2tHalFYblA4TnFCWWpvdE5mc1AweTI0NW5wTVVEYm1mMjF4OUFSY1pyV1pNUzJmNTgxcXdsRW1JRnl3eUxwa1JiMUtSRkdQVTlocFFCVzZMVWFFVEtleXZDU19z?oc=5" target="_blank" rel="noopener">Função para agendar mensagens no WhatsApp é lançada no Brasil; veja como usar</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="inicio agência brasil ">
+    <small>Agência Brasil · 02/12/2026, 11:04</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3pRbS0wM3owRmMyYnNMMmhQSVpWWEpsWDlGdkhKQVNfTmJDSzFIWU1EVnFkaS1nN285eXdnWDg2U3ZKVF9CVEtKV0ZHdl9abGlMMXpnTlBmRHRvSVlkN1JmY1d3bFo3SHRJQWEyT3VzZ3ZjNUtGTlE3NllDN1dOZGQ4ZE5LcUZleUMtZHJNU2ZRVDJXaVllUHgxNFV0NXlsRXhvVG1hWnlNc0pJdWc?oc=5" target="_blank" rel="noopener">Inicio</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no 3º trimestre, primeira queda em cinco anos bahia econômica ">
+    <small>Bahia Econômica · 02/12/2026, 11:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWxxdjZmaU9sWVQtN09pQU1FeDNCenJxaXFsR09VRnV2bGdtWjZMQU5TLW1TaDdraUdCc0kydHdXUDhYcGVWc2tKTUNIbGM2eVI0WUxOZ3dvNE9HT1lEYWNOTnpyMTZFM05Gb0dtNThoU1VucHdOZWpxQzROQm5fdjJSem5HWjJuc1ZtWGN0cG51MnpWQWQ5V3JYVHJqbHNQenE4R0VxelQxaE0xQVRDR3hybEhWbTAzZW9r?oc=5" target="_blank" rel="noopener">PIB DO BRASIL RECUA 0,4% NO 3º TRIMESTRE, PRIMEIRA QUEDA EM CINCO ANOS</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="arábia saudita abre investigação contra frango do brasil e de outros três países o globo ">
+    <small>O GLOBO · 02/12/2026, 10:58</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNb25TYWd1ai1KTnByNG4wVVpYX3drcGtyUmdUaHpSaEh4VnhXLTFxTWI3bVZIN2dxSmdtb2J3MjdwV2JWRC03SHhEYlVOQW9XNVlHbWh5blBaLUtXQ1ljdWZOR0U1MW9CSHA2VjI3S2V3cWoxSkgwelZpTW1YTjlJUkVDTGlCbTFIbUdndlYzcEF2RmVJNnRfd0pORW5GclR4TWloNTZhLVdjMFR1eXV2WUVuRDhqUdIBxAFBVV95cUxPQ0o4aC1BMmhkZXF0TkhoMkZsa2ZaLUc3X1NiMzMzUHdoOVpSZmt1RkdLMHFhZ1QyRjB0T3ByZW5Xa3NIUXlnekFQU3BuNjQzbFlkVUJNWnEzVHVEYUs3LUlqNHlzSXEtZkt1N2YtNzNsSkdtUnF5RTVDemhIdERXOUJrNlZpVXMwVkI4MjhwWU5DQXdXRlNscF9QZG9MRmpGSUo5VmM5UVhYRWdSeEpGSzBiSmFqaTBsZVVIdUMtU2ZxT0hi?oc=5" target="_blank" rel="noopener">Arábia Saudita abre investigação contra frango do Brasil e de outros três países</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="modelo de crescimento baseado no consumo está esgotado, diz economista da unb times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 02/12/2026, 10:58</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEpjZnQxM2Y2T2x1Rk1CM3RiQXVhSkRGOGpONExFZ1MteUtNdG9mQURRVGFfUDhZOGRadTB5MGFrR3lRWmdFYm9ZUXAzYnFxbHdrbUR5MnJYTGJuOXdGblN5S0c1RXlOenRudUtkTExRTk1fZHd4T1JDRXlydXY3eFc1ZV95NGQzNVNKdzJpSEM5d1NmQVlEYTYzYW5ZTmlEUWkzM1hhODB2ci1GeHc?oc=5" target="_blank" rel="noopener">Modelo de crescimento baseado no consumo está esgotado, diz economista da UnB</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="análise: juros altos e endividamento elevado de famílias e empresas derrubam a demanda no 3º trimestre valor econômico ">
+    <small>Valor Econômico · 02/12/2026, 10:55</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTUpUa0NfLWFvcDB5TC1EZ0pDdm9tdi1neTJONlFLUXVVOU1ROTZscWl5cG5vMmlscldvNk95V3VJNnNZdS1jck9ZMEMzTldibWVUMUctMC1BSHI4elgwNTBEb2JWTWhJMmJNejdhc25wMUU5d1p1WG45ZmpvZEZDSkJmNmFuMXVxMXQtdEtMRkhweE95QUN4OWxJWHVtMXFSQmVkdG9Ub2NlX0oybGFNcDd6TFBRNGwtZ2VqcEt5akd0bVhlU3hmVWJGZWRWMHFsaEtjNWxyN3JfclJkb2RPelJpd0ZUaXdnRDdJTDNn0gH8AUFVX3lxTE4tU3pjdUlMRkpSczMtQV92ZlJtVEdWMTY1TXNzazlIR2M1aWlDc29wOFhXb0QzMmF1UEhKa0ZDQ3p4MnU2Y2ZYR0N4WktGZi0wYXV1MC1pWTBENEZ4b1BGeGhTVmxvOGV1ZWNhTnZfTllnblhmcEVac09wVWFnU3VVZnNXVVRzQ09UYmx2QjNMbUVlVy1WRTl3ZkdLd19QOXhBb0FLVnh4Q0J6R2NPQm9CdUZMTXRPcVZOTGJBNndBd3hwclg2RVU1blBPSkRRQXBERlhIcjBDTzNDNFBZT2ZUOU1oZVpsZnVqYjlxYlFfbmlNeldSY043aFhKWQ?oc=5" target="_blank" rel="noopener">Análise: Juros altos e endividamento elevado de famílias e empresas derrubam a demanda no 3º trimestre</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="medicamentos glp-1 podem reduzir episódios de compulsão alimentar terra ">
+    <small>Terra · 02/12/2026, 10:52</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVU5qSmM3TjBuSUc1S0tKNXdZeVpJUldfbVJTY1BGQUxsQUlWN3drUWQxTUtTOUhSUHRpVjRYTWhsOE4tZEFxcElaVnRWWXZQXzFzUk9zYTR3bkh3S1BQcS1Fb0ZzWTdFaHNpLXhhc2FaNkZQbHFHSTlnWTFFM3NJalRZMFBuQWxPcTQxUVcycjB1RXZ6Q21lMXJBbzl5Zkw3RWc3RjVhUVViS2k2Y2gzNWdLekk2cXpDMUhHSzhFY29CWFZvaE5RS1RicGdxbXozdE1LM1p2Sk82M3JfTnIxcmlTVm1YaVdJZDVfWA?oc=5" target="_blank" rel="noopener">Medicamentos GLP-1 podem reduzir episódios de compulsão alimentar</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="fiesp prevê pib quase estagnado em 2027 após retração da economia no terceiro trimestre times brasil | cnbc ">
     <small>Times Brasil | CNBC · 02/12/2026, 10:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPTC1ITnZnVmNyTU5HM0lLYVMyZzMwdEp3Nkh6RDNxdGQwWTVHcThsV012NGZycjAzR0tIaHVuMThsc1J0eXFGSXdLMEdIU3hZM1Nla1RGdXZ1M1UyQmY1ZlE5Z1JQYUs5OUVQUEp6RFl1NFBwcW1WYy1JWEZNZVdPSF9lQ0lIbWt4S0xkb2dVaFpBZU9vNXZpTnlR?oc=5" target="_blank" rel="noopener">Fiesp prevê PIB quase estagnado em 2027 após retração da economia no terceiro trimestre</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="brasil corre risco de ‘perigosa estagnação’ em 2027, diz fiesp sobre pib negativo revista oeste ">
-    <small>Revista Oeste · 02/12/2026, 10:46</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTdEcEsxVkpnbVR0QmtzZ2tRYlpTNHJrcnU2cDdEWGNFcTFHLVExTE5jOHpteDc3TzlmenNKQWppUUJjMzhrME5saUE1R0F1blNKa2lNcmkyWWdzOG1GNVloV3g5VnFxRTBiOUpvT3AzVm9WWFJwSTB1Sms4YmtWTDhTckJFZjlQZlIybHNIT1JNbGNYQTBHMmpSbDNuZl9sbnRMblk3NWk3clZOUjRUbHdaNA?oc=5" target="_blank" rel="noopener">Brasil corre risco de ‘perigosa estagnação’ em 2027, diz Fiesp sobre PIB negativo</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -79,6 +361,12 @@
     <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmlqSlZzQkFXR1JYWXZvS2xVeWVZVWhzTDVvM05NeEx1bzc5cWRaUkJvTGdvbFVCMmV6UE1QekpZZzJCbmg2a1I0RzljZFBWcDFEZEQyOF8yV3h3eklzc09aSUhXOHk0VWU5dkVDWUxVenV2LTF6azBJWUxkVURoWUh6ODI1NlBTRmU4VlU3a1NuYnJNNUhud0dVdk1qYlVpdml2aXdmTTZiX2s0UnlSOUV3?oc=5" target="_blank" rel="noopener">MaxBoi abre terceira loja no formato supermercado e estreia em Itu (sp)</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="gazeta de limeira gazeta de limeira ">
+    <small>Gazeta de Limeira · 02/12/2026, 10:38</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ25sNnVoNjFjbUVsTHdUc1E2cFN6TGt3ZllYY0Z5aWRtczUtSW14bjI0MTlOMFdOOHluVG9rZ3c0QXloMUtWU1VEMjdqZXRoa1c0RHVaSnA5VU5ESUZNOV9OQ0N0cEY2RFlWdUVBMVdGZFk4ZzNsUU01alZ0YUJkUjh3Y1Z4VkgzTURzVmNWTDdvRzVvcDhwTWNCNGYtNHplTFctRTdScm83UGhvbDZhb0ZyR1Y5Uk5wWmM4Ukk2UXU4TnR1akJvbVY3Z0QzTnlQZVE?oc=5" target="_blank" rel="noopener">Gazeta de Limeira</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="economia brasileira recua 0,4% no terceiro trimestre, primeira queda desde 2021 canal mynews ">
     <small>Canal MyNews · 02/12/2026, 10:30</small>
@@ -104,15 +392,9 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no 3º trimestre de 2026 safra ">
-    <small>Safra · 02/12/2026, 10:26</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFotQlk2ZGNmZlM5TEpoenozRFhfM3R0d3EtYjRRZExfWUttQjlNMVRORXVKSDY1S1dCWU8wUUtJUFc5UkxDRU5nckFIUGZMS2tUcS1xWl9QN1BsYlFrWlI2SGRMTjYzSUNPMmk3dHFVV051YmlyWGU4bUJYcHViNUNR?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no 3º trimestre de 2026</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira encolhe 0,4% no terceiro trimestre, a primeira queda em mais de cinco anos a crítica de campo grande ">
-    <small>A Crítica de Campo Grande · 02/12/2026, 10:25</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMjAzMzdlRDdTMnlXa1dOTkVuY2JPS3FzRU5ueG5pbVBxbVdrM1ZUc1owb25NblZrdk85Vk16eWxfeHZObUM0bzU5ME03YVNEd2tQUTgxTUVNdUVBakNfVGEtVVVGZ2hub1ZFWXJFWDBsVVIxZVRSazAzYm5HQXFWdm0xN0xBZl9ZQXZ3?oc=5" target="_blank" rel="noopener">Economia brasileira encolhe 0,4% no terceiro trimestre, a primeira queda em mais de cinco anos</a></h2>
+  <article class="card" data-t="Economia" data-b="economia perde força, e pib acende alerta para crescimento mais fraco em 2027, dizem especialistas g1 ">
+    <small>G1 · 02/12/2026, 10:24</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1GcS1CbTZPUkZEVjFPRm1EeVhwbWVyZVJiV3BqcFUwUDNHY2R5S0FTelpUVTRzVVY2Wm55YUdlaUZkNGp2OGFpM3dFb2tsVmdUUThNYWg1WTVVVEtJTlFvc0w2bVRHcXliV1hhUEpVbHFXb0Ryd1o3Zm9B0gGIAUFVX3lxTE9FQmt3cU5rNnNBSmJKQVBXR3BZcDRFRjQtb3JVcWN2UXhPd0M4aWpHaE1SbE5CN0F5dkhJaTRXWmQzdWsxQlJKWGRDWHFaNk1wenVCMExfQnJjdllEVWdUYl95NTVWakc0S3ZiOVFKV1JLU2U2MmdFeGJubWZZOVpZcHlIZllWMEg?oc=5" target="_blank" rel="noopener">Economia perde força, e PIB acende alerta para crescimento mais fraco em 2027, dizem especialistas</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -128,21 +410,21 @@
     
     <div class="tg"><span>Diabetes</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil tem queda de 0,4% no terceiro trimestre icl notícias ">
-    <small>ICL Notícias · 02/12/2026, 10:19</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE13WTVjREVfLTVoZkJ3VEZxZlRtOEdqM0hQc1d3eXJuWVVWUmhKalN0WWZLU1hOMTJPV1BsdG5aREVOZWxONi1IWHdCd1Q2R080YUhxSzdhRFlORWk4blVBZHg3TUNTcDJXa3IyeA?oc=5" target="_blank" rel="noopener">PIB do Brasil tem queda de 0,4% no terceiro trimestre</a></h2>
+  <article class="card" data-t="Economia" data-b="economia brasileira recua 0,4% no 3º trimestre, primeira queda em 5 anos band ">
+    <small>Band · 02/12/2026, 10:19</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbF9xQmg1aFRGVkJYbmhmWndjeWRzNUdXbGFQZHB6VkgtZ3M0TlgzVld0Mklwb0pGdTdCMDhMb01KYUNaYkUtRVdfWUp0UVdoWmE4Tm1DVWhMRHZ5YXZCQTVuUUhFTlhLbjJhT09YOENzdnRfY2RBTkhhQ2dMRXU4SGtHWURxNkx1dmFYQ1Y4eTJwdlZzT2kwYnd2OVI2OVlTdEdyXw?oc=5" target="_blank" rel="noopener">Economia brasileira recua 0,4% no 3º trimestre, primeira queda em 5 anos</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Laticínios|Varejo" data-b="superluna acelera expansão no atacarejo e mira setor farmacêutico giro news ">
+  <article class="card" data-t="Economia|Varejo" data-b="superluna acelera expansão no atacarejo e mira setor farmacêutico giro news ">
     <small>Giro News · 02/12/2026, 10:18</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzE3RlVBUnVQdlEwX1dBaDBOOU1TRThGa1ZLaktad3lJQzNZNFI5T25UMEQ2aTdLV3NVODUwUFp2ZkpLLUlnUm5KT1FnY2J1MmYtdUo0WG05QW9uM1FGOU5NdFJrOEUxd1pXUExjOFJEcW4xSzl2TUtOQnN4S1VOX19sX0x3OGZDQXhlWXE4NXlZeUVTaU85QTltVkJDakpka3c?oc=5" target="_blank" rel="noopener">SuperLuna acelera expansão no atacarejo e mira setor farmacêutico</a></h2>
     
-    <div class="tg"><span>Laticínios</span><span>Varejo</span></div>
+    <div class="tg"><span>Economia</span><span>Varejo</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="ibge: alta do pib de 2025 é revisada de 2,3% para 2,5% sbt news ">
-    <small>SBT News · 02/12/2026, 10:18</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNTGQtZjJULWhZQmZZTWZTajQ0NkxxRkphSFNCZlUyWFI4elg4LXQzc2VBQkUzaUJ1X2VKYjljYnNqcXVSYXhwR01JaE1RUmVuSGU1ckxad2xrX0h2SWNUUV8xd215a19VazBXMzlwUEIzTno2YkhxSl9IdDVMempEX2R1RmFkQ0hJVjRWS2U5bHJYUXBkMjgxM195dw?oc=5" target="_blank" rel="noopener">IBGE: alta do PIB de 2025 é revisada de 2,3% para 2,5%</a></h2>
+  <article class="card" data-t="Economia" data-b="brasil despenca para 47º no ranking do pib mundial após queda no 3º trimestre infomoney ">
+    <small>InfoMoney · 02/12/2026, 10:16</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0RlMUN0N2puTXJSMEM4OWtBUVdHTGZfY0hNSmFGaS1BSFQwNy14akc0cnp0NTJEOHcxYmxfZnJISl9jeDdubEJZYlh0OXhhNXZmY1Z0V1YtV0NsVmNYSUUyaTVKd2VGZ21QRkNuMFhiZHdfQ0ZSbldpZXkybnJUTVJwU0NfbXJTRFlZ0gGQAUFVX3lxTE45MUo5cUxrZGNzWHhETWN4OEFhNVprWlFtZFNpbE5lS3NBSi1PaUhQcldBdTA0a2Q2LXZVMU1LRmM4MkdoVmVVWmhwVWRlcjNCWS1MNGdvYTJWTUtYSDFuN2xYSFFEdmF6TmtYSWNKX3hvY252Sm93d2xaS2NWMzl3MjRhLXZ2WldTb0NxZlc1Vw?oc=5" target="_blank" rel="noopener">Brasil despenca para 47º no ranking do PIB mundial após queda no 3º trimestre</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -152,29 +434,23 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% no terceiro trimestre e interrompe sequência de 20 trimestres de crescimento diário de são paulo ">
-    <small>Diário de São Paulo · 02/12/2026, 10:07</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdmJsYzRTMThOSTNOSkdEaW9SZExaQW5pNnd2ZHhRaUdxakh5VHRzOFNHenJhbGEtc2FkdFc4dFJ6eUJRVE85WFZOb3ZVVm1JWFh4ZGxobWtDYU5TaW5wMHJvTVEybDRUSHdXanIzbjlmcUplY1B1NnVyNnVtTUxGZWVSSWdnUnJGWmxSNW5UV0Q4ZDZqR2g1cDY4ZHdWeTFuRWh4M1pGY2pUMW1GWVNjSk9ibzVQdlFvNWdfUTNSeTBxRElQUkw4MlNhVnVvQ2RmSlZ0UWs2QVQ0Ti130gHiAUFVX3lxTE9OcWNSRVVHYVlOdV9acmJHQVpDRmF2UlprM2swNlRLMlZrWGZndk9rTG9ZN0hIa0pQTXhSMzFTZXBVdGthaGlQZGtWeGd3VWpXdFVEeTBkTlNob2RyYWtqdXByeURha0dvaU4tbm5CRktEbXRjckU1ZHRvMm4yaUk1VnRtZnRVMzJkdEVSMUFid2Frdm5VWUlqXzlLRjRMdW5IOTVYWktZdHdHNFRXU0ZydXdpVmRlS2ZvMDNyX19WYXE4TXA3eGxWMVpNY2dkcG82MGhMOXM4aG95Zi1wal9LcWc?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% no terceiro trimestre e interrompe sequência de 20 trimestres de crescimento</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="brazilian economy contracts 0.4% in third quarter agência brasil ">
-    <small>Agência Brasil · 02/12/2026, 10:06</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmVXWkFsZENRcTFSLVBOajc3dHBaQUlFZEhFLTRCNFdLSHZTUy1vUVVzUDN6OG5oRjM3NEdUcnN6V3ZFUGZSdUZWRTc2cG5iNTF4a0dvVmFLaUlrMHdOdFNRUy10ZGVRd0h5Tkhjc2hMOGlMZGNjQmJYQmRZLThSUGpXbXdDSzBKUzBqY1NUekU3VHFMSnlvdU9Ya2tIdjZUNFg3TVFBTkI?oc=5" target="_blank" rel="noopener">Brazilian economy contracts 0.4% in third quarter</a></h2>
+  <article class="card" data-t="Outros" data-b="jp morgan reduz classificação de ações do brasil entre emergentes cnn brasil ">
+    <small>CNN Brasil · 02/12/2026, 10:08</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN0FrQTlVcnNaVVF2YkYwNHVPREhTNHNqeGJyYW1mYmU0RndVajVnai1Bd0x5dWpDbmRKcFJCb2JOVUlmRFBuSFJ3MEJycUJFbTk1NlZ5OWdtMlQ3clZqcEZDcE5pRkV4b01VY3VnUXBKd0N1NFlKdklSdXByWE54VjJKc2FpV3phb3pUVVAyTUF5bXJlMkh6eDdFM3B6dHZFbGNkSnR2bDJXRGJ0VUh3QlZwMkdxYkM3aGZQMlV5TXhnQQ?oc=5" target="_blank" rel="noopener">JP Morgan reduz classificação de ações do Brasil entre emergentes</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="pib recua 0,4% no brasil e confirma desaceleração da atividade econômica jornal do brasil ">
     <small>Jornal do Brasil · 02/12/2026, 10:04</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3NoVTAxb2NDRUxLZ3NqNlBYb3FrcDQ4RlZXLUZvYjJPbFd6VDFmMENqVjdTUnNVRGVNRjNTcVgxZVZLQ0dJa3BNVlIwaFNKMUhSTnB1YlpxZlhfT21xX2xDM2FuS2NaMjNKVFlXNllUVDNrckNsY0M0R1JxRmh5a3cweFNLMmJPMlVGc3JCTFVTeDVvUGJRenpwOFNhTFFXQ1VsOUpOcXU1dFFFOW85YURoRdIBuAFBVV95cUxQZ2JMRVN1UHNjYmlxeGtNT1drMnlGTzY0WFBiUzVPU2FfNnBraHRzMk5YT2QzY3cxOFBZbGR1VERnanNIUmNqUUJ6WjFzR2Jud0I2aHhLdDNkYXQtVEVkd3IzVFRkM1JtVHlYbzJIUzgySm1reHJxVEs0S2JGNU9ZZXRmNW0wTmMwRkxfVE5oNnZGU3pDWEROeTcxYWpHdWtsN2pfb1hDQXN2SnlybjRaejV3aFVyekJ5?oc=5" target="_blank" rel="noopener">PIB recua 0,4% no Brasil e confirma desaceleração da atividade econômica</a></h2>
+    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ2JMRVN1UHNjYmlxeGtNT1drMnlGTzY0WFBiUzVPU2FfNnBraHRzMk5YT2QzY3cxOFBZbGR1VERnanNIUmNqUUJ6WjFzR2Jud0I2aHhLdDNkYXQtVEVkd3IzVFRkM1JtVHlYbzJIUzgySm1reHJxVEs0S2JGNU9ZZXRmNW0wTmMwRkxfVE5oNnZGU3pDWEROeTcxYWpHdWtsN2pfb1hDQXN2SnlybjRaejV3aFVyekJ50gG4AUFVX3lxTFBnYkxFU3VQc2NiaXF4a01PV2syeUZPNjRYUGJTNU9TYV82cGtodHMyTlhPZDNjdzE4UFlsZHVURGdqc0hSY2pRQnpaMXNHYm53QjZoeEt0M2RhdC1URWR3cjNUVGQzUm1UeVhvMkhTODJKbWt4cnFUSzRLYkY1T1lldGY1bTBOYzBGTF9UTmg2dkZTekNYRE55NzFhakd1a2w3al9vWENBc3ZKeXJuNFp6NXdoVXJ6Qnk?oc=5" target="_blank" rel="noopener">PIB recua 0,4% no Brasil e confirma desaceleração da atividade econômica</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="brasil faz nesta quarta seu primeiro leilão de baterias: veja no que ficar de olho infomoney ">
-    <small>InfoMoney · 02/12/2026, 10:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWV0YVhqZlc4N0pKWVE4Mnd6T2JIamlPb21JLXBxV2xSbjVWMXJUbWxwVDRZandNREhOdm1JOEE0LV84WHR1a1hTNUxobFZCWFhsS3FtNndqVVVMY1NfV3RfSTFxRThSazJTMzdWdHBxS2xoYkRxWFp0Vm1Qd3IxOHNRQ3ptSmI4X2lUTnIwMUhjRlhRamtPd2JQWE1QYTBMbUZ1eG5YYkx1LVRkV0pCQm5UWHlqamM2SmfSAb8BQVVfeXFMT0cwajU5M3QtZDJBX3c2TDdhQXdYaUtmakQxRTF6Q1c0RGNiM1NhdDJrM2I2THgtS1dqNHhDTU1mNDlsX2xCN1VTMlVxZ1RHZFdHQTF3M19NRWtGdEwyOERYbkx1MklFVmh5RGNUS1p5UFJFZzg1T3dnWDJIb1hqVmU4ZGdQYXpZUENyMkNHcEJGZkdmVEE4MXE3ZUd3eGlKb0prUG9RUDRWek1hR21DeldYcmVlNnJKQ1pzU21qMzQ?oc=5" target="_blank" rel="noopener">Brasil faz nesta quarta seu primeiro leilão de baterias: veja no que ficar de olho</a></h2>
+  <article class="card" data-t="Economia" data-b="economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos estadão ">
+    <small>Estadão · 02/12/2026, 10:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN21ncmdHdEJzSmRxVU95cmFyNTFrOG1aMW4wblRZOGNBTDVWTHFKWEZQb3Y3bkxLeGdrUVlWYXZoZDJCMm9mYjFCaXdJVzFVaVhEdDVmOVBhY1ItWkYza0lqN0xTQThFOGZsR21UQXpPUDA5c2dpajdwSUJKN3BlM0MzRFh6U0hTZm9FU1FRRVhQZkt1VmdPMk9FbXRGOEhTZHFTc2xrTVhmSnpGY1ktZEk4c0hkQmxUbTI3cXNtNG15Z9IBxwFBVV95cUxPcnNZYlZFLWE1OWFCQ3lUeU1kYTZZMFgxS0xSMVlQV3JJaDNJbl9IOXVJdHZRZXlrVG9BTVNrd3I1d3FGUFNoVmotcjBaMmRHNW05OXg4c25HUmdsY2RiNGlKM2ctUkJBYUtsaU1DUzYzdWpiSmp5OGVLZW1DM1Y3UDhVMFVfeXZ3VWE4aEpxX1FtUEtzaTBHb2NIcFpCMkt1YUw1cmxFLTBDRUFWTm9NQWl6NXRDZFI0X1VWMWdfYjNkdTBfYjRv?oc=5" target="_blank" rel="noopener">Economia brasileira recua 0,4% no terceiro trimestre, primeira queda em mais de cinco anos</a></h2>
     
-    <div class="tg"><span>Outros</span></div>
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="com revisões, crescimento da economia em 2025 passou de 2,3% para 2,5% valor econômico ">
     <small>Valor Econômico · 02/12/2026, 09:59</small>
@@ -182,15 +458,15 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="economia do brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos tradingview ">
-    <small>TradingView · 02/12/2026, 09:59</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiUzNUQXdLNS1GRHE0TnI0VmpaYnRWX2RIVmlKemROc1J2OVVsUEFYbFd5Ry1IRmFhZmdQV3dVaEZ2eF82MkwyeXlkcGpIZDFyMTk1cE1MLWFhTkFVamZ1Z1Zn?oc=5" target="_blank" rel="noopener">Economia do Brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos pequenas empresas &amp; grandes negócios ">
     <small>Pequenas Empresas &amp; Grandes Negócios · 02/12/2026, 09:58</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXzR3dHkxaDgtZDJBTG9meFlmaVk0OXMwV2R4WTVWQTZydGFsb3lYTEFfOE03SlJacXJaQmJ0UzMyempYNUIzLV9XbWxUdDVFYVNuOEZobFNyM0NSRDNtZjZ3Wm9vMTl4XzdseGhKSW4tcU8wdWh6NDBtLU0xREJEYUQyVnNEYnFxTE80ckxjRUlva19BNVNjN3I5dlBleHRNYnQ5UUVoTkdyUXFoc0dWdWhSaWZfd3FQR2hsVUVoaVgySzktaVBrMk5vWVNKR3NNXzZWa0hEbGTSAecBQVVfeXFMT0JqZWxHZTVQYmI2cEdiUlFtOGJaRjdfMFZmREl1RHRxYzRjTVZEc2lheE1NRnZ6MWZvNU9SZ0lULTFWRk5UXzlUWnZDS18xWVktVUZxTHI3Q25oY3JQYTMybWNYT0RCX2FvMGpqOTZ6cnJHZ3dXZC1nUTVzV0Jwdm1QR184SjFBWllhMHRvZzFNQW1OWFBvamVhbmQxU0FuODh0TnR2VHdIVGNNQVVBSGtJOEhlQW1WSThTWDVadEZlajFQQXN1UzNuSFlKRE5CdmMxajcydHR2cVhlamtJanJnak5xUjQ0?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do 3º trimestre cai 0,4%; comércio lidera perdas da economia brasileira viva.com.br ">
+    <small>viva.com.br · 02/12/2026, 09:55</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM21iZkJCWG5HYkFudG9IQWdiUFd0S1J2ZDcwMDI2TlREWDNOelozSURIOWREX1hBcWNFX29zOVotdnNUbHcyMHRDbkVId1BvUW5lMDl5bFQtZXp2dUtVVEV2eVU2TkFtbHN3NjZObzR6cEM2X2NCODNHSFZYM29kYl9pV0RSTHBjcC1ZdmVMMmcySlRUSFB1NHNLSE5IV2xJS1JmUWU5N2JnQQ?oc=5" target="_blank" rel="noopener">PIB do 3º trimestre cai 0,4%; comércio lidera perdas da economia brasileira</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -212,27 +488,21 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="economia do brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos uol notícias ">
-    <small>UOL Notícias · 02/12/2026, 09:48</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3JJRWFxbm9hTU54WTN6VGllaGhyNHM4cm5zemNDY0ZRVW9xTzBxckpoM01kVk82SWd1WUNOaUpXQUVIbXRiOS03WTNTelRtZnU0TXpLQ1RnVG9feG1JNzVGZEVUM2VhTjhuSk9aVUM5b0dYbzJRajgwaE1aRlFEOHpoT3FDb0hIaDlZdjFXTWFfVWFvakF3WkRYM1lrSzBGZ0tuclU5ZzlxRERWLVBWZXcwX1ROa0stbjJ0N0c2TWZpODFmMFRTOEQ0UHdRMlhEdTNTRmFfdmMzNmo5SldF?oc=5" target="_blank" rel="noopener">Economia do Brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos</a></h2>
+  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% no 3º trimestre; mas ms prevê crescimento de 3,4% em 2026 midiamax ">
+    <small>Midiamax · 02/12/2026, 09:51</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQUklfTkJuYjdxMzBWRk91OVY4OENnY0FFOUJvbVhMWlhKMnRJWHJtTkUxV3lyNTNGbElKR3dJTVBGQUhpME5SNEtndnFuRHBSN21rZng5ZElhdkRSZURkOG1XY21hZDc4OUJDZ2E3NXN5MXdPem9SX3Bld04tSDZYRnhnMk56dEtMdDdLN3AyTnFSRUdTOTdXQTNKb1NNdzNMcTNITEZmX3pjVW9i?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% no 3º trimestre; mas MS prevê crescimento de 3,4% em 2026</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="data centers podem gerar até 37 mil empregos e movimentar r$ 25 bilhões no brasil, aponta fgv rádio guaíba ">
-    <small>Rádio Guaíba · 02/12/2026, 09:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPVndoWU1sU2pYb1g4RlVCZmFORjRTUi1XUUEyQnltMVJuNTktUGt5cDg2MFZZRVhpWFJQVUp5Mmw2SmFqWXRRWUNuV2VVS3hDMmd3bk1KYlgtU2xTZmRYZUNWS09yMERSbmhXX05UQjlrazY3bk9oRFhQdloyU1VFTGpmc2RaMTdtakl6S3VPRi16QTM0SXVmeV9sSE9wTWZhclZnd0JDdi1mMEhhbTB2UTg0ZVU?oc=5" target="_blank" rel="noopener">Data centers podem gerar até 37 mil empregos e movimentar R$ 25 bilhões no Brasil, aponta FGV</a></h2>
+  <article class="card" data-t="Outros" data-b="quarta-feira, 02/12/2026 - notícias sobre o mercado financeiro, com álvaro bandeira jornal do brasil ">
+    <small>Jornal do Brasil · 02/12/2026, 09:49</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2tybWFDN0c2aFJOSXFpZ1hOZktVeWcyQTJkQV92R3IzMjFvR1Y5eDNwNU5lbi1EZUlPYmQ5VDFaczJla1FuTXMwM1phSUVPRlBFV0g1OFJQVmhlbmppZWY3V045ZGZjQ3B6MUVDMnhUREV6VlZZb1ZyLVQ3OXV3VndJT3BTMnMteW5ibVRWQTdId0VKeDhkTkNMa3VqUG9MQnVBUTVZWUUzeFFkblBESzVkQ0M4TmRuQ21EN1loOHFiWno0bjlWMGxONVVtSDNF?oc=5" target="_blank" rel="noopener">Quarta-feira, 02/12/2026 - Notícias sobre o mercado financeiro, com Álvaro Bandeira</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="ibge: pib do brasil cai 0,4% no 3º trimestre, 1ª contração desde 2021 claudio dantas ">
-    <small>Claudio Dantas · 02/12/2026, 09:44</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBzVmF0ekJ4QW5mUFVIekxaQXZnSThWNmNmLTJMTHZBOHI2dFMySjJQVzZneWJ0bU5nN3dzY25ya3JJb0RVUjFQaW9PU3k2ME1CNTZwbS1hTkhLZGhKNVE5YkRWWHBmNGVPSnJkYUZvOFUxcVA0a2l6UUxYWjdxUXc?oc=5" target="_blank" rel="noopener">IBGE: PIB do Brasil cai 0,4% no 3º trimestre, 1ª contração desde 2021</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="mesmo com clima adverso, pib da agropecuária cresce 6,5% no 3º trimestre folha de s.paulo ">
-    <small>Folha de S.Paulo · 02/12/2026, 09:44</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUxkU05pRm0yMTQ2MjJOWnpTTGMtOTNPb1gtbnpWNGszd2cyMWtFLV91YXo0Q21IaVgtZzJYeVVkTzN2VE5neS15VUJlUnJJZnIzdTY0YXNmRmFqdDRHSTk1Mm5aTC1EVEF6dUlxaTZ6Y3hxdXJ2YXdmY0ZIUUs5WGt4Tko0a19BYWRkZWszbFNsUVZOZFhJdnpEOWhDemJoYVEzWEI2d0xhUUE0TGw2VE93MjNMWkV4VDk2U2Rn?oc=5" target="_blank" rel="noopener">Mesmo com clima adverso, PIB da agropecuária cresce 6,5% no 3º trimestre</a></h2>
+  <article class="card" data-t="Economia" data-b="economia do brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos uol notícias ">
+    <small>UOL Notícias · 02/12/2026, 09:48</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3JJRWFxbm9hTU54WTN6VGllaGhyNHM4cm5zemNDY0ZRVW9xTzBxckpoM01kVk82SWd1WUNOaUpXQUVIbXRiOS03WTNTelRtZnU0TXpLQ1RnVG9feG1JNzVGZEVUM2VhTjhuSk9aVUM5b0dYbzJRajgwaE1aRlFEOHpoT3FDb0hIaDlZdjFXTWFfVWFvakF3WkRYM1lrSzBGZ0tuclU5ZzlxRERWLVBWZXcwX1ROa0stbjJ0N0c2TWZpODFmMFRTOEQ0UHdRMlhEdTNTRmFfdmMzNmo5SldF?oc=5" target="_blank" rel="noopener">Economia do Brasil recua 0,4% no terceiro trimestre, sua primeira queda em cinco anos</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -244,13 +514,7 @@
   </article>
   <article class="card" data-t="Economia" data-b="pib do brasil recua pela primeira vez em cinco anos sob pressão dos juros investnews ">
     <small>InvestNews · 02/12/2026, 09:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQUFZGbk42aGo5YzNiZkpmaXdzRjRWVHNNODcyX3NERVNvUlU1OTNrQjVGWUY3dklEeVZuUmpEOHlwS0dzQk5fSmQ0S0k4emljY2pHcjgzVklYaVE2MWZYRXo3N2dkVVUwb2U2bGZ6MllXcms2QU5PZnJfM3pBbUU4cUtSQTNoWVJqRlFFUkdqMWo1U1FjRDJYbUdzQ2JiYlhyNHhjbWY3clg4R3g0Z1HSAbMBQVVfeXFMTl9WUHh2SG9sdWFZWGprNWRsRTM1eExEQmlrOS1lNUZaYWx6dUtodE0zbzJESnk1VXI1TjFUQmFubGlKY3lsUTFDTHBUV29pSnhWSGRLSE9uS2swc1AxbnhxM2lQc2hDZWhwUU5xTHFlQ0ZKSzFKemFfcjBIR2tPOUxfdDZLWFZXelRUd3NzODY2aUFhTmJxNXFXX19KcVFHQzA5dlowNG4zd0FPdzRMaHRUQ1k?oc=5" target="_blank" rel="noopener">PIB do Brasil recua pela primeira vez em cinco anos sob pressão dos juros</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% no 3º trimestre de 2026, diz ibge jornal extra sc ">
-    <small>Jornal Extra SC · 02/12/2026, 09:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNbVFsX3pBbXFpMW1ad0FodV9SNnZmOHBvM3FzSV9ETEI4M0NEOXRDeVlzdWtxNkNXeEcxeC1acnpOaWh1aGZVOEJCTVdoU0pZUTBYRDVkMmdUZU8wd3NEbGpJby1mQk9rWXdBWFlmV0VmZFJBYTZxWDluTDlLU3dITnhMMjJJdlRJd2NINjMza1dEbF93dlhB?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% no 3º trimestre de 2026, diz IBGE</a></h2>
+    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1ZQeHZIb2x1YVlYams1ZGxFMzV4TERCaWs5LWU1RlphbHp1S2h0TTNvMkRKeTVVcjVOMVRCYW5saUpjeWxRMUNMcFRXb2lKeFZIZEtIT25LazBzUDFueHEzaVBzaENlaHBRTnFMcWVDRkpLMUp6YV9yMEhHa085TF90NktYVld6VFR3c3M4NjZpQWFOYnE1cVdfX0pxUUdDMDl2WjA0bjN3QU93NExodFRDWdIBswFBVV95cUxOX1ZQeHZIb2x1YVlYams1ZGxFMzV4TERCaWs5LWU1RlphbHp1S2h0TTNvMkRKeTVVcjVOMVRCYW5saUpjeWxRMUNMcFRXb2lKeFZIZEtIT25LazBzUDFueHEzaVBzaENlaHBRTnFMcWVDRkpLMUp6YV9yMEhHa085TF90NktYVld6VFR3c3M4NjZpQWFOYnE1cVdfX0pxUUdDMDl2WjA0bjN3QU93NExodFRDWQ?oc=5" target="_blank" rel="noopener">PIB do Brasil recua pela primeira vez em cinco anos sob pressão dos juros</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -260,11 +524,17 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="frança é o segundo maior investidor estrangeiro no setor produtivo brasileiro brasília in foco ">
-    <small>Brasília in Foco · 02/12/2026, 09:36</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQml6aUVSSk9namtlWWktcEpENkE2ZTBuLWJraHhwM0Q1c01RTjVYMGYtNklySWVnYjhFVElBek95LUxmUk9fdF9zT3lhMzdxRFVWRUJwcUFOVGpSS2RQeWNXamxrS0Vja0NKTkxZVmJzM2tScW9SaF9DWXlRMEMyM2Y3a1poTWtIeHFIbnVWWUNPeExQVU5aWG1jN195cTNqdjcyc1NWM0w?oc=5" target="_blank" rel="noopener">França é o segundo maior investidor estrangeiro no setor produtivo brasileiro</a></h2>
+  <article class="card" data-t="Economia" data-b="dólar tem queda com aval do exterior e resultado do pib no radar cnn brasil ">
+    <small>CNN Brasil · 02/12/2026, 09:37</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3FpcXQwNUpuNXplbTZoTzlxWS1GSEhpR3ozNUJqbU00aVBwU3g5M0Z5VVh5ZFV3TDJ2M1VXWmZuYWh2dHBBa3hVazczRjN0M0xwbnhaRHc2TmxGY1ZuSUM5OXlIRFVWdnJaSlpJVUEtTFgxbUd1cmVrdHJZSWNUZnJZdVlkbG5HY2Q4QTRoZFhQV1FjUU4tSHdWNFpKMWN0X3Q0MQ?oc=5" target="_blank" rel="noopener">Dólar tem queda com aval do exterior e resultado do PIB no radar</a></h2>
     
-    <div class="tg"><span>Outros</span></div>
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib cai 0,4% no 3º trimestre e desacelera para 2% em 1 ano poder360 ">
+    <small>Poder360 · 02/12/2026, 09:36</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPVi1kMUY4eTVITFhPekxwX0p2RnYxT3RHRVNGOEh5Zl9hajAwQzcwOHM3TklZeXZITFFvU09oa0tuazMtY2d3cXBCWVpKUy03R0IxMlp5WFphRGpVMUprNU5TNkJpNDhvMGdfbDF1ellndTNmNDZWSklqSHo0UFlVX05mR0EwMDdHOG5XcGhFTF81M2VTcHRvZ1h2dkZXUmlH?oc=5" target="_blank" rel="noopener">PIB cai 0,4% no 3º trimestre e desacelera para 2% em 1 ano</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="economia brasileira encolhe 0,4% e interrompe sequência de crescimento desde 2021 gazeta do povo ">
     <small>Gazeta do Povo · 02/12/2026, 09:36</small>
@@ -272,9 +542,9 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="radar econômico - em meio a incertezas, brasil se prepara para lei antidesmatamento para produtos vendidos à ue rfi ">
-    <small>RFI · 02/12/2026, 09:36</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGkzT2wwQlVzMHFCb3VjVjFNXzlnS0ZycnNlamozTUJxbkh3NGFyQkZINmExRFJGYzBlcjFxLU5fNC1mY3RJQzN1VHM2VF9WTWM0UE5uTWs5Rlg1WXRBUXFvVGtkUU9KcU5FR1lTMU56dEY3dW1INmVIMVNnV2RyYkdQd1VNYjFhcFFnZDZMTlQyc3MxMFJsSFJVNUtvbkxnUW8tZ1VyNU81cEdocEZQZkNMOFRCNGY3MlNjbDItUi05ZjQtLTJPNWRHbmY1aUxYc2pacmlCZ1lvOVFxbE9pZVRCUk5aazFCRVdLU1NEOA?oc=5" target="_blank" rel="noopener">Radar econômico - Em meio a incertezas, Brasil se prepara para lei antidesmatamento para produtos vendidos à UE</a></h2>
+  <article class="card" data-t="Outros" data-b="novo filme de daniela ruah (ncis: los angeles) estreia já em dezembro no tribeca festival lisboa magazine.hd ">
+    <small>Magazine.HD · 02/12/2026, 09:30</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQam5ZQ2dtYS1OeW1McnJadkltYTV3T0lOUjRKZEhLWlBON1FPSkJEeU52elJqUGNZQ3phNEg1X3RNN2VmMmtJdHVsX2lCaG93V2VSc3VQelRLR0t4blhYWXJTNmNKVkkyamxta1ZXSzN2d3FyOVJ6eE5vQzRnTUhBalpWT2lJd05ZU0UtdXZFLV9yNHMxXzRkVkNTSQ?oc=5" target="_blank" rel="noopener">Novo filme de Daniela Ruah (NCIS: Los Angeles) estreia já em dezembro no Tribeca Festival Lisboa</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -302,39 +572,15 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira recua 0,4% no terceiro trimestre, mostra ibge jornal de brasília ">
-    <small>Jornal de Brasília · 02/12/2026, 09:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0FyN0V1R2s5dEd4ZDNMd3FGRzk2cDFTNGIzV1I4MXBwODRhYmQzS2pxVXU2N3pqcG5zWGMzYkhUVDFtc0M5b1pLWGltMkxMRVNZUlZVazVZdG1qR21YaV9hNzM4ZnlpOG1IUWFYUmxUX3l6R25lcXM0RVk1bGRwMk1RTGZ5RVB2M2s2Mjc5bkxZdTN0Z3JGS0UwTzU1SU1nM2tyRldRVWkxem85VUt2UDk5UQ?oc=5" target="_blank" rel="noopener">Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre e registra primeira retração desde 2021 vero notícias ">
-    <small>Vero Notícias · 02/12/2026, 09:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOG5aMEEtTHpadEtxY2Z4eENqWjk4eVE2c25CVmNka2VTUEZFNDE0ZjZ2ZDZNY3lTcHpUQmlaY0VUNG9tenpEWWVpbHhpNjdFU09fQlpTT0ptZjF1YndqVS1yRnlWUFZ2YWYyVE9FcjFyX1k2VWphSm52SGJfbFJBZ1FuNmt0VjRQSnlFYlpuSG51b2pobDd5MzRNLWlqQ0tqaGUyTm11MUZsRVNsWXBRSm9icWJsSGRVUWVZ?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre e registra primeira retração desde 2021</a></h2>
+  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% no terceiro trimestre e registra primeira retração em cinco anos times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 02/12/2026, 09:21</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2hJTGcyTk5MdWZOeVBCYkZLS2h0M09Qck9JTWlyS2xJa25tc3JVWXpjZjhBV1RfNHQwcllpTmJ5NXdaeEo4MGhnSmRnMHVKWHlURC1ZLW9wNDlWV3Npb2NVa2s1bUEwRFNaUjJpeVZzZG1CYUJwM2tMWEhkRk9acVpuSUhUTU9KejN3YUNHdk1ERWZ4dnU5dFJHNHJiU1lmM2I4NFJTZGJjYlJnN1BBdkkxc3l6UzZiMEVUQw?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% no terceiro trimestre e registra primeira retração em cinco anos</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="a economia brasileira recuou 0,4% no terceiro trimestre de 2026, entre julho e setembro, na comparação com os três meses anteriores. os dados foram divulgados nesta quarta-feira (2) pelo instituto brasileiro de geografia e estatística (ibge). foi a primeira instagram ">
     <small>Instagram · 02/12/2026, 09:20</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhcTlDRG05cklCVDVSNkdwR0NIWUZoRGt6dlhzM2EzaDloSHU3WlhEbGRGeHRiVmliTmJJODFFemR4VXVRQ2xtUzFQRkkyOVNvdEE?oc=5" target="_blank" rel="noopener">A economia brasileira recuou 0,4% no terceiro trimestre de 2026, entre julho e setembro, na comparação com os três meses anteriores. Os dados foram divulgados nesta quarta-feira (2) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Foi a primeira</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre brasil 247 ">
-    <small>Brasil 247 · 02/12/2026, 09:17</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVlFeENpUHdhYi1FLVNtTXMwMVFjMUtsc2xmb1JsWjZvTWFUVWJZYXFGYldGUDdta29QTnNfcmlrLVA5NWJnMWJrZzVOTml4SVJYY21uLWhMaDE3RmkybEgtWHMzWXV1SXFzS2doMDVXR21oVml1NTFBQlJiZ0UtWVZYVk5FRzQ?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="comércio derruba serviços e pib tem primeira queda desde 2021 campo grande news ">
-    <small>Campo Grande News · 02/12/2026, 09:17</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUYwVW1MS2ZkLVN4b1Z0TmQ4aXUxWm4zcHVwMHE4T01KdDk4Q2xEM2gxbTRuQVplYkoyWjU4MUw0N1N3bzdxRjNYNEo5ZVpLQkc5WlRlTW9tNFJzTU9wNjl2WWs4OWtBclVwQ3BNR25ubWlkbEFXZENxaHphTGZqbnQyamdvdm1XNDVNUnhZYzJpVjVHd0o2WjA0X2lCYWJnS1hqUzVSWm4?oc=5" target="_blank" rel="noopener">Comércio derruba serviços e PIB tem primeira queda desde 2021</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="ibge revisa para baixo expansão do pib no 1º semestre e em alguns trimestres de 2025 o globo ">
-    <small>O GLOBO · 02/12/2026, 09:16</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeTEta2xxZG5qS1F3MWhvUktJQVJ1MkFEcWF2N3FEbzRKQ3RnZzBxdmEweHhWdE5POWl3Wmk5OVUyNEZZS3czUmZYeGZGTkwwTlBwQl9MblNwSDFXZzBtT3FZTzlRSGU4b0ktWEQ1cmprbjBOcmk0RzR1dFhldFYzLVFJYzFkel9fX2hla2NTSGhqN0FJaXZRbFc4RmdYNk5id3phNDFtX0hUdUhBdmlzS2o0Q3ZYZnNrT1BiMjUtcVVRTmxyUURpejN0ME0zTFp5X1dCankxX0RvdFRPcEHSAewBQVVfeXFMUFptQlN6alA5NlFCU3kwUksyV2c5b01PcGJsWXRKckFTM1Z1bVlodW1TZGd1ajd1YXNVaVhSbE9zaHFrbjNWVVhaUUg2VXBLcGhhOXRTVkZUN3FwWjltWHMxYkFtOEdQMXFkNGNoR2RFbFlPUUZEQmxENDdXSFFIZHNGYlpxSWNLT3NKeng5WS1jbTFuMW9IV3h5dlZMMmUwLWx3aEM2U3U3VXRLR3R6VUxWVGktUF9JaktTZEtnYlliMXVUSzJNYlY0UVhWME4wLTFJQl9YRjc2bFlBYmctTHJyVW9NcTJmWkhNNWw?oc=5" target="_blank" rel="noopener">IBGE revisa para baixo expansão do PIB no 1º semestre e em alguns trimestres de 2025</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -350,21 +596,15 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
+  <article class="card" data-t="Economia" data-b="pib: economia brasileira encolhe mais que o esperado no 3t26 e registra primeira contração em mais de cinco anos money times ">
+    <small>Money Times · 02/12/2026, 09:10</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0FDVEVCYV9FOG1IN0dfLXdxOFc2Sm1EQ3hoSFFiRFpoRTAyZXlIckdyb2d5OFJiMmFRTnJDdG04d1duaE81Q0d2ZEVycENPbjd1QlNZd3NSM0dLdDN4T0FNN3VvQkxIdUJxLWNJTjA1aDVETExWVFI4TGc4OVdZNzVBdVpZYk5ZNElTSER2eEp6cWVQc1pRRncyX011NG1ERkl4RzZEbzQ?oc=5" target="_blank" rel="noopener">PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no 3º trimestre e frustra mercado bpmoney ">
     <small>BPMoney · 02/12/2026, 09:10</small>
     <h2><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHNZdk0zc2YzLUMtbEpjRndid20yeVJXWkJCRWNwa0dwQVdLMzJvVm1xVjk2N3Vtd1BjcUJ1dDUxMlZiTjJHODBOREV6azNxSUhqS2lERDNKNDNSdFp3dDdCSHRMZ0IzU0lfRnFsRDB2VU1zYzUxeHV0bG1sZjJoclRUbzdJRFhTN0JyNXhLdEJPaDA?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no 3º trimestre e frustra mercado</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira contrai mais do que o esperado no 3º trimestre de 2026 money times ">
-    <small>Money Times · 02/12/2026, 09:09</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0FDVEVCYV9FOG1IN0dfLXdxOFc2Sm1EQ3hoSFFiRFpoRTAyZXlIckdyb2d5OFJiMmFRTnJDdG04d1duaE81Q0d2ZEVycENPbjd1QlNZd3NSM0dLdDN4T0FNN3VvQkxIdUJxLWNJTjA1aDVETExWVFI4TGc4OVdZNzVBdVpZYk5ZNElTSER2eEp6cWVQc1pRRncyX011NG1ERkl4RzZEbzQ?oc=5" target="_blank" rel="noopener">Economia brasileira contrai mais do que o esperado no 3º trimestre de 2026</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil recua mais do que o esperado, em primeira queda desde 2021 o tempo ">
-    <small>O Tempo · 02/12/2026, 09:06</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNVUtHRGtpZGlFYWszamtibkJ0QUhHdk5iRUZEdEF1c0JIU3BVdEk0X1lJTjc2UDBWbEdWX1N6VldrZjdNcUJ3T09BcnJ6emMtdUZ4dHlRSEJSZmtHVW5ScTlkYm0wd1RvdWR1ZXhOMEMycmpvZVZ2d0t5cmRJckZ2VG9LR2NwYm91MmZBRmRHR1hJSG1sQktUOWVZMHZTVHpmQm5QN3Z2S2tya3l1ZnNiOGd0YmpyekE?oc=5" target="_blank" rel="noopener">PIB do Brasil recua mais do que o esperado, em primeira queda desde 2021</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -373,12 +613,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHg0T0RMNFVJT1VmSzFISm0tUWZsWG11dGtPUlFBUk50cjNtclUtNGVsaDlMemFSRVNrOHpfWmNUYXFnbEEtdG82MHFwVDhJcjVzRnFyZGJBRTJSemZobUVkRkpHTUN6ZWJqdG9jdGRYSDhrdmg3UFd3Q3AzYy05cjRseWNFWVJzRDU1VDZacnAyeXlKMkV3RWM3MmRpVF9QczNWbE54VUZSZlN4N3h5QllRdzNkTnVuM0M2NQ?oc=5" target="_blank" rel="noopener">Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="com trabuco, banqueiros veem chance do brasil retomar grau de investimento opinião em pauta ">
-    <small>Opinião em Pauta · 02/12/2026, 09:03</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOcTNhQ1NlQkhuWE9MMzhzbUdvV3lCQ0sySGlQLWw0TFJkZF9KZlBRWVFjbk1xNGN3eGZFaGppU2s1eHFRalpvSmJEd3JKcWd2UFlnTl9EUHM2YlFFb09aWlNHLW5seVFJQ1lKNmZTczdTVEVMN3pPRFFRRFVHVVBxaEhTcjAwN1J0MVNjbnpyUnpvUklGcUJ2QW5nMUZJWkZJaXZjdF81cw?oc=5" target="_blank" rel="noopener">Com Trabuco, banqueiros veem chance do Brasil retomar grau de investimento</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="pib brasileiro encolhe 0,4% no 3º trimestre e amarga 1ª queda em cinco anos uol economia ">
     <small>UOL Economia · 02/12/2026, 09:02</small>
@@ -404,33 +638,21 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira cai no 3º tri e pib retrai 0,4% entre julho e setembro band ">
-    <small>Band · 02/12/2026, 09:01</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQkFQX3B2MldEM0o2NDMxOVVoekZoenAzRWNjb2JOQXpPNDdmLXFHLTNMOE5lcDdIYkNPUXBTb0pRTU5mRUR1bVhZUDFQTGFXa1dnNU1hTVdzZ0xJbW1odmZHdmlIZEhXNWZTVFdhWHN5QVpoOHVjb2FWbjVqeDg0d1piMi1HcjFNbUtFOXVDYmZRZmdoelFEZGVob1FoRXhPWThkU1BIMnY?oc=5" target="_blank" rel="noopener">Economia brasileira cai no 3º tri e PIB retrai 0,4% entre julho e setembro</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="pib do brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021 folha de s.paulo ">
     <small>Folha de S.Paulo · 02/12/2026, 09:01</small>
     <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxORTRlVmxXQmpTSEV2aThZdXZfaVdEN0l3cVdFM0FvRjVpeWxMUkJlMndBa0s2MldjYURCakNmRXdtZ0hTT3ZsdkhYYURUWGpPX3h2Uk5iUlFJUzFEaXBrY2l0NU1DdzJjMGhkNmtxcFEzNmJfVmFhYmNfdjBTT1AyUm8zbnVXV1daQm5BNzJwcFloTFFuZDh3SkFBN2kzcUE3UDJmd1V3?oc=5" target="_blank" rel="noopener">PIB do Brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib cai 0,4% no 3º trimestre, na primeira queda desde 2021 g1 ">
+  <article class="card" data-t="Economia" data-b="pib do brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021 g1 ">
     <small>G1 · 02/12/2026, 09:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUV3Y2Iwa3hwOEtQN2Y1ZHotNDZVd2RZQ1U0VS1OcFhDMmIyMU81Z2x3bjFydVlFWW84QXFXdDlxSTdVMWJ1dHhiZ3h5X1BmcjF6QzZ1NmxkSkZUYmFBdTktU1NYVl9rb2NFUXhMRjJ4UUZtRVAyVWhyVjBXd2J3cHVR0gGQAUFVX3lxTE5FY3R1RGNIbnFiY18waVdHWFBJWmhpRzM2UFFjY09oNk43X2FPcVAwZHJLZG1CUHZWZTNLcGFUVHJVX3NtN0RSS3BFYlhqR2Q5TnIyNm5MZ3VCU2I3a2VLUFRYa1I1bzJNN0xrX3B2M1ZLUmxVNTVWaEtnRDlBOUI4QnRMeFcyWXY5ckFXU2U5Xw?oc=5" target="_blank" rel="noopener">PIB cai 0,4% no 3º trimestre, na primeira queda desde 2021</a></h2>
+    <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUV3Y2Iwa3hwOEtQN2Y1ZHotNDZVd2RZQ1U0VS1OcFhDMmIyMU81Z2x3bjFydVlFWW84QXFXdDlxSTdVMWJ1dHhiZ3h5X1BmcjF6QzZ1NmxkSkZUYmFBdTktU1NYVl9rb2NFUXhMRjJ4UUZtRVAyVWhyVjBXd2J3cHVR0gGQAUFVX3lxTE5FY3R1RGNIbnFiY18waVdHWFBJWmhpRzM2UFFjY09oNk43X2FPcVAwZHJLZG1CUHZWZTNLcGFUVHJVX3NtN0RSS3BFYlhqR2Q5TnIyNm5MZ3VCU2I3a2VLUFRYa1I1bzJNN0xrX3B2M1ZLUmxVNTVWaEtnRDlBOUI4QnRMeFcyWXY5ckFXU2U5Xw?oc=5" target="_blank" rel="noopener">PIB do Brasil cai 0,4% no 3º trimestre, no primeiro recuo desde 2021</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos o globo ">
-    <small>O GLOBO · 02/12/2026, 09:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNQnpYYXcxTHRPekltdllYTW5CTzE1c0tUelJwdTF3d2hSaUl2LXVYX29rOTRDdDA3d1lPM1N2MVgzdmw1clloMGg2Rnp1ZmZwbmVrZS0yYXhsNExMMnZjX2dGUjc1THBaMWJYSmdCVG5VMFB5YlZHbDdXb1d2V0I2ZDdiX2pHVWszNER4dFJlOWQ2bVNMZjFseTViUFdIMlV0cnRaWWtIMl9QS29vc2x5dUJKd3ZPMHBDMFE4dy1R0gG-AUFVX3lxTE1CelhhdzFMdE96SW12WVhNbkJPMTVzS1R6UnB1MXd3aFJpSXYtdVhfb2s5NEN0MDd3WU8zU3YxWDN2bDVyWWgwaDZGenVmZnBuZWtlLTJheGw0TEwydmNfZ0ZSNzVMcFoxYlhKZ0JUblUwUHliVkdsN1dvV3ZXQjZkN2JfakdVazM0RHh0UmU5ZDZtU0xmMWx5NWJQV0gyVXRydFpZa0gyX1BLb29zbHl1Qkp3dk8wcEMwUTh3LVE?oc=5" target="_blank" rel="noopener">PIB do Brasil recua 0,4% no terceiro trimestre, primeira queda em cinco anos</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="corrida dos pibs: brasil voltará ao posto de 10ª maior economia em 2026, diz fmi o globo ">
-    <small>O GLOBO · 02/12/2026, 09:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbFk0Z0RUWk5aYVZUS0hoTzZnTWZsaVkyV2ZJTXBJU1o0MWdIZTFtcDlJVlVoTDFRZzVFcUd5azR5bHhSMEtpT2piNVJjZWlBX0FnRWxfNGtsbVRkNm1rMEdPcDd0RC16TlN0S1dyaElIUmo1bDVxZ3FGaERIOXc3ekpxcDlXRURMSkVIOVZNamdLSmc3Ym9TQkJzVnpXZ2dzYnR2aHQwdnJjb05xMVllNkJURTlTOHJvUnpsalBKenk0Z0VNeGMta0M3SGNVNDdxVDA4TTd0OXEtRXhPdGg5UTJn0gHiAUFVX3lxTE9sWTRnRFRaTlphVlRLSGhPNmdNZmxpWTJXZklNcElTWjQxZ0hlMW1wOUlWVWhMMVFnNUVxR3lrNHlseFIwS2lPamI1UmNlaUFfQWdFbF80a2xtVGQ2bWswR09wN3RELXpOU3RLV3JoSUhSajVsNXFncUZoREg5dzd6SnFwOVdFRExKRUg5Vk1qZ0tKZzdib1NCQnNWeldnZ3NidHZodDB2cmNvTnExWWU2QlRFOVM4cm9SemxqUEp6eTRnRU14Yy1rQzdIY1U0N3FUMDhNN3Q5cS1FeE90aDlRMmc?oc=5" target="_blank" rel="noopener">Corrida dos PIBs: Brasil voltará ao posto de 10ª maior economia em 2026, diz FMI</a></h2>
+  <article class="card" data-t="Economia" data-b="dólar sobe e ibovespa cai, com queda do pib e reunião entre trabuco e durigan no radar g1 ">
+    <small>G1 · 02/12/2026, 09:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBrenJFbkQ0N183RnhoTFVkR0J1cm8xT1VoejJrcmRaYjRFMllQdDRJRFdXYkhoU2wtblE0VGl2SFdhWllGT25fWmlVM3JMaElpNHF2VlBrYzV2Njl6RVBzbTJBV1lDQjFyWkNrWktzYnZFdlp4dFZaONIBhwFBVV95cUxQSW1XWEU5LW9LTzBrS21Ldm5pR1BXdVJoMVlNUHVXQ0thTkNLOXVpZENQZzNma0xURk8zOUJRX1ZqUnNDWFh0VldyTmtVUUtOaVVRdGVMUmUyRnhjczE2Tk9WRHhVdkw5Q1lwWVJ0eDhJWVoxcXVCMVMzQkstVVh4VnhSZ0hrUFU?oc=5" target="_blank" rel="noopener">Dólar sobe e Ibovespa cai, com queda do PIB e reunião entre Trabuco e Durigan no radar</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -452,11 +674,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Varejo" data-b="ruptura nos supermercados recua em outubro e atinge o 2º menor patamar de 2026 sa+ ecossistema de varejo ">
+  <article class="card" data-t="Laticínios|Varejo" data-b="ruptura nos supermercados recua em outubro e atinge o 2º menor patamar de 2026 sa+ ecossistema de varejo ">
     <small>SA+ Ecossistema de Varejo · 02/12/2026, 08:29</small>
     <h2><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHhKc0V0ZGtkNWRRUEhiTDRiR3F6c19ieTVfaC1TV21EbHFCRWU3ZFg3M09YSkJkQnFEXzM3S3JhWC1RU25Zd2JhcWk3M1dQUmhxajJXSEdWNXU2QXUzNllZY1VsS1JVX1BLZEw3MlkxNmQ2T3I4Tld0eEVFRDV4STlXTTFodXMxbVA5SjFtekdhUQ?oc=5" target="_blank" rel="noopener">Ruptura nos supermercados recua em outubro e atinge o 2º menor patamar de 2026</a></h2>
     
-    <div class="tg"><span>Varejo</span></div>
+    <div class="tg"><span>Laticínios</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="enfraquecimento econômico | a economia brasileira deve desacelerar em 2027. silvia matos, da fgv, alerta para risco de recessão, enquanto andré valério, do inter, vê estagnação como provável. claudio considera, também da fgv, discorda do p instagram ">
     <small>Instagram · 02/12/2026, 08:10</small>
@@ -470,12 +692,6 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do 3º trimestre sai hoje com mercado de olho no plano de trabuco tv sim brasil ">
-    <small>TV Sim Brasil · 02/12/2026, 07:41</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXBZU0JxdHIwemlqVTdtRE9EeGd2ZlFEajFHZDhSVmRpYWNHV2tNYVYyWkRIOEltNmFpWHV0R29vNVlWdUIyc1ZYQzJJcmMxN3NtXzdjcTFXSU93LXk0VFZ0OUcwa3Eyc1RrS3JHVUczbGdmY3BmMy1sRnhlS2plMFpvVmxZSERYU0lHSHVkMDRUbm1MTnFBOTJlYThrTnFGMDBYNkFKNnBIVEppZHBIY1NIdw?oc=5" target="_blank" rel="noopener">PIB do 3º trimestre sai hoje com mercado de olho no plano de Trabuco</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Diabetes" data-b="falta de insulina expõe jogo de empurra-empurra entre prefeitura e governo do acre ac24horas ">
     <small>ac24horas · 02/12/2026, 07:37</small>
     <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxONGhKOEhuT0RKQklqMjdVOVYyQWd1ME9TWG9aelA4R3JwbnlnQzNrbXo0X1lTd3VxZmxjYmNYeHpUYXIyN3VIbEFjLVpZZDBrNXkwNktmWS1iS1NFcWVQbUd2VUJsUlBlcjBiZ1BDSzZMY0VaQmFWczc2UXp4RXJ5QXBYZ2FlaHVTbXBuQVFxRmRhbjNxMHdkMjJEdGpOX2RmTkJ0SmtzVWMyOWRLVUYyZlpIbXItMmfSAbwBQVVfeXFMT1E1QmhCaF9CR3lTRENUUU1aNE5wU3JnbGlkVUlKWXNDZk5nTW5zZDRQdFd3ZmlhNGZISGkwUllvVW1KRWN6NHQ2TmZhVV9LOVlLbktrbU1tbWxRaVM0LWgyX1RSWDFfZ3dfMW9IVEJMY1NUaWpVNzVBaUFBVUwyNWU0LUJGb0hMNnYyNGVaNjVyVENtc3h0aEZjd2U2RmFybEhwVFBrcDg5SkZnLUZST2huX1VueEtrRkpJOGU?oc=5" target="_blank" rel="noopener">Falta de insulina expõe jogo de empurra-empurra entre prefeitura e governo do Acre</a></h2>
@@ -487,12 +703,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlB3dmVSSThCdTZ4d2xjT1JBeWc0ZlVkSEZJZTRGXzBGSE5Cd0FVR3g4X2NFUlFTRERYamY2X0VRT2NFWU4yM1lBU0RhRFRWTHpiTXByZDZEeFNOcUFzaTNNeHpjczFWMXVBNDBrQVQ4YUxtVVBTa0VUMXpyMG84TXN5TVhBUzlOYmcteUwtZGFGSlZsWnYwMVB1Y29rQmoxdXlVYkUwT0g4QmNsMjJjdGZubUlkNnJ1UmNoT2RyeXhvYzRlLXdhN253bEs0MjJKUW5oS0REOHE?oc=5" target="_blank" rel="noopener">SuperMaxi mantém ruptura abaixo de 5% e cobertura de 17 dias nos itens de maior venda com tecnologia da Nexello</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="juros baixos e transformação das prioridades econômicas do estado | por nilson weisheimer jornal grande bahia ">
-    <small>Jornal Grande Bahia · 02/12/2026, 07:26</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMXIydm1vM2xtVEFNYndOcFJuODd0bi1nUVFpTHZXeldQLW03NEctRkxuanhJSWZUeUJEVndINTBjNC1yZ1FGRV9zZ19IUGdHd2oydzhhNHU0SUdKb2h0VUNLYkxqeTlrX2psOUh6eE1ycTBDb2VwbGtJQ0tmTXlxQ3l0VVJVVUtCN2Y1M2dhLXNWZmNWU09rWXpHWEYtUGlQd2h1RWRaTDU3SDBfMzVSczh0TmUxZkhzcEpWQlpyd3V6bzVsWUNZSQ?oc=5" target="_blank" rel="noopener">Juros baixos e transformação das prioridades econômicas do Estado | Por Nilson Weisheimer</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="cbs aparece em mais notas, mas adesão de empresas avança pouco agência brasil ">
     <small>Agência Brasil · 02/12/2026, 07:02</small>
@@ -506,21 +716,9 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="paraguai além da crise: por que a economia real continua no radar dos investidores gazeta do povo ">
-    <small>Gazeta do Povo · 02/12/2026, 07:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXNWMFlUUmpHRmV0SjJSNHNDd0lkQ1ZIb19fSlJaV2NuLUdPQkFwQW5RS3NZbnplZjNRSDd6SnQwcDd3TUFOWEw3NEhJVHNHUVZ0TE1seWY0b3BxXzQ2WHRFMGhXYWFYVGFpWWJOX3VkTTFScHl2cGlxOU1wZmM1dGtSWktlbkZjWWhzMlFTZTRxb1pvcHhTQ3dPVkZ2bGotVERrVWFnNGxTRnZnaW1YME94ajhnQ1ZrUXlaZEFhUF9mWFR4RzVac1Bn?oc=5" target="_blank" rel="noopener">Paraguai além da crise: por que a economia real continua no radar dos investidores</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="o que saber antes de abrir uma agência imobiliária em franchising a bola ">
     <small>A Bola · 02/12/2026, 06:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPLURGRHRSSWIxUUxIcnRvWlFNbHJ6SzZ6WV9mVDlfMS1DbEswa0pReFNDbEIzdkZ2OGtKem1CNjRZSnpLcTZhU21uYXhJdEs2aFg0RS1jRzR0TlFmQTctOWttOHZDRXNtalBxal9ZQ09XVE54cnBWZFJ5THVaUGJFVXVJV1lrWU4yT1ZaZ2o1Q0NEaE5NcmZERHAycmkteDhpem1aWEJlXy10NllIbUlZYjdDMElBZw?oc=5" target="_blank" rel="noopener">O que saber antes de abrir uma agência imobiliária em franchising</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="trabuco cita pacote de ajuste já sancionado e aponta redução da dívida pública como prioridade de sua g... jornal do brasil ">
-    <small>Jornal do Brasil · 02/12/2026, 06:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQdzBRenpJOU9VX3ZKaW0xLTU0eDNwa2lXSG45elV6ZTZLRHdNbTgtb1UzWklnaEMwaS14eUhOYmdwWmFzWnFNdUpWRUktWGJwVTBkSmRXcTdrODhiWDAtVks5by0xSHV2SmFsNEs3Z0ZHNGt4NmhzSUZJUlJpX1h1SDA4SHZveU1KNjlqVU5pbUdpRmw5R3VxRVljeHBULXVrbURVUHJVbi1paXVJTzFvR05xOVZ0RjFwV3lNX0c2MNIBvwFBVV95cUxQdzBRenpJOU9VX3ZKaW0xLTU0eDNwa2lXSG45elV6ZTZLRHdNbTgtb1UzWklnaEMwaS14eUhOYmdwWmFzWnFNdUpWRUktWGJwVTBkSmRXcTdrODhiWDAtVks5by0xSHV2SmFsNEs3Z0ZHNGt4NmhzSUZJUlJpX1h1SDA4SHZveU1KNjlqVU5pbUdpRmw5R3VxRVljeHBULXVrbURVUHJVbi1paXVJTzFvR05xOVZ0RjFwV3lNX0c2MA?oc=5" target="_blank" rel="noopener">Trabuco cita pacote de ajuste já sancionado e aponta redução da dívida pública como prioridade de sua g...</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -530,9 +728,9 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="startups no brasil: mulheres são mais eficientes, mas recebem menos capital uol economia ">
-    <small>UOL Economia · 02/12/2026, 05:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVZLQk0xMDYyQkRVd3Bycmh2WWQ1cTgtdGJpZzd1NHFXQlpDSVhTdlNPZUtBUEg4RXc5U1dUVkl5TWpzM2NSSGJGNHBMd0J2bjFzaEt4c0FZT2JIYVBOVERodWV6dno1TFFNMlkwM2xIVnUtZXY5VXZ5WnE3M0dNd0xJU2o2QjZVeWZyTll1S0JRV2M3YlVfSzdKVVc4TzZhT0pMZFd3UUl2QjBuaThHbEc2QlZjaldqVU54alpaeVFodjlpZk8tZ3hR?oc=5" target="_blank" rel="noopener">Startups no Brasil: mulheres são mais eficientes, mas recebem menos capital</a></h2>
+  <article class="card" data-t="Outros" data-b="o que saber antes de abrir uma agência imobiliária em franchising sapo ">
+    <small>SAPO · 02/12/2026, 05:50</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3p1Yi15NTdBVXNRZUJuODN2VVRpVmdXRVN3QWk2ODJJdzFpUDcyOWZuVlVJNExvRkdHMmZURFdJTXRUQjJqbnJQY01kTHFFeWc2Szk2SGUxTUNvVklTWU4xUHZNaHVobW5XNV84anUtSmN5cGphNEhQUlQyeGZuRjc2VHpSYlowMXdHUnRyNU81aTMyb2tYNDkzNnJ6bGs3TVpxSVlCeFBpa0NXeFNNX3lzZw?oc=5" target="_blank" rel="noopener">O que saber antes de abrir uma agência imobiliária em franchising</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -541,6 +739,12 @@
     <h2><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOX05fRXFneHVWaC11Vkc2OGs5TmRBSDVhMFc3QzRSWV9VQkZaOTRKOThaYlBITkdKNllCY0Y4WFNQcGRRUjkwaEN3WndoZjRiS3RQM3YyakdSaWw5N1V4bEZ5eEtLakFKdkZYYWo1dEI0dFNHZktmS2RTQUNvTEdQbVh3bmRmNHBiT09JVHVRbXNsRGtqWDlLRTBlZzljbHZkd3Zzd2VNVzhTRzFKTWVaRGttUDJRY2tpLVZWZXNPS1ZkOVpF?oc=5" target="_blank" rel="noopener">Microsoft lança Copilot independente, sem necessidade de licença do Microsoft 365</a></h2>
     
     <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes|Varejo" data-b="com mariscos chilenos, grupo da costa rica quer conquistar supermercados dos eua forbes brasil ">
+    <small>Forbes Brasil · 02/12/2026, 05:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPVnZQU0RoazlSSHduMmQzaXBDVjJoUGMzU21HQjN1N0VZa0VlbXFnSmsxSkRVMzc1QVczZE12T3RWWnNJcTJXV05BWmJkcS1tM2pVbkprWXBmWlRPZVNIMXFua2RORy01Q2lKaVQyM01HRFlOMldPc25VY2VWMkdHTWlUSkdLdWJEeG1pSVFucjltMVl1TGtUdWxkYV9jX19CTEc0bXFzWThuSzFpV0dlbjF1S0FtZmdLcmQwT3RCTQ?oc=5" target="_blank" rel="noopener">Com Mariscos Chilenos, Grupo da Costa Rica Quer Conquistar Supermercados dos EUA</a></h2>
+    
+    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="o brasil na economia global do carbono valor econômico ">
     <small>Valor Econômico · 02/12/2026, 05:00</small>
@@ -554,24 +758,6 @@
     
     <div class="tg"><span>Diabetes</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="jpmorgan reduz classificação de ações do brasil para neutra em portfólio para emergentes portal do holanda ">
-    <small>Portal do Holanda · 02/12/2026, 04:48</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenJqSk5iSXNzM0VUYlJyY0VLd0VtZlZVZFJtbGQ5QUt0YXFZYVlCdGI2S08zRk5hSE1LWlVsNVZLU3RHS3VsNllrWFdESS04SFpuZHlCdU9QWU16R2IwTVJZQVUyRDQxNE55SXJaM3NhNmlXaDZPSjBMWDhTWU9ndV9IUTVCdmROSklJRmhoYU5vMjZvdXNscnpjeXhSd2hKcDY5eXFnWjA3bUNkVEFyR1pLSmtmRURYZDdpX2NfMkFFVGg4X0NJeXJCQ1BuTEZZX2JZ?oc=5" target="_blank" rel="noopener">JPMorgan reduz classificação de ações do Brasil para neutra em portfólio para emergentes</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="dinheiro esquecido em bancos chega a r$ 6 bilhões no brasil tv sim brasil ">
-    <small>TV Sim Brasil · 02/12/2026, 03:49</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzMwc0g1ajBTbUFaNlNlWm43dTU3VlhEdWh4U3I0M19KNzlEeUxTM2dsOHczc3lnQzl3Z0U0X1hsUzc1UGo5Tzh2c2dDN3pwMXVyR0hTdWVCRkJFX29OOEZyV3Fodm5lcHlwSUViOWhMZ016VmFiOGxfdEwwNElWQTVZak9fZURGUXFyeXlPTmtPa2I5X0lOeFVDRnpnVGtmS3V4cGYzOEduZGU1alpR?oc=5" target="_blank" rel="noopener">Dinheiro esquecido em bancos chega a R$ 6 bilhões no Brasil</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="trabuco conteve crise de confiança nos mercados de capitais, avalia eurasia cnn brasil ">
-    <small>CNN Brasil · 02/12/2026, 03:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlAta1ltXzhjMjI5cld3N0NOQzdTODg2Sm9Va1FBNmVVc1p5NXY1dUl3Y2U2bzF4UHdFaVgtYkxYNEJwMjUtQWFUc1dDdGRKVk52NEVRS2lNQnVyTnh1VXl0Z1dibGpBSDhFa0YwRXJ2LTduYTBvaDBfZ0N0Y0F1ZXd4LUYtYzhCUzRWTzVubHlfWFVhbVZ6U3pTNWpYczlESklCT0FvaUZPX2VJX1Jvek81dnRQLXVVSEE0NVpYYU9kUk9MVlA0Y0phTXZxZw?oc=5" target="_blank" rel="noopener">Trabuco conteve crise de confiança nos mercados de capitais, avalia Eurasia</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Varejo" data-b="gigante do varejo anuncia o fim de 14 lojas sem caixas tradicionais e converte outras cinco para outra rede de supermercados do próprio grupo o antagonista ">
     <small>O Antagonista · 02/12/2026, 03:23</small>
     <h2><a href="https://news.google.com/rss/articles/CBMinAJBVV95cUxQbmRKUlc3N3JTMkJLTGF4MzRvckhVeHIxbldrOEh5dU1zcHdCVE0wbG9kUGtlUXFuaDZQQlpETnFISlo1VnJGRHRiOEVSUWxTbzNMclBxeF82WXg3OG5oWE9RbkcyTElYcGFnTzVfUzFLRFRBUmFtd3JWMVQ3ek9iYm5rRkU5WE1UWFpWd3MzWENrOV9BM1k3NGVVeEZEQ2pFMDlKLVU1bmtTMDAyaXpaenRsT19nd09qYUJLRnp0YjBpX0YxaGhEM0JqS2ZaVUwwT3FNNWVBZ29lSGpLQm1JR3MxekdFYlBTODJUcDFnZk5SYm5yRWVWamFKVmpHN1BERTJ4N2thQmFGZWdlb3dOQ3VkeTROQnZyanl2ZQ?oc=5" target="_blank" rel="noopener">Gigante do varejo anuncia o fim de 14 lojas sem caixas tradicionais e converte outras cinco para outra rede de supermercados do próprio grupo</a></h2>
@@ -583,192 +769,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2tmQUpPZUczbVBpUU9NNURLeVJYdmoxdllqQlI0VGxuQ3JYTFhCZV9xR24yeEFheW51VkdhaFI5VlhJQk9GR2E5OFFZNzdvVW1sVzREWmZiTlFNMFY3dkJxUHdNN19NUEJaTGhqMVpFR0ZFTmJ0RWFiZC1kbXR3V3RlRm5XX1JrNFBON0Vhd1UtQjNJU1pSOWh1MGI5NmN1ZHpTUVFUTk5WeXlwS1pnSnpLamZacVdFTUtuSjhOa1djTmlCYWxTSzRLeWRYSjBTNUFWU2tVb0w?oc=5" target="_blank" rel="noopener">Mercado de Ingredientes Alimentícios Fermentados Processados até 2035: demanda clean label e à base de plantas impulsiona o crescimento - Notícias e Estatísticas</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="assaí atacadista inaugura terceira unidade em osasco (sp) supervarejo ">
-    <small>SuperVarejo · 02/12/2026, 00:57</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2U2QXBBaGVoWC1LeWliM1lrRldscW1sQWVTZTV4ZlQ1MFZBbVJJdzZEd2dJX2RMLXNNdFhUMkNCdzVhdUFjaTduYzFQUVJzRFZnWE02TTYtUDVmVEE0YUVXNmNKQ3VDOTctV0pWWUd3WnBvc3pBV0ViSG10aTlwVEctd3VYNktQd01UZEN2dGdCRVVKSEJoWg?oc=5" target="_blank" rel="noopener">Assaí Atacadista inaugura terceira unidade em Osasco (SP)</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Power BI|Varejo" data-b="lopes supermercados reinaugura unidade com funcionamento 24 horas em itaquera (sp) supervarejo ">
-    <small>SuperVarejo · 02/12/2026, 00:37</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPVU11enk3QzNveXRjSW1sX3NQbUgyczVoWWE2S0xFLTItNlQ5QzI1ZENCRGRwbktLLV9rRnBqcW56MHMwOW9IT1B2cVhBeEw2TWlTUWRIY2pjSEtGUDRiRVJSM0F5MmhKX0VCUkdOOFlldmdOeWlJRDVHTkxrMWpfckpaZmlfTXdNM0Y4eEMwa0ttQ0xlNjkteFZGT1lFcS1Ca2hfZmoxRzg5b3dUeUdJdjJSWXBQRkI4RVE?oc=5" target="_blank" rel="noopener">Lopes Supermercados reinaugura unidade com funcionamento 24 horas em Itaquera (SP)</a></h2>
-    
-    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="troca de comando no bb? planalto avalia nomes de carreira para substituir atual ceo. veja os cotados o globo ">
-    <small>O GLOBO · 02/12/2026, 00:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOXl2MFdONlhXV1Z5aDNmQ19WTFJraDhTbzhVbUdxaDNxczBrZHlqNTZOaWxKOFlGMVMtRnVKOUhvMGMtWVNoTWlLUDZfUjBQMUNFVWZRTl9RV0RiTmd4M25xSEgwcjdraWhsV0lTT3BOVlEwMGxfZlY0dnZCUFJabHRNa3BvN3FuMzBjeGZMMW5id0ZaRlZHRUd2VE1hT2RxY054cExhRXhOV19vNnc2MXRUVXMwU2toWFlzaGNCR1ZwYndRSkFWaXVtZHE5MmNUUS0tSzl2azFhbDdwd0hkeEUzYi10NmZtMEtaRi1BS2xaVndHOGhMNXN30gGIAkFVX3lxTE9hNWZBWVNtU3pyREprckhfYUl4bnpEeWd6YTRKOV9od2JrdHRnLV81VE9MRUt3Y0xpdEtCY3VNWGJLUlRNXzR2aFZtNGpWaFN5Nkh1TnRxYVR6UEMtYW1XaWlUSmpWM1A2dzZya0JTQ0ExazZDVHVoazRkamxTNEtNM0dfakVDRGJDZVc2aThIX3I0UENwbm5fQWRTQ0NRbmNYYWNIME1nSUN4c1B1VXRKbFFTS1dJNmFTdDN0ZHQzbmJFSkVDX2pXTEFpcUY3XzhEUTY3YUlhRE5NY3RVMGlGWUZwRDgzczJLYjVndC1JdlhsdlZtWGhZQm4wVWpqcGZrbE9sZ001Vg?oc=5" target="_blank" rel="noopener">Troca de comando no BB? Planalto avalia nomes de carreira para substituir atual CEO. Veja os cotados</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="brasil faz hoje 1º leilão de baterias para armazenar energia, com petrobras e gigantes do setor elétrico no páreo o globo ">
-    <small>O GLOBO · 02/12/2026, 00:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMijAJBVV95cUxPM2dWOHh4WmJpVGRLdk9pd0NVd0VYWFA4U21LZlRjUGFJQ3U4aWdQUElmUDA1WWRwWElNVnI2THNVclk5VU1tbmdLNVlCaTR0MnZKbGNiWGQ2MWMta0xmNXM4MUNqS01pSEhYblMwY2FobHlQWkVxcFM4ejZEQVRTWG10OHZTU1BfQ1RYa19XaUpoN1F3YTYtQmpVQkFSRVp4aER3OFdaWk1oTkhDZ2Ffa1ZBUmtPOUZYZTh5ay1jZmNBR1k4aklZSl9SVXRTY1hLelN6Q2JXNjdBeTFXOWFBR1NnbER2NDJIbUtCQmNsOE9taWFtbW95YzZtSWNQMG1rdTRDUDhWWHNEdklI0gGbAkFVX3lxTE9PT1FQMVFyUWlIOXpZLVNtQWlmX29YWTlFUmNLeFMzSEQyVjM2eGhyV3d1RG5OcWwzNVNpTXRsbVVQRWZNYmg4eFp0ekFDWENIdGlFRzkxd0JpWmt3dDdaUHdfX3lBOWlnSmJ0S3c3NElHWTZrd2N4dVN4YmRtYXBTZElpb3ptejFYYVduRFQzbldlbURta2pqaWtNbkxYX2ZWMkVuRWpscDllRjVoRlhndUxYRm9uRjF6WnAxWUJ4YkVMVWxhY1JhcE5uYUZrbG8tcDgzSXlpNlpwTl9BZ21CT0RUTjM3YXMxZXZvQ0FYLTRWRzZQLWI1QTVuY3cxZ2tZT1dtYWxCTjV2SnowUzlMQUNmNGR4eEtkemM?oc=5" target="_blank" rel="noopener">Brasil faz hoje 1º leilão de baterias para armazenar energia, com Petrobras e gigantes do setor elétrico no páreo</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="supermercados de fortaleza ajustam horários para adotar escala 5x2 a partir de dezembro gcmais ">
-    <small>GCMais · 01/12/2026, 23:48</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVZfbnhHN05reU9wak9XeWhnS3JLb2wyZ2R3QlFnTzExWHlpQnZWR3habk1tS29qbWhXUmJHQnM1MDAwaUM5Vkg2WVFUUW1KTWtjb2NpSmE4Ykx5dGo0Szd2dU5WTzZZMWlQSHdZemlUUnVaX0MwLVJnR1BtMGlXM19mZ0NOaUZDQWFBY0JFRkl2b2UyNW5BX1RzMnRLTVpZMjBTMDZmM2RKdDY1Y3Qwa3RVWHZ4clRMd2FFZ0FzMXN4Tkt4TmY0Uw?oc=5" target="_blank" rel="noopener">Supermercados de Fortaleza ajustam horários para adotar escala 5x2 a partir de dezembro</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="brasil refém do rentismo: ‘elite não tem interesse na produção’ brasil de fato ">
-    <small>Brasil de Fato · 01/12/2026, 22:03</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTl0Z1ozaVN5amFaTGFsWHpSVDFKMWRtVHNac2ZJYm1qazlseURBaW5HUWRaRnNRMXhIZXg1blFuZFpMNGhwNDFaMWdjZlBmLUlBTnRFU0V2ZU1kdVhmelNFRnl1UC1NLTNMWTNVZXRzUjNmZ1VTRXpTbXBvRklpZlF2Z21ua3p5TG9mel95eWFROUo4d1RCeF9GNjRtaXV4bC1GOTljaUdCMUxFdks1dGVEejdXZXVTZ1lHYTIteDZYTWhGTm1BbE9KMUxPY1I1UWVLRg?oc=5" target="_blank" rel="noopener">Brasil refém do rentismo: ‘Elite não tem interesse na produção’</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="custos de saúde no brasil devem ter alta de 10,8% em 2027 estadão ">
-    <small>Estadão · 01/12/2026, 21:59</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWVMdDhVRTJYNV9aNWxyVUFMM3VDcC1rXzF6ejJINnVBU1d1WFk0cGtTVV95SXVTSG1KRjJjWVF0R3M1Q3I3NmZRVkVyMGFrcW5hUTZyTkc1RU1uUlFOcndBN1dJaTZJRkFiRjZaS295Q01NOTVLODZ6TzFOZ3paRFFza0ppcHlGRlhRT2MtYUZtNDY0TDl2YjFMNnNNdzR0VlE1SnV5OTJyYmRn0gGyAUFVX3lxTE1uRWt1VkRuVTNYVXV0QmF2UUh2d1BPeFVicnVEbC1nN3l5YmJlUW5mdUxnQjZhT3A1c1FJQl83VF9sLUZrcExCWHdfMEh1OVhmVDBRVV9QRWpITFZtbW04VFBnX0ViUmpLZXM0OENPYV9kTmgxZm1XV0UtWjVKdFBPMmdwYlBnQnI4M2tlQURQQURTcERZTTFCN0tDUmxiUm9aWVZNQ2p1QkVxelFSUGpTd0E?oc=5" target="_blank" rel="noopener">Custos de saúde no Brasil devem ter alta de 10,8% em 2027</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="operação da pf investiga organização por fraudes com criptomoedas agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 21:37</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPZW9hbjhiU05ZN2xDZG5GT1pwNlJkdmtzdHMwbTJaV0VKa0kzS2prdG9NWUtGOE5DNUFhSWx6bms5NnJhNDJvTVQ4Wk5KSzRzVEJzdG42WWNCX3VkZzhUQV9wampNWDQwanZKM0s4YmtKOXZhNjJOSmxPQktZUzZfekdhNmNrSUs3aXM5VW1zZ0Z5Q3BESnFONEgyOWMyNjNlX2FBUE9OMzg2MTRyQ3ZUM1B2LUlEdFVhNkZfWEYwRQ?oc=5" target="_blank" rel="noopener">Operação da PF investiga organização por fraudes com criptomoedas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="banqueiros demonstram otimismo com discurso de trabuco sobre economia canal mynews ">
-    <small>Canal MyNews · 01/12/2026, 20:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3h3bk92SURFOVp3VktwSGxqNTJ3U0tkSy1WLUYzeTcxUFhxOGhGekppNXhwRHBwT1hleWFzWkFSSlFYd2ZfdHBheVhaZXhfNDBDMkZnbzlOZEUwdkRBa0NFU0dKVjFGalUxWnRUZFJJZ0tNV240azE5MjRwckVQU0ZGZVl0RmF4bVl1WG5Zcmg4QkgtSV8yR0szU3NRRUNaWTNzclFNcHBzZw?oc=5" target="_blank" rel="noopener">Banqueiros demonstram otimismo com discurso de Trabuco sobre economia</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="fesc abre matrículas para atividades de 2027 de 5 a 29 de janeiro portaldacidade.com ">
-    <small>portaldacidade.com · 01/12/2026, 20:12</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzN4Z2ZvcWtkWTNXRHBDRUx3aTFuSEhNNXItOXRoMFQtNjBJRlc5dFY2Q2lfdzBRTVg1U1R3MGduZGhDckVvMVhnM3pMRUpURzZGNzNjcG9pUTVvQUlCVkdUNXhUN3I0VDBEYVJES0lZV0V4TmI3bG5CM1lQWFZzblludzh2R2tiNWc5SHJWa3ZiV0dyLTYtLTVBcERPU25INHZCaEVFQ2JLbkIzbS1KYjN4UjlwbXk4LVdNS09YckpFczA?oc=5" target="_blank" rel="noopener">FESC abre matrículas para atividades de 2027 de 5 a 29 de janeiro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="estudo da firjan estima que el niño pode reduzir pib em 1,1% agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 19:47</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHdVR0F1YWhLbmc3bXhSWUh6ZmxGNjNaTGZRczRXX1VEOTRHWEdBUE9KVmFoSnVjSTJzWS1WYW52OW5Yb0JLMUF4WXhhWnRJR25Qa19IVXJ2NnRHQ0pLVUh5bnhKYzhlc1NlNEhpZkpyM0cwSUdUZlNZRzU4WVdHc0h1WWhDb1c3X3hDbURrNFNJam1UVnNEc3RhbmI0amozN3BkU0Q2M3NXZW9RZzYxU1g1WE5YR1k?oc=5" target="_blank" rel="noopener">Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="dólar aproxima-se de r$ 5,60 e interrompe sequência de quedas agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 19:40</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3g1aVJMbTlVWml2TU9FaWhOZzRPZTRjZE9HWjZDUUZfbVY4bk9JMEt4V3N6ZWpSSGpjaU5VLUVPWUs1WFBCSTN3ZGcwU01oOG1taWFJNU5hYTNCVHN1ZGVJbmpwZ2hYd2pZZ1F4QWc1VTdnV0FsOFBZOGcxTUs4akh4WnlzNmg3X1JtR3JNU1dBMnA2OW1XYmtzdXV5amdOdFc1aTEzcDFWOVczLXYtR0tSdklDUVEw?oc=5" target="_blank" rel="noopener">Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="levantamento aponta que 51% da carne vendida no zaffari é &quot;suja&quot;; campanha faz alerta ao consumidor - instituto humanitas unisinos ihu levantamento aponta que 51% da carne vendida no zaffari é &quot;suja&quot;; campanha faz alerta ao consumidor  instituto humanitas unisinos - ihu">
-    <small>IHU · 01/12/2026, 18:32</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY0RUMUlBUmEtWl9WZHloUmc2M0ZCdVZmQVFYdUlXSDk0U2pQWnhXQVlsUkF3OTk1YkVGSEF2U2FtdVVNaFAyMFlaMFhUM0lwcGx4NkxHTTh1Z0RRLUJvTjluWDE4MWt6RXBhZEUtZjRTOUN0a2ZGUDdDRDRfZktCa1BKTC1uWlBEV250Wmk3RXZjNF8wWW1ib19UQ0hxYmFMM3h3Ymd5VnpYTUw2UmZvTksxbEY0c2ZrY0VwbGJFYllleVNJSFNha2NXUVZKRmxPR3lr?oc=5" target="_blank" rel="noopener">Levantamento aponta que 51% da carne vendida no Zaffari é &quot;suja&quot;; campanha faz alerta ao consumidor - Instituto Humanitas Unisinos</a></h2>
-    <p>Levantamento aponta que 51% da carne vendida no Zaffari é &quot;suja&quot;; campanha faz alerta ao consumidor  Instituto Humanitas Unisinos - IHU</p>
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil pode ter primeira baixa trimestral desde 2021 folha de s.paulo ">
-    <small>Folha de S.Paulo · 01/12/2026, 17:59</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVA1aURjbm1Lemp6RGRLa3dsb3pfS3ZtcS1yMmx6eXF0Q05JbUtJQkx2SjlIZndHbzl4a09TakxoLTVUb1d5VEhQV2tBOU1hdmh5TWcwQlhtSFVTRWw0ZG5oTVgxT0FyeVhndGNtb0wyaW0yMlRDTUtoS1llRzVqS1JOd2IxbjNQUVF5VkJGdTZaRC10c0J4dmVVejlPbzJKOU1iUnk0NFlXZzNZeGMxYg?oc=5" target="_blank" rel="noopener">PIB do Brasil pode ter primeira baixa trimestral desde 2021</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="sinal 5g supera meta e alcança mais de 160 milhões de brasileiros agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 17:58</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVW1oNEN4ZkFvVzc3WW54X0VmWlU1OXZWZjlIV052TlNpc3BqdU9MUTJUQ1hmaXhNbXA3WjNXMFU1NVV1azZNMWlvdkk5Nklkam1sRTVLODg0cUFYMlF3Rnc0SDhQTFU5cFp1RFRGS0F2d1VRMlpidjNfUnVycXQ2RHFjUi0xOE1qalVqcm5SV0NwQ0piTzl4aHZZQ1JDajM2UGREdElwX1pVUlk5YTlHbTlJMEY0c1d6R2lNbUd3akk?oc=5" target="_blank" rel="noopener">Sinal 5G supera meta e alcança mais de 160 milhões de brasileiros</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pf investiga o ex-ministro da economia paulo guedes em caso envolvendo criptomoedas bloomberg línea brasil ">
-    <small>Bloomberg Línea Brasil · 01/12/2026, 17:46</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYWl4YmRpcnlsZnhraFg5UXJ3RFYtOHVuSUdDTERpZlU3WkVmT1FzQ29zTlRMMU1rb2dzMTRBQXZxLW15NEVTN1FNNmJQUWI5TnFPOVFYbktaR2xfM0RCLW5sdXdkT2Vmc0FHNDBlNGxiVEFkMFk3Z2paTFhSanNQQTAxTVZfSVY0NTlveEJWWFlEVzlNQmVjbWJaa1ZIcC1IZ1F2QlJ0Q2RHX3lfakM3NElmUTF5b1hMY0o1SDRSVDZ3cWPSAdcBQVVfeXFMTjdGNVBZRUxsMmNrV0kyNnhTaDFjMnlPZTZaSEJkTklHRkd4NlpwT2FacDZ1ZjlsY01OVDk5YmFsb2lIN2JNNk1GOWIxaEFPdkJvSElHMHFkMmxadDY1NFpabEJURzNmd0tUTzc5TUk1N0NLUVNvTmllUUZfTDhkUlpKS3JpT2VoSzdTbHB0eDNVVXBHd1NqZXBjYkc3eTNocUo1NHBCY1ZTWUFDT1ZzeV9FTWJkcHNSdU9hQzlLdTFrX3RYUVRRWWc2bHg2UHU4NHRLbTUwNmc?oc=5" target="_blank" rel="noopener">PF investiga o ex-ministro da Economia Paulo Guedes em caso envolvendo criptomoedas</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="trabuco faz aceno a empresas em diagnóstico sobre a economia gazeta do povo ">
-    <small>Gazeta do Povo · 01/12/2026, 17:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUtseW9BN0VyNWY1Vkp6ZTV2a2RveF9wc2ZBdnR6N04xdjBNY1o3ZHoyYTJBRklyeUhBejBDd2lHODNqZ0g5aVk2ellMTjZKd0JUSDg2dEdnY2VFWUFibTB4eFZPdk1hSEZ0VXZDZG42TmR5ZG9SUU1zaExTZjRiLUFNUQ?oc=5" target="_blank" rel="noopener">Trabuco faz aceno a empresas em diagnóstico sobre a economia</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="fesc divulga cursos para 2027 em são carlos; matrículas começam em 5 de janeiro região em destake ">
-    <small>Região em Destake · 01/12/2026, 17:22</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1LS1R1SFY3NjMzaVM2d3lLU0FkdjdtYl9UOTdCN203d01NcDRaSTd5b3pIR1BCdVZVUkdJTW1teU9XbkM3bGZYVzZHNUN2VEx0cVFiVi1LTHFvamtzS1FETWZNMkh2N0s4ZkRiVXRaNkRSMU5JcXMydkhB?oc=5" target="_blank" rel="noopener">FESC divulga cursos para 2027 em São Carlos; matrículas começam em 5 de janeiro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="fesc divulga programação de atividades para 2027 - portal scdn porque a informação não para! fesc divulga programação de atividades para 2027  portal scdn - porque a informação não para!">
-    <small>Porque a informação não para! · 01/12/2026, 17:05</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOeW5NTjVKUnBaQXNWQmFlcldCTmxqYzNvUlRaNHNzdk9EaTRReTNBTGRNYlN1S1JONUNaeTVKZjdjOUtsbHpzTmJ4c2pxWnJKbGJhSHRwR0xpd2dkRG5qZXM2ZHhZZVRfTEN4TFhjX0NTVmUzYjk3N0JfUGxCdWU3cUlnbFFUaEFuYnowMmxPRDZKdEtjUVVSa0h3?oc=5" target="_blank" rel="noopener">FESC divulga programação de atividades para 2027 - Portal SCDN</a></h2>
-    <p>FESC divulga programação de atividades para 2027  Portal SCDN - Porque a informação não para!</p>
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="trabuco defende parceria entre poderes na condução da economia do país agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 16:51</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPQTRobnI2SEpnSm5nc1BZckxIX25SRnluazV3TmdPMElISHMzc1JabnJmMzZXNDNYMGtkYk9YRF9pemN2M2QzeGxUU2VxV1ZaUENvWHgyYVNZRnVWY19QMWI4Y2VXM1c0VkJnOHJyaUctcE9Gdm42TjhnenRGQ28tYlBzOFVFY3h5TXhBb19NeU53RlR3d3dET1ZtakV6bzhWcFhKNGVaZFA2eUVNSjlRNGNzZlh2OW9Bdkhjc29uTmdHdEV6Wmhv?oc=5" target="_blank" rel="noopener">Trabuco defende parceria entre poderes na condução da economia do país</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="servidores de tecnologia da câmara apresentam novo sistema para gestão de atendimento aos munícipes câmara municipal de sorocaba ">
-    <small>Câmara Municipal de Sorocaba · 01/12/2026, 16:27</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGNvbW1fSGNTY3BDTXhYZDVHVkk3TUV2TEFMOVhBS2dtLUMtMTBXLVpBaU5FeERvQTBQZVl5ZGRESVBpcTdyTzd5am5TYnFzUU5KUjJBWEtKYTN6dTkzV1VVekpHSE9IR19TM1pHMktabG1NRlJWS1M1ZklWSVQtOTlQcGE?oc=5" target="_blank" rel="noopener">Servidores de Tecnologia da Câmara apresentam novo sistema para gestão de atendimento aos munícipes</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="fesc divulga cursos para 2027 em são carlos; veja as vagas e como se inscrever - são carlos em rede são carlos em rede ">
-    <small>São Carlos em Rede · 01/12/2026, 16:16</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWEx5T0hCcW5UOWlwOVY2SmpjZkNhZi1TQWM0NFhQZlRPSDlZR0J2Q2wzTW53ZUZrYmxOeHBFcS1Hcm5yNThEeEdUbkZkYk13VVlxNHlZcDJydEdQd0dLZDdqaThGWXUzQUxkaVotWnTSAXBBVV95cUxPalhMeU9IQnFuVDlpcDlWNkpqY2ZDYWYtU0FjNDRYUGZUT0g5WUdCdkNsM01ud2VGa2JsTnhwRXEtR3JucjU4RHhHVG5GZGJNd1VZcTR5WXAycnRHUHdHS2Q3amk4Rll1M0FMZGlaLVp0?oc=5" target="_blank" rel="noopener">FESC divulga cursos para 2027 em São Carlos; veja as vagas e como se inscrever - São Carlos em Rede</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="em primeira fala, trabuco promete cumprir metas fiscais e conter gasto agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 16:04</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQnZMU3kyX2t4OVoxYmdLT3IxSDJ0OU1VclhKTEloVGxRTU9ObmU4akZLa3BheHA2N1FPZWtSU0pLUEtOSEQ0bnZPU0VoSTFfOEthVlNCdFhYelRuZmlBUmJPVWl0ZGN6SEZTdXdrdGVVR19SSDF1TGVlWmtoX0lOdjR6b3I1Y2M5a1VCay1tcVM5eG9id2VmVEI1SzZNdU1hcGY3NDVNSFZKUnB0a2MzcjZGZGdXcXliWlZBLWp3SWZscUdNM3RZYm16TC1LNzBIUW5Tbnk5eW9hbmRJRDJlYQ?oc=5" target="_blank" rel="noopener">Em primeira fala, Trabuco promete cumprir metas fiscais e conter gasto</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="entenda como o leilão de baterias pode beneficiar a energia renovável agência brasil ">
-    <small>Agência Brasil · 01/12/2026, 16:01</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHVwZl9sUEV4TjRaYmtiLXJ6Z0R2ZHBhUFJ4WlRWTjRtV2VBbE9lY3pxRlkxQWtGQXlDVmxqZ1p3MThaMXI3YnNEVGVtSVZucHBTZ25yVi1lWEl6azdiQ0lOSzh6dnhvR0hDSnFvaXFacHNOa2VKRl8tMzQ0VTZGa0xqMHRqcFRPdXh2MXFGTlFmVm42MGZxR09uMG1yblpPNGpDSDg5TU5VWlFvU0t2SmlTLUkyNkJnM0JnOEFXNnczTmM?oc=5" target="_blank" rel="noopener">Entenda como o leilão de baterias pode beneficiar a energia renovável</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia|Varejo" data-b="savegnago supermercados adota escala 12×36 em nova loja de campinas (sp) sincovaga notícias ">
-    <small>Sincovaga Notícias · 01/12/2026, 14:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVRsRkVzUXNJUmNpTDRDSE9jVVJMSWxVT0dBVzFiaUV6SXdkRldPUTNwbmNzeGxXQWducnVfWld0TmVHZWpJcm9ONF9RM1hwbm1lbFJ2dGliTHVhaHR3dmRtVzVObW9IUXVwdnl4NUNDQklVMl9UZ1lyOFh4TDhRRTBMdXNrV3BjR1FnSC05MC0xd2xnQXNaaFFxeXM5ak52aTl0VF9jRFBFZ2VT?oc=5" target="_blank" rel="noopener">Savegnago Supermercados adota escala 12×36 em nova loja de Campinas (SP)</a></h2>
-    
-    <div class="tg"><span>Economia</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="próximos desafios são governabilidade, exterior, segurança pública e economia, diz durigan valor econômico ">
-    <small>Valor Econômico · 01/12/2026, 14:47</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd09XTGFaMEpjWlZ5QnRBYjJzSVpkQURTc0Z3TFZwOHZ2eHFVWmYwUmF4MWg0ZkpuSjFuU2tuYzhuT244XzMyeGpaN1c2dmVYenRrOWFYRkhXZDVNTUVrcXNtUmM0dG5aLUM1YXI5MS1VZDRVaVBxakNSR3R1bGV5d1FScEdPQnIwMHh5QXl3UklyVVk1Yzg2UzR3YUJnRHpMVW1VdUFMME1aOTUtVmZITVplNjc4LTFmX2hYQnpReWJCRkhnd3RhWG9jQjNkcU1vUWdhMms0TnVsdDjSAeoBQVVfeXFMT3YydWR3dEptWUJBcjdnRUNyb2F0bENqcnJCTWFUSUw0WHN6Z3l6MmtMQ1VaSU91R0tiSERzZXRWNy1LU0c4TlJhNW41NnJqSVl0M29hYV9COUhETVdiZEtIVmpmVDlaNWZvN0pHaTUwTHZpQ2RBU1RUdFBGLVFIdDU1TWlvSXdOVkE1a1RoV3hGX2JRM1NERTQtZXVydkhKZFFXUl9FSjgtQ3o3YUVuRkEtMHBldENxZWV5LUQzdVdzQzVCb1VQZ2stOHFtckJseEhwSWZ1RFVCWHVaUTlLcHViRS12WTIyTERR?oc=5" target="_blank" rel="noopener">Próximos desafios são governabilidade, exterior, segurança pública e economia, diz Durigan</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="mercado já prevê retração da economia brasileira fecomerciosp ">
-    <small>FecomercioSP · 01/12/2026, 14:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuwJBVV95cUxOekFMeHR6aS1JUFQ1d1I5elVxa1kzTmNEZ2UwTGVGanRNSFFzb2ZpVTVCY3U4Q0tSU3BZWVlOWVkzVHQ5akVHMUlOaTVROHFUSlFnVDNpU3gwdlZsYnFJVW5TSnpMNDl1RjY4R3Y4X3RUWFZLTHZJYVBMd2Z3NVJrcE9SOTgtRnBIV2RwSThvU1dxNTlkNURRMDhycVR2ZHdMV05odGw1dGZPUFJUTlNQQ0VsUmZIMk1seGFYaGZsVTNGZnJxU01ib0k2dDBFWXRxZ1p4VnBjMGFpRVhQdXZ6QmtOMnliUHMyOXZ4Rjc3MGFXNDNUdUtOUHVWZjRlWHZTbFQ1Yi03bVdLWVV1eERvV0xLOFVDVHdha1BZMW1TX0ZBUFdPdm1rZ2l2dktqS1o0TjZhUlExWXQ2T00?oc=5" target="_blank" rel="noopener">Mercado já prevê retração da economia brasileira</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="café fortalece a economia paulista e conquista novos mercados com qualidade e inovação portal cna brasil ">
-    <small>Portal CNA Brasil · 01/12/2026, 14:29</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTNIU3BJbWFjYTctTF9KVGJmWVh3SFFOdGdya1lkenU5NHNma0h2MWw5TkVLbk1sajZnOGliOFVDR2ZMSU1nYmR6WUw0Nlctclo4ZjZYUWgzSjhqZ084Rk44VzBVTGJYNndmczZUTnpHVG01TUdaU09Hem9qNnJYWDNBalg0UXl1NlNKT2kxSFowT21nbGMwbHlxOE9ybFBCbkFyRUZUTWdXb1htS1ZMVnNJM2t2Z2xsM0NZbQ?oc=5" target="_blank" rel="noopener">Café fortalece a economia paulista e conquista novos mercados com qualidade e inovação</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="gigante dos supermercados, fort atacadista anuncia lojas abertas 24 horas por dia no verão nsc total ">
-    <small>NSC Total · 01/12/2026, 14:27</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUmcxZ01ndjNma1BVU3FNeUxxX0doWmhmQWJURzJlZktPVkFVM0tVV2paNUpwakNaeEZjVC1LYWJCd0REaHhtLUE2RTNaZGxXVWY1UEdKZDJnZkk2SW5GanNUamxURnVpQUx6cXlYTnlZdm5yXy1IX041ano5SjUwUndWME11Z1VqVzlXQUlBUDhUY3U2QlE3U3BON3Rhck5DSmdCZE1QQmZqM184blVOa1U3RmZfVUc2NFJndjFfejJITDNwT3JCelowWHd4VVVOdVhfckY4Rlg?oc=5" target="_blank" rel="noopener">Gigante dos supermercados, Fort Atacadista anuncia lojas abertas 24 horas por dia no verão</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia terá início difícil em 2027, mas cenário é otimista para o brasil experience club ">
-    <small>Experience Club · 01/12/2026, 14:25</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlA4NEFpdklNMEt5OGxQX0NlRHB1eHhScjFGU3pBSFJYQTlWV3FFM2JCd0ZpNHAzRGpKbGZ5NlhYTjFRbURZdWoybld1VDVrenVHVS10WXJqak1IbHdpSjFmYk1tY2VmMzF1dk9tTzhKLVh1bUFCZV8tbk0wcm1aaXJrRVNmeHNlY0l2MHBLdnd6N3BEYmNicTROWnJ4Y1FQWFVCN251dw?oc=5" target="_blank" rel="noopener">Economia terá início difícil em 2027, mas cenário é otimista para o Brasil</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="canoas sanciona lei para monitoramento contínuo da glicose de crianças e adolescentes abc+ ">
-    <small>abc+ · 01/12/2026, 14:25</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2tXRFNmQXRmeEpvSXdoYTltVy1FUnJTZEVYSW1XWXJiZXdrekJYZWRZMnR1eE9GdGRGblR0WjRDbjJVb1UzUS1BaUFvb0NiaWRFQWFPMXp2NmltSWhYcDJoeUp5QnpDOFFvOHgtdnV6Vmo1bWo1b2g4S0NDYlc3UnRHeGV1Y2s5UE1PbHAwbnFsTDFqUG5NU3FzRGpWNHVMaEp6blpmbzVWUWpUUVVocTR0S3QyZTcwc3BuWnhRSExwS250WjNCcXdJd09iR0gtamdsUXhqSExEWVBCSGpxRzhaVU5UcTJvWFBpUDAxTFdxSFhaZG5V?oc=5" target="_blank" rel="noopener">Canoas sanciona lei para monitoramento contínuo da glicose de crianças e adolescentes</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
   </article>
   <div id="vz" hidden>Nenhuma notícia encontrada. Tente outra palavra ou outro assunto.</div>
 </main>
