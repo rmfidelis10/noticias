@@ -40,16 +40,28 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 10/12/2026, 02:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 10/12/2026, 05:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (6)</button><button data-t="Varejo" onclick="tema(this)">Varejo (28)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (2)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (48)</button><button data-t="Outros" onclick="tema(this)">Outros (41)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (6)</button><button data-t="Varejo" onclick="tema(this)">Varejo (28)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (3)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (46)</button><button data-t="Outros" onclick="tema(this)">Outros (41)</button></div>
     <div id="ct"></div>
   </div>
   
+  <article class="card" data-t="Outros" data-b="fundos multimercados perdem r$ 18 bi em maior fuga em 1 ano tv sim brasil ">
+    <small>TV Sim Brasil · 10/12/2026, 04:50</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1NsanJlVjJENEtTRXFVWDBzNzJaWG1GX2FYSzdpT3ZGTEV3UkRDMjBMcFFQNlVYTk5TMVJLU2JQMm5FRmJjVndjWG56endUZElWSnRPUlhtai0zZUlxX2ppTzFpZ1p1dGpNc1lYTktrVzEyaVRzQ1dKT21SdzZoT3k4LUdBUk1DVkRjb29PbV9wLTNmSjk0MWZtcm5xV3pjRGFoRHBCOUJveUpPUlltd21R?oc=5" target="_blank" rel="noopener">Fundos multimercados perdem R$ 18 bi em maior fuga em 1 ano</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="brasileiro não vê pré-diabetes como doença e negligencia cuidados, mostra pesquisa folha de s.paulo ">
+    <small>Folha de S.Paulo · 10/12/2026, 04:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMW0yaGxOYVI2aXZsVlkzaGx2Y2h6NHlubkFMeDVWQVk4LVFWZWNUVmpVZmZydlFkY0JmaDBOZHBJVWpCVTlFcGdNUHlVbXFGNkJXZXhWN25PMHRoQUUxSzc2NVdZanZNeHRaRWdjLXpzOUt1UEl0MVBkWUVJT1N3TkpCRWlwdFg3eWw2QTZ2UUZyZEFJbkZlY1p1NTJFOHNGLWl6ZUh1N3NGUWVCMHJvODUxQVBxOTdja0ZkdHE0OGxkcFZkczg1VVdSZXlUSEtUZ1QzUVBZOWlIQQ?oc=5" target="_blank" rel="noopener">Brasileiro não vê pré-diabetes como doença e negligencia cuidados, mostra pesquisa</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="gerdau vence prêmio eco 2026 com gêmeos digitais e economia de r$ 4,4 mi em mg brasil inovador ">
     <small>Brasil Inovador · 10/12/2026, 01:05</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3lnMEY3ay13OXlwZTZ4MnJLRUlzZjdKTS1XZHlqOHNzeUhDZ3pJS0tTbzAzZE5ldlRiTlpENGhXTFFyWVBfNFZDYS1URFZBb1BuUmEwMmpqdEJoSDdNdXYyQkQ4X3MwdDJoN3Z1S183bXlCNlBhdDRleEVYZm9JeHhidmVjS1A3YWxEVGY1LU9DUWhaRkRoVTRMOWFhRV9selNrNVo0eHE4LTA?oc=5" target="_blank" rel="noopener">Gerdau vence Prêmio Eco 2026 com gêmeos digitais e economia de R$ 4,4 mi em MG</a></h2>
@@ -152,23 +164,11 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="soja e trigo registram resultados mistos no mercado agro brasil 61 ">
-    <small>Brasil 61 · 09/12/2026, 21:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0tqQktoWWtiaGxRRHVCb2E1MTk1VUZHa1Q2OEJqSDJjcTY5WlF6WVBDNFVMOXdGdDFIeEQxcWo4UVN0c3puUm54T3NxVXpqRU5rZk9XY0MyUGZMa2xnSm5iSWZiVUhTbWlEYk1iXzRRbUpibEVCWE1lOHVGMFNaa0FEd1hFM0s1bVdUMWtoYWJYc0Jm0gGaAUFVX3lxTFBKN1RpZ3dpblRWRzd3bFpmbG96R1FzcHRHOGtXNXRjdS0tekpHejhHdnlLSHZZSDJ0OXNERzU2RWFBaUZOSmFLVjVIYmtpQ2tnTmJNeTZTWk9CZHpMMUZINFluQnZSMTVBTmpwdHFLY3dPOFNKZ1RBS0Z5Q1hFTGJQd2w4dWtkZl9ESXoxSF94NWZqUzRZeXFjU3c?oc=5" target="_blank" rel="noopener">Soja e trigo registram resultados mistos no mercado agro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="setor produtivo e centrais sindicais criticam manutenção da taxa selic agência brasil ">
     <small>Agência Brasil · 09/12/2026, 21:28</small>
     <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEZZUjVXUXp2NjRoZkhackY4eXd4VzJ0aHkyLWEtTEdGUHF1Z1BKR1hxeEY4NFBOSm9aUHlSX1E0UmJ2eWNwMldEcWQzT2VpVjROYVdJRENWank4M0FxSGxvZ1ZuMlZNS090TTR0Q015dmI4Z2VVM2FtWFhGZ0UyeC00TjZPUlMydVRWY3JGbHE5bDJzcXh5UG1GTFJVNVcyRUU5Zkt2RDZCVGx0MEVyOUp0Yk00T2N2T2RHTnBiY3FieVpBNlU4?oc=5" target="_blank" rel="noopener">Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="análise: lula terá desafio de conciliar interesses cnn brasil ">
-    <small>CNN Brasil · 09/12/2026, 21:21</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmp4b1RhQXpoaF9yZV9Kbm5IR0NkQk9rTUEzX2lwRHBUc2pjNVhIUmhaLTFFaW0xUHdrN1ptdGlXT2gxaGRLY1JBblFGbWtTc2dUdWtDbG9lM0VZbmlPYld0NnBzVXFhWkN6RUZ5RHE0ZC1QVVdSMXdlTWxFc2JZZHVLaUNyVHRfWkp6d0FfNXBuWVdLM05fTWlsTzBUUWY0dmU5WHVqaVR0cUhr?oc=5" target="_blank" rel="noopener">Análise: Lula terá desafio de conciliar interesses</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="vinicius torres freire: piora da inflação deixa pouco espaço para corte da selic times brasil | cnbc ">
     <small>Times Brasil | CNBC · 09/12/2026, 21:17</small>
@@ -191,6 +191,12 @@
   <article class="card" data-t="Outros" data-b="reforma tributária: senado aprova cbs de 10,5% para 2027 agência brasil ">
     <small>Agência Brasil · 09/12/2026, 20:48</small>
     <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOU1o4WjRBb09fckVDc2x0MHVOaU10bmgzaVlneDFzY0Z1RmVyOXpLajZfWC1CaGJya01XYzBpcjdkR2N6RWpxMEE2TGhWaEljd0V4Z2RuMmZYRUNGVjFEbVowcXJDX08ybnVrTENOSDRzTEs4ZjBLZC1POHVHbC13SG1OTmhiQmNub0o5dnlldGVvSzNpYnZDV3FtNUx0TDRROTY2ZjgxT1M3ZkJObVF3RA?oc=5" target="_blank" rel="noopener">Reforma tributária: Senado aprova CBS de 10,5% para 2027</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="senado aprova alíquota de 10,5% para novo imposto federal agência brasil ">
+    <small>Agência Brasil · 09/12/2026, 20:43</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjgtaFg5R08xLWUwZHZIMWtFaHR5cWZwMWsxdjlNb1lzbGVLVjJwUE5zY0p6bFB3V3hrRm9aVXpLSXh2Snd5TGZvQkd4ZnJSYk9UWEJXX1NFckNZd1duRmg1Q0psc1RZclQyWlp2OWtLaFQxNzVyZXBlRElIOTlJRTAxWnJVTFNNNG5xS2dnQ3k3bllNdlh2QXEtM0tOWWw5SjBBeUFWcDl5VnBGaEtSYUF1UElub0xLaTAxT1BPaW1NTkpnajdoTmVBNU5yQQ?oc=5" target="_blank" rel="noopener">Senado aprova alíquota de 10,5% para novo imposto federal</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -242,12 +248,6 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="manutenção da selic é contraponto à falta de ajuste fiscal, diz economista otto nogami times brasil | cnbc ">
-    <small>Times Brasil | CNBC · 09/12/2026, 19:57</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxORFAxNWxvY3FETGdvYkhHV0gxc2drTU9fZTdMWWZKUmtEV2ZDeWk3cFhOSUhrVnc5dWFidDlCNE5JUkZjcmRSUHZnMnluVmFQbDk5Vm85NTJYQkFpUXhIdnhRVHdnZE5TNC1uTEt1Vm5QQWNld0dVTUc3VktITzdQTFQ1NTR3TW9MUG9fWUFxcjFQTnY1Umd2cmU1RUZsWjZyYnNoUlBIZ1M3bWF5aXZOMWNadGdxOE9iX3NQeA?oc=5" target="_blank" rel="noopener">Manutenção da Selic é contraponto à falta de ajuste fiscal, diz economista Otto Nogami</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="incluída por relator em proposta de ajuste fiscal, liberação de cigarro eletrônico contraria evidências de males à saúde o globo ">
     <small>O GLOBO · 09/12/2026, 19:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiigJBVV95cUxQZGY1dFR4VlFRY0FtdV8tSXh3TS0wMXNEUGhNYTY3NzFIVVBReTBLYzJIRG9QSXFKVEJfUWZTM3R3MEFUWWxnc3NLUjYzVUpSZEppa1BtTTFVSGozbjM3V3JYM3lTSVA5S3FmNW16MloxVC10MWlvTjM1YXI5RVpUNnk2eWU3YTEycUVVSXpBMHpQdVlVYkJlSHRpRG9tOHdHVUc2amltdXRDM1JCMjhqNklWbEYxN0pyRk9JQjFDb0JYMFF2S2U0TDhvajBLMTlEbEh5NDlVUXV3RWs1MlZMZThmMVhOSjhwallIVkdrY1lTSUREdFJDVVVvTk9VLWt2UVQ5RkhhaHhWd9IBmAJBVV95cUxOUkNFRTdiTGdsUUoxcTRTckI0VjdZVm9ZZzZ3RnlyY1pWa0tkTmVaNWg3eXRwVFo5NFJ1TFR2NDgyOFhRRzRuWUlnQ3pnYUdVRlNoeHYxUXRiVXRBUHMxLU8ydko2VHpBWWtXWF85c3VCdWFmOWNZeldEWVVqMVhsck05cThDRlV1Sk9SMTF6NFhXU2VFT1hNSzdTWU1YcW1nemxUM1ZMTzExNVRTRTl3VWFWQUN3anFoSzRNbkVNbHpBZE02TUFrclVkdEdPN2JucG81RlpIbkxpT3VHZzRNbjVhM1VvUHlySlAyblEydlh5SWhJTEd5VXlPNC1rN1JHMlVnNGZjTWNrMXo4bnhVVHlaSFJJQnNn?oc=5" target="_blank" rel="noopener">Incluída por relator em proposta de ajuste fiscal, liberação de cigarro eletrônico contraria evidências de males à saúde</a></h2>
@@ -284,21 +284,9 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="reforma tributária: senado aprova alíquota de 10,5% para novo imposto sbt news ">
-    <small>SBT News · 09/12/2026, 19:26</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVlnZWloME01U2JJdWtMZXNQRXJyQTh5LWdWS3lUUDQwMlZseGh5UVNmcFdSZGx5Y2NxTlVBekd0dGJncE96ejRPdlN1TTdtbEhrOTZEYTdHZml2MlVTcUc5cFliblBORGVrY2VzcGIxTHRnQnNkemh3OW5ZUlB6ODR4VVJBNVB1WmRMcEpNTFgybEFuM0Q0NVZGRWd6b2JqSnlZcU1UTQ?oc=5" target="_blank" rel="noopener">Reforma Tributária: Senado aprova alíquota de 10,5% para novo imposto</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="brasil cai para terceira posição no ranking mundial de juros reais após decisão do copom exame ">
     <small>Exame · 09/12/2026, 19:22</small>
     <h2><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWc4TUFmY2pjRVowb2RWV0pxbDVyQXdOTElKWWZHRi05ZWR1MVY4UHRabl80TnY1TnRnN1pKZXMxdkxkUExWdTZ3cVVYc1dTemtxQTRqaEVfLUxOUjNXckZvVGVhZWszNmplcW5FSGlWS3lMSU1tUDh5RHlEMVRFZ0dnWGlVazMyOHF3THMxNFk0dmd4M2VPWEhueGNCMnQ0dEJXLVg0dVVzVWlHNUVCWm0tZlhpeTg?oc=5" target="_blank" rel="noopener">Brasil cai para terceira posição no ranking mundial de juros reais após decisão do Copom</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="selic a 13,75%: juros altos pesam no crédito e nas compras parceladas sbt news ">
-    <small>SBT News · 09/12/2026, 19:18</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2JEdElOS0dmRldraDBzSktmaGI1TTNVM3BaaXNxU1FmYVo0TmdjWUdQcE5YV1l0dmJoQ0h5MVJIMEc3QUVnOFM0S2t5cHRYYUo3OVhQS2Jtd2dqeVotaWpjQ1VzaHBhSWRzbzMxMjI5NVdKbnUxa3A2Szc1aXJBVDVmby1VYkdoTTlsLXVkS3NIdHpRVHZqS0duLXJGbkJYMkNTRVVyMVZVQ2tzXzQ5MQ?oc=5" target="_blank" rel="noopener">Selic a 13,75%: juros altos pesam no crédito e nas compras parceladas</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -392,23 +380,17 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Diabetes|Varejo" data-b="manipulação de alimentos: documentos, treinamento e controle de temperatura exigem atenção permanente dos supermercados supervarejo ">
+  <article class="card" data-t="Varejo" data-b="manipulação de alimentos: documentos, treinamento e controle de temperatura exigem atenção permanente dos supermercados supervarejo ">
     <small>SuperVarejo · 09/12/2026, 18:40</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVjlfWHBmYVdkVzYtNHZsdDlkWlFiT0E5czRJV2lTRTEyc0RWYTBwaXBNeUxLaXZla1dDak9yaEh2a3c1MVdHeE5pVU1Md3BjRURVQV8zRWtUdEcxWVdFRldnaU1oTnE2ZUNBNG1QSEFIdkdDQkZYMGpabkZFWXJFc2JVdmxnNkIwcHlHTlhoZ3VKaV92ZXJWNkoyamZkMWROYW42TlplT2ZfS1ZHOUtkaE9WMGNyUHVyRC1RLXdIQ1E5WHMxNWJ6eThJaFZWeWFUSUtMQ0E1ekJyVEU2dHZZYklpNkNGbUhxV2ZJ?oc=5" target="_blank" rel="noopener">Manipulação de alimentos: documentos, treinamento e controle de temperatura exigem atenção permanente dos supermercados</a></h2>
     
-    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
+    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="organizações apresentam 14 propostas para economia menos desigual agência brasil ">
     <small>Agência Brasil · 09/12/2026, 18:22</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR3VWbUNPWHZwMzRrZ1lMTDRLSk54N09LUnNFSlZ1ZXF1LVM0cXY4NGwwa0FYeFJ4Y25hZHNrV3hVbUZFUElnWnpPb1I5QmZtSDVoaWFBMkwxQlI5SHhDX0ZYYVdSNzc1aDZxZlJTRXpjSnktdXVhcUpMcnNqRGw0UnZ6N24tTEJXYXBTYm96c0FEYlZwS29pQ05WQmstdVVWWDMwMTFjemJwRjMtd0JZcDk2cnZ1TFhrcV8zQVl5bXg?oc=5" target="_blank" rel="noopener">Organizações apresentam 14 propostas para economia menos desigual</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="endividamento das famílias brasileiras alcança 81,8% em novembro agência brasil ">
-    <small>Agência Brasil · 09/12/2026, 18:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOelBhdklpNmhaQm9NZ254cGdSWHRnVlVwckZmQVIwbDUxVjR3LUQtWDJ2S1NIVldiVzFMVEZsbDBJQnJjaWNiS2x4aDZLR012NEE0aEN4OVNrNmRuWkVCWXM1MHdDNjZiY2RJT2ZrT1QwNFloQ1NnYTJkSHlPaWozWDdGSVJxVHdMY2RGRFJyTWo1TzVRc0Y3Q2pPZmdtVlMtSFgwMDJYYktaWGh5eWlxa0RPUVY2YWUwcnZSOVpYV2RheWZReW4wRHlsZTRzaTEtNzNUUWdjaw?oc=5" target="_blank" rel="noopener">Endividamento das famílias brasileiras alcança 81,8% em novembro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="mansueto almeida diz que está mais fácil resolver os problemas da economia e vê juros de um dígito em 2028 money times ">
     <small>Money Times · 09/12/2026, 18:17</small>
@@ -692,11 +674,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Varejo" data-b="varejo paulista deve faturar r$ 109 bi a menos em 2026 poder360 ">
-    <small>Poder360 · 09/12/2026, 12:29</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQZFIzQUg3aE0yUWQ0azJ3bnZQbVh4ZVBHcEpmampVWWZyQU54SzNMUVd3Mk5lZ2xoS3ZWVmd1bDM2ZEtpZ0FFZEF3eGtYUE1SRVNxblVYbDZQUFlEVlFZOUV2ZmdTdGFUcU9GN0VCNEtfUEhRVEotaUtxWmtYRGZ0dTJLMXpoUm9kejl3STYxQ0FPWFhMcUdaTDFXTkoyQQ?oc=5" target="_blank" rel="noopener">Varejo paulista deve faturar R$ 109 bi a menos em 2026</a></h2>
+  <article class="card" data-t="Laticínios" data-b="marcos palmeira mantém há quase 30 anos em teresópolis uma fazenda de 200 hectares com produção 100% orgânica e laticínios artesanais premiados super rádio tupi ">
+    <small>Super Rádio Tupi · 09/12/2026, 12:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiigJBVV95cUxORWhyZk9iT0NybGZGeWFOZHRFcE5IbGV0cmxNYmEtVUdwV2JDdWR4V000VGw4ajc2YUY5TFJYRlg2RUlONW91T1REc0d6b1Z1cldOR0FzaE1ncnl2eW1rOUlBS1NlbzJYcU9DcEZzWGx5TG1yNXotMzZnRDRzUnJJbl9YRUdPVzJyeUV2R2d3cVRvUDl2ZDgtUENMb2RtV3ZaMVNsUmZ5RHZSeXBEOW40TDdkWTJLZXpWYklDMlBwSGFqcmVUTGNzYVd0RnI0ZzNqSnJmR1JzVDg0aWY4MU9uNnFuVFh0QkhpajRNOWV1M2Y0R3QwTGFqVlNCZDJxQzB0SHdRWllDZkFrQQ?oc=5" target="_blank" rel="noopener">Marcos Palmeira mantém há quase 30 anos em Teresópolis uma fazenda de 200 hectares com produção 100% orgânica e laticínios artesanais premiados</a></h2>
     
-    <div class="tg"><span>Varejo</span></div>
+    <div class="tg"><span>Laticínios</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="fmi cobra ajuste fiscal mais ambicioso do brasil e faz alerta sobre dívida veja ">
     <small>VEJA · 09/12/2026, 11:52</small>
@@ -707,6 +689,12 @@
   <article class="card" data-t="Outros" data-b="lácteos como 'superalimentos': são aliados da saúde cardiovascular, óssea e metabólica na idade adulta demócrata ">
     <small>Demócrata · 09/12/2026, 11:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd3FXSTdQMEJDZ21LSlM3QWp0V3o2c0hnVnpTWXJBeGV2RV9tNDdrMWxZYnVZdWtXZlptX3VSMlc2NTZ2SjBHbV9OME9PanBGM1lNMW44c2ZqUk42ZThnSkk2UHlHbFJfVG8tcGxiOFdWUkd6OFloOEFPUHRrRkpTdTU3clhId1dXNGtzek0xRmdabWdhX3U5b0hqMGpZeXFEMHdaVlBJNF8yeTJTWnk5dkJDcy1VYy1NYmZzOXFveXBZR3RsYUtCQVRCWHlvTHlBZ2QyWGJCOXVLRUNkTnE2QVVIdGdaeW1j0gHuAUFVX3lxTFBXczBWbXVaZkFNajhwUWhSNTZWOTN4Z0dDY0hSWGJieUhlRUlKMG1yVzk5RnBBYnRuY2pYNnhaR2ZMcTdTN2doRExjUm9Wcm0zV1dvZEpXWVdfUEhlYWZzeGYxYlNMMTBPQzUxLUJhdUFzTDhlVzluZlNLSEFuZlc4d2VmR2JFRTViNFZqdmRtMy1fTVFXZXhULTMyOWQxZmxFb1UzWmpIVUZlWkY5SzQzVW1pd05oTnBwcGIzczZrTVNDZVVzdVJqQmFLenU2bEEzMldVNl9ITXFqaFpOWUJWQm0tdVVKT3BGTlh4bFE?oc=5" target="_blank" rel="noopener">Lácteos como 'superalimentos': são aliados da saúde cardiovascular, óssea e metabólica na idade adulta</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="cade aprova venda da segunda maior cimenteira do brasil a grupo chinês por r$ 12,7 bilhões gazeta do povo ">
+    <small>Gazeta do Povo · 09/12/2026, 11:46</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxORi16MlFDRWlyZVV4T1hUTWZ2eWE4SFVWbjVBVEpKRFdqYVJ6Qy1WZDZCTTdCNkV4ZDgzRERmd3VudmplUDdhNzdNVkR0c1puQ2JpWFdLNGVLdVQzMm1yNXU2ZFdZMVpsck12SkYzNjYyMGRXa2dDaHB4NXR6VFc5MkVvZXE1Zmd4MHpNaGJ3WHM1Q0JBX0NSb2NDWk9BRS1Gakl6eHJscTk2dmFzUlZvMUZCVHhaVUtfejRfTTNpZzIzejZPSXN0Mg?oc=5" target="_blank" rel="noopener">Cade aprova venda da segunda maior cimenteira do Brasil a grupo chinês por R$ 12,7 bilhões</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -740,6 +728,12 @@
     
     <div class="tg"><span>Varejo</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="novas pistas sobre como os antipsicóticos influenciam o metabolismo demócrata ">
+    <small>Demócrata · 09/12/2026, 11:26</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVE92SXlHaXZLWW1ERWQ3V1BmWWc0SzA4LUUtMzdvZHhFZ2V0aWRzSzRkTk1jSjBnaDQzOWZycGhkRG84aS1sVnJiZE9sWGxNdFhaVmhhWllnSTd6cERBaFhINTdoUURteEF0VnZTSk8tZTlTa1VDamw0ZGI3aVFHRE9UT3JQcDd0TkxBWVBWTk5QMDYzT0JQQ0VZMUpXaUo1aXFvTTctRmJJd9IBqgFBVV95cUxPVE92SXlHaXZLWW1ERWQ3V1BmWWc0SzA4LUUtMzdvZHhFZ2V0aWRzSzRkTk1jSjBnaDQzOWZycGhkRG84aS1sVnJiZE9sWGxNdFhaVmhhWllnSTd6cERBaFhINTdoUURteEF0VnZTSk8tZTlTa1VDamw0ZGI3aVFHRE9UT3JQcDd0TkxBWVBWTk5QMDYzT0JQQ0VZMUpXaUo1aXFvTTctRmJJdw?oc=5" target="_blank" rel="noopener">Novas pistas sobre como os antipsicóticos influenciam o metabolismo</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="economista zeina latif afasta iminência de crise e recessão econômica no brasil jornal do comércio ">
     <small>Jornal do Comércio · 09/12/2026, 11:23</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaXBUbnktSC1WQUFnVWpiaXdaSDJhT1gtLURkcUxHX1AyRFBnUUlDbE5JQUFTWTRBcDkzQ3lkWHZ0TWJ0QXVWb05TMVBlSFVSeVFZZWxPWXhUWEdFY0JlZEJFcnVDTUhJQ3lWSHRhSW5oQnF1cnVVOTFDVkZkMkdudG53OWcyNkJPU3dGQ0R1cTZGM0ktSTRjOTFpMjRTUHgzWDNMWEdNUG1NQy02WHV0R0tUamFQN1lyVGtVYXd4YWtvRlNaZl9QY3N3YWNUb3A2SHYwOWRFSWV6QQ?oc=5" target="_blank" rel="noopener">Economista Zeina Latif afasta iminência de crise e recessão econômica no Brasil</a></h2>
@@ -767,6 +761,12 @@
   <article class="card" data-t="Varejo" data-b="faturamento do atacarejo cresce 3% em novembro e atinge melhor marca do ano sa+ ecossistema de varejo ">
     <small>SA+ Ecossistema de Varejo · 09/12/2026, 11:12</small>
     <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxObTN0NWxkcDFmc1pwTW9rZUR2VmJmX253RDhlSExVUVY5d2N5MUQ5MFpyaUdKeUtfaGUxdTdzbDU3dHY0aEotUmJWaHVjZUh2NEoyakkzWTg1Zkc1NEZJajY1c2tMcTZXeU02TXYyNzFNcHIzbzVFOVpHc21SenJ0OXdEbUxTSVVLSzlMSC1naFhIN3RoX1g0LUMyam5NVlBTUmNDOWRGeEREc291c2d1YQ?oc=5" target="_blank" rel="noopener">Faturamento do atacarejo cresce 3% em novembro e atinge melhor marca do ano</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="vendas caem em 7 de 8 setores do comércio; supermercados evitam recuo geral istoé independente ">
+    <small>ISTOÉ Independente · 09/12/2026, 11:01</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxObUNnNk43Q1JQTlpJOUtZVWhXN0tiajJUNjg1RDJnQWRLbndYODFLeDJDMk0tdjUxSFVYNVZxcVV4aUJQcmpqdVlXRFcyc1lfbE0yanpLZmR5cE1Jb3dHM1JCaEpFZ1g5TjBGSGQ2MG5OeVpjTHA4T2ozSVNMLUVxY2NXZw?oc=5" target="_blank" rel="noopener">Vendas caem em 7 de 8 setores do comércio; supermercados evitam recuo geral</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
   </article>
