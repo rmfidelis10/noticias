@@ -40,33 +40,231 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 16/12/2026, 11:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 16/12/2026, 14:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (14)</button><button data-t="Varejo" onclick="tema(this)">Varejo (20)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (2)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (21)</button><button data-t="Outros" onclick="tema(this)">Outros (67)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (13)</button><button data-t="Varejo" onclick="tema(this)">Varejo (20)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (2)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (23)</button><button data-t="Outros" onclick="tema(this)">Outros (64)</button></div>
     <div id="ct"></div>
   </div>
   
+  <article class="card" data-t="Outros" data-b="nome de ministro dos transportes ganha força para vaga de nº 2 de trabuco folha de s.paulo ">
+    <small>Folha de S.Paulo · 16/12/2026, 13:43</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlFRdU1meTB2azVSbHRfMmNmd3QtdzJBdS14bFJkX05NNkczQ0Z4b3JRQU9pTjhOWnA2blN6MUR3RkJpZXVhaEZOU3hnZFNwSFRuU2N1SW9rU2RyZHllLWlLWFhUcERJRDFycnZiQ0NEUzEyWllGSHd6V0RxTV9yaHoyMy1MRks3aG1fZy1TSjh5MnhCdWRvZ1A2SjFJd092eFJYTzZFVzR3TlI0eTRJOHRDSk1lWDU4VnVsUnM2bnZYWkE?oc=5" target="_blank" rel="noopener">Nome de ministro dos Transportes ganha força para vaga de nº 2 de Trabuco</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="“mercosul precisa de reforma desde que nasceu”, diz ex-chefe da omc sbt news ">
+    <small>SBT News · 16/12/2026, 13:25</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmJsRkhJMGwwazlYb0JNbUtwV29tOGxmQXFSUTFxS2dlYmpETEY2clBBOEQzWm1VVWhpeW96VjVMcXNURE5IeXp6VzRZY09IZHZhYnJWcHg4UmtqS292YWt2S1FYQ3k2ODdOSm92dHZPN1dGSUlfVGpsU0ZSUzVjWU5fUElNWHFQdy05aHhDZDNDemhSRUVLNFN3SXE4S3lqeDFMS0JsMm12eEY3?oc=5" target="_blank" rel="noopener">“Mercosul precisa de reforma desde que nasceu”, diz ex-chefe da OMC</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="'não vão ser intimidados', diz pesquisador sobre aliança 'anti-trump' de brasil, canadá e méxico o globo ">
+    <small>O GLOBO · 16/12/2026, 13:18</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQlJ1dXF5RExRVVk0bU9iWllFUGZVNnNuQmJzektDbHRweWVXNWY0Q1BVcVM0eXNjaUNzX0tzZ25UZkhsOUpaYjU4Tkc0eGVDSjhnUFo0UkNCY0V1MUsxMkE4bnpTMEFnTEg2X1BtZlBiOGd2OWYwVlY5NkFvYnI3YUF5emx4NGcyMF90ZkxjVE9uTGpTczNXbG5NRUZENFRHXzhYYzdQb29tdjQxTDg1TTUwc2lTVmc5WWpvYjdhd2NsQm13clZxTkU0eTYxS1NlSVZwTUVKdjNWdFF6MzVfMUhB0gHwAUFVX3lxTE16dS1LNklZb0xVeTdHS1pyWldQUXhkckVMUUluWmJkdHRkUlQ5NDBnSTYzQ3dPUm04d1dUa2lpOG5Sb191ZnB4cFg1a09QWGVpb1JLT2dpN1JYTjAxVjY5a3hhNjdCVFlKTm5rVFRkeW1UMEdMZGZReU53WVNHdHdWWHBESmJ6LXFvdVBTZFVNNTQ3aHBsMGR0WEJkQkJKS0lEUDdJTF9kOTVJQXhNMm5OYW1NZmIzVDgtT2c0dVRrSVZxa2wzbThYVUhva3ZDb3d5NjZNcFlzdndJNFhZT2tpLXdmeEFlSWl4QnN3azNDbA?oc=5" target="_blank" rel="noopener">'Não vão ser intimidados', diz pesquisador sobre aliança 'anti-Trump' de Brasil, Canadá e México</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="maricá planeja criar programa de assistência voltado a crianças com diabetes e autismo riopress ">
+    <small>RioPress · 16/12/2026, 13:14</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWxLdW50ZlRkLXJyMi1LbW5tYlZaZW5oSEh4WElQV0hrd2FpWUtLc2ZLREF2TDFheFNNZ0h6d0xxcTFvZF9jaGdFM0ZFRkJ5LUZZYXZ6Q0kwYkZhWUxKMDBFODI2NkVFb0ZQWENNamh2MDBzbjFOLWxUUW5vNkNKblo5bldBNGRiTlpETThWbjFMSUdaOGpoMElGQ2R6NkhEMGcxX0N0NUlES3l2b3dnMw?oc=5" target="_blank" rel="noopener">Maricá planeja criar programa de assistência voltado a crianças com diabetes e autismo</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="semus amplia capacitação sobre insulinoterapia para profissionais da região sul de palmas prefeitura de palmas ">
+    <small>Prefeitura de Palmas · 16/12/2026, 13:10</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNcW5PSkJneVpRc0JYXzBzVGJrcndrVGNwUS1xZ0ZlT1c0WDUyTWZDd0h3dVhRYUR5NnB0ZGtzVW5sRU4tb2lINzdVX29peFQxaURoQjlpTDZqOWRTVUYzbGFSSVlMWGZJT2E4R3kyQkdNUDlfNzRVaE1IOC1YX1ByeUV2VVVteXRpN3RfTFJnNjlLdk1zUEp1TV9FR0k2MHM4VC0tX2I4TExNU2hXaE5qYnNmNGZqek1EbjRNZzdsdjZWU2o2SjJVb3RCa1Z1Zw?oc=5" target="_blank" rel="noopener">Semus amplia capacitação sobre insulinoterapia para profissionais da região sul de Palmas</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="divergências do brasil no g20 podem gerar riscos e oportunidades para a economia de uberaba jornal de uberaba ">
+    <small>Jornal de Uberaba · 16/12/2026, 13:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lMMzlheF9BOHpwd2xraTAzZ1lwdVA1ZUR3aVRDRU1fMTdOZkdsSWZ5aGdWODlMbFJtZUpLYkNpRkMzTkFfSnVqSUMtT2tiUTUzaTBiVGFvcml2VXpBYzFGUjF1aUNPVWxJRlZva05rcklERXVLM2tFZjVoVHNqbURaaTItcFJCYmJSaDI2MG5Ta08takFvWkRydnVJVTlnVkJoZ0hXamdWTExwZmNjemhES2Z4cEtYdldaTmphQnl2SWJhTThhSF9sT2NIM2FjOUNrUThhYnQ?oc=5" target="_blank" rel="noopener">Divergências do Brasil no G20 podem gerar riscos e oportunidades para a economia de Uberaba</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="cepal vê economia da a. latina crescendo 2,4% em 2027; estimativa do brasil é de 1,9% infomoney ">
+    <small>InfoMoney · 16/12/2026, 12:59</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHdScE1sdU9rZXZmcXVfNTdKNWdtWXpkSlJ1SzM5XzRfOE5mcVNBc3p4cGVwMkpRUElEN1JhaFQzSmlWWVJlZ242Tnp0dTJOMU5ydm5sMlZ6REE1ZDhuSWhkZ3VfU2lyc2NNX1RXaDVFczV5alVZOFlkc1NoRnNsRGs5cmY0WE01U3FRNnhtbGoyb0NweGoyZFhkRXpQRkRlRTN6NDhtRHNSY240LVRfRy02QURZZlEwdnfSAb8BQVVfeXFMTi1yb1AtRmxrbkg0UzJwbWhMSjBNYkNiLVFTbjFUMm94VERTZ1E1QjM0ak5VRTdLd2pBX2xkM3ZkQWpIb0pZSkw2THl5WWVhbjEtM0Zqc3FHS3ZaNFNWaUhZX3JrSmdTWjloeGdZbTF4TlZVdkRvTF9LSHZKZG5kNnIzcjJEMGZUOTlhU2NIQ3I1XzFCWTlNREN2eTU2eFdWUEFFT25RS0FWdFB1NldGeTNsZE1BQXQ2M3gzWFV3WUk?oc=5" target="_blank" rel="noopener">Cepal vê economia da A. Latina crescendo 2,4% em 2027; estimativa do Brasil é de 1,9%</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Laticínios|Varejo" data-b="supervarejo de dezembro destaca metas e desafios do varejo para 2027 supervarejo ">
+    <small>SuperVarejo · 16/12/2026, 12:51</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ3BiMzJSTU5aRUZ5Nl9YTUFRWktfa29PT19IbkZGNEhRWUhCbEZ6VndHRFlYdFlJVG1pUEVWRmZ2Z29IM1hKeVUxdUtFbWlUeHZLejJIM1BwNEptbHlsSExHZ2t5RnRXT3A3RkhDWk11QzhVT1YyRTMwb3BsS0taZWpNNXlSNV93SnRUdFlCVXBlMzV4amF3TVNnMTYxXy1JWFZTQ2VhS2xBcDhq?oc=5" target="_blank" rel="noopener">SuperVarejo de dezembro destaca metas e desafios do varejo para 2027</a></h2>
+    
+    <div class="tg"><span>Laticínios</span><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="governo lula contesta na omc ameaça de novas tarifas dos eua contra o brasil o globo ">
+    <small>O GLOBO · 16/12/2026, 12:40</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTN1Y1lETk9hNGNYdGV2NzNjbllxWGIwbkFfTHFMcm5BVmt6a0N1M0RORlBZaTh2amEwZU1DUG13a2tPbTc1UVJUbEhvcy1iY3lZSHVXQXBlR3BSSUZZWm9nZkpuT015SFVVNmZJZEljbXVoVzhJTlVzTGh6RGNJN0xPNXVJZExCdVE4TExFVjFrMGV2ZlNVRXFLNVRvUzBVZnpVZTRielRkNUJ0dmJxdDYxV1lJRW5sSHNsSW5fdE85Rl9iUUozbnBzZTRORHhT0gHfAUFVX3lxTE0zbVowY0xnMTNhYUdwUC14bm5zOGJGZzNCVTBWb0NkSkc5b3ZFcUJCUGxqaUt1M2xxVHJ0Z0N2YnNydTBwTUdVNUpDQ3NGUWc4LW5ZQmtZX1A0c3VVa2psUnRxTUs1Q0NKWE81Rkl4OVR1cUhmQlh6WUFiTGhDc0tZOVNIR3pRaDZfclFhT0xIYmE2NzZFS1FIejJJUFo1ZmM4eWJfeURhaWE1WlNpUk42Y3dfbkJrU1RSRkI2aTlZX2JvRlJlR0NFZDBQMWhPV0xoSHVkakNaUEVXcFNZcG8?oc=5" target="_blank" rel="noopener">Governo Lula contesta na OMC ameaça de novas tarifas dos EUA contra o Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="economia dos eua, orçamento e jornada no brasil são destaques de hoje uol economia ">
+    <small>UOL Economia · 16/12/2026, 12:39</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUhqS3JmNEFLckN5TXlkVE53Nkg2MlR4UDlVRktoRzVzNVhzSWR1VjRsNGFlcGJiQWxCOXZseno0Z0xUOTZpRlgwVkVmOXVXOVVYT1djSFR4WFZuc2ZVelpFSEpQeXFzT3NYV2xPdUkyY2l2NHFXQnlwUTd0MGs2VkZTcUR6QUJpRlJid1h1OVQ5T3BkeFM1a1MzY0owdjlUcDJJSk9PcjVZM3RhdEFzQjh4TkNnQjBrLWhNQm04dDZ3bGNVWlFnb1VhYTFsR1hTdTZUNmdBWllwQkk0OXN5WWNWeWtwdw?oc=5" target="_blank" rel="noopener">Economia dos EUA, Orçamento e jornada no Brasil são destaques de hoje</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="fórum lança 14 propostas por uma nova economia no brasil o globo ">
+    <small>O GLOBO · 16/12/2026, 12:37</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWFhPc003SjZpM2NLcDhKckZmQTZUVGxybFlTZElfUVMyR3FlelZLbG4xcWZ2eHQ1SGZmSVQ1Q1A4dVEybURjRHJMTnFER01OYjFJMGpZeUdyOGlBb3lKY2V6RFZNSHJ2dmVZTmVaemRGbzFqTGtxcUoyZW42bm1lMWZrOFhOd09kby11YmJTOXVKcUhPYjdZN0FXM3UybFd0QXI1UnZzeDZmbFJFQWVtcW55ZHYyaVRpYVhNVDhJd05uazDSAdIBQVVfeXFMUGVMcDd3bzZSRm5sOU5Pa0VoSUpFYkFWR0VwQ0VTb0hPNTBJc0hfOVJUZDhvQ3ZLQ0dZc1pFZFlnUWZPdjlEYnlHbUU5TnVUV0ZuWEducUc4TzY5UU1iSnNtSXZQcFpQeVJ1UzduSDJMNWdNQnZhM01xY2VBY2hzMU43eWFmLWFHS2Y2Q19hMnRvanlGTlNLVUxnRTRIYUtwa0Z1alpRN0ZOZmh3dTc4d3lSeXpoelQtVVdWSU9DbTIySjJBdHp2MHExQUdxY0NMMDdB?oc=5" target="_blank" rel="noopener">Fórum lança 14 propostas por uma nova economia no Brasil</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="mercado de games no brasil cresce com estreia de gta vi e desempenho da black friday veja ">
+    <small>VEJA · 16/12/2026, 12:30</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5" target="_blank" rel="noopener">Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil avalia retaliação aos eua com big techs e minerais críticos, diz jornal folha de s.paulo ">
+    <small>Folha de S.Paulo · 16/12/2026, 12:20</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3hGUkM3bUJOSzFBT3hQVjRSd2xKcTBucUNnTFRUX0F6Y2RHSFp0M3owZmVPTFVoMVhRXzZrVmpTUDRjMFR2b3A1VTBRR3JmaW1DRFJLeDhaRlRMWjgyX2dFbmlKMjMxTldDeXNSZFJUblh4cV9oM2QxcVFkWXV6ZFR2cFBzR24xVks5aFE5WjQ3OHpfdWFCeTB3bTkyVHNrVzJyMkQ2VGFCelpsXzdNNkVOSk4yV2tIZDdidW9XR0RrX1NvYkpTRA?oc=5" target="_blank" rel="noopener">Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="com investimento de r$ 20 milhões, bistek supermercados inaugura 5ª unidade em florianópolis sa+ ecossistema de varejo ">
+    <small>SA+ Ecossistema de Varejo · 16/12/2026, 12:17</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2FFdWlMSEpPNExqQlg1dWNtTXhGVEJMc3JBc0FrUWZpbVR6QndkbDhGZ3cwd29yRU5GYS1QR08yRjRhRE8wY1JnM2FKOFZEYkJzSmFoZV8wRS15TXhpZTJOREhPc1psS3FZWWVUMWFlanZlUy1BNnZyczkzSjJTdm8yWjZBQkszTEtVdzUyOTJGbnlFSnRJR3lmSGtjU3RMSTlaaElzUjVGNFJfVkpRLWg0UHQtWHdQTjVYazMzVXA2dw?oc=5" target="_blank" rel="noopener">Com investimento de R$ 20 milhões, Bistek Supermercados inaugura 5ª unidade em Florianópolis</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="unipampa participa de publicação pioneira do minc para a economia criativa na coleção brasil criativo sb news ">
+    <small>SB News · 16/12/2026, 12:08</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1llX09BVFU1TFUyQ25nM2FwamItLXo5ZFNEMTdDYVI3aDBUejhLZlFsdkZiNTRtX2dUSW0ycTM2UmFXaEZxTFZtQWM3NERrbFBYWks4YmRGNkpqOGE1Z2RFdnhuSGlPZVJmZ3RLSjJkdVh0V0xnYXpTREF4OWcwWVFIRm9kUFJoMG5wZ0tDWVNCNkJoV0VYbWk4VlhPdFREZkQzV0JCSmQ2dEpuM0d3MW9JMmxja3hta1NQTURzeEZpbkY3?oc=5" target="_blank" rel="noopener">Unipampa participa de publicação pioneira do MinC para a Economia Criativa na Coleção Brasil Criativo</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="vendas no varejo dos eua permaneceram inalteradas em novembro cnn brasil ">
+    <small>CNN Brasil · 16/12/2026, 12:07</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlg3QWVPS1pfZFR5aTJMSHFNQ0ZuVkVoaklKRDhLdnpqS1hOZjlaM1ZJNFVuVmtWUFVqRE85QkhldXYzai02MmRVb016V1dhdXVBeFF5dGh5dzYySW5pQmlWVnpXMWdoWFpYcVUzVm9sOEZySFh0NVVEWm9va3NZYzU1Z05Jck4wYk9Nem9raWRXQmdXMlJ4R1JycURDT0RmT1Fzazhsd1ByT2dOMF9BSUFFb3Y4by1vUThwQg?oc=5" target="_blank" rel="noopener">Vendas no varejo dos EUA permaneceram inalteradas em novembro</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="rede de supermercados inaugura loja sem funcionários nos caixas no brasil e usa inteligência artificial para registrar compras e liberar saída www.brasileirao.com.br ">
+    <small>www.brasileirao.com.br · 16/12/2026, 12:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHFRUmNfTGZ2bmJKNElfd1owd1BaanBDYnZMZjBIMl80VjROdU9tNFF6ZjZXelZwOEpaNmF6b2F5OTFjaXdiTjdzSDBXa2ZfVng1MkxxLWRFQ3ZZbWFPMGJ6N2tJelNkN0NSZmFVN2xaeG1PNUZyWDZ2MVktc0lNejBxQmtVZmxGMXFCMmxn?oc=5" target="_blank" rel="noopener">Rede de supermercados inaugura loja sem funcionários nos caixas no Brasil e usa inteligência artificial para registrar compras e liberar saída</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="mais de 45% dos acordos coletivos estão incompatíveis com fim da 6x1 cnn brasil ">
+    <small>CNN Brasil · 16/12/2026, 12:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNajlLYnhlV0xWbjRlWHhoaVVMcXA4Mjh1a2l4V29rdzNsc0liR0kzTElOeEhvR3dsdmVVY1FRZ0pZeWtDSThNcGhKWEdZOWpqUE1zSEt6akJHeGx3eEtvMVFNUVdUMHJPbmlOUUxTVmVOdEY1ckFKUjFCSWFGY0FwekpObjRuak9LdGs0R3U5YUdKLVJ2OEJ5WTlKbVp4N0UxNHFaSkl1cGhMT1ZaVVFpWUZkM1E1UkF4bEk2cEFvMXc0c1hI?oc=5" target="_blank" rel="noopener">Mais de 45% dos acordos coletivos estão incompatíveis com fim da 6x1</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="supermercados paulistas deverão ter crescimento real de 3,4% nas vendas de fim de ano sa+ ecossistema de varejo ">
+    <small>SA+ Ecossistema de Varejo · 16/12/2026, 11:57</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGlYcU5lY1FMSzRaeldlQWptSENfLWJJVXFZak9haXYzMTR4QmpUSENXMHNEdHdXODAyM3FXcURaZmJNN0NVaXpub2tYVEdiakxPaTBSMHJOQ1Uybk45MV9XR24xc1I5ckZyaGtOZmt5WG4wZnNETUdmUWRaemJ3S01FOVoxeDlTOUxTUFBWODVsTzkyOG4tU3lTRmR6UTRQTWlpbmlCVFl3OV9MakpBYlFYMA?oc=5" target="_blank" rel="noopener">Supermercados paulistas deverão ter crescimento real de 3,4% nas vendas de fim de ano</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="data group leva ia à operação de grandes instituições e gera economia milionária para caixa, presidência da república, banco do brasil e trf1 | ti inside online ti inside online ">
+    <small>TI INSIDE Online · 16/12/2026, 11:53</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxQQzNCTm01c2NlemVOX0NMeWJ5WG5DWF9Ea05BRW1nWElqS0FjZHNKLVllYldrZGpMUy1HNGs0MTEtd0IwcDVwbVFfV196ZEtPTWxxYkF5QkFteWZjZWJjX043c1JwcmlYQnZPaVZTZHRJMWQyZWRSVXR5OXk5cV8yWE1zRFF5N2xMVDFNcXVlSkZ1NGF2dHZDQUYtU3dseVNsbEdRc2dUdjVBM0dIMHFWd3lBODNnaTVMS3QwMUlQRUdQQmZqUXcwMk9tVnNtSmpoeV91aDMwdzZPeFlPdTRZSFpMdjd6ZFZndDNyTTMwRkF0YWV1SEFMS3BfOWJmVEd1WUkwZDhB?oc=5" target="_blank" rel="noopener">Data Group leva IA à operação de grandes instituições e gera economia milionária para CAIXA, Presidência da República, Banco do Brasil e TRF1 | TI INSIDE Online</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="projeto prevê programa de assistência a crianças com diabetes e autismo em maricá maricá info ">
+    <small>Maricá Info · 16/12/2026, 11:40</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ1RXOTgtSFpnQllBajlzbVFTSFNYaXo0bTRTbzhZQ0dDYjBJV01jVmJ2QnVNWWlfbXpVc3pSb3ZIX0NPM0xjYWNuZU9iT2NEOVhaV1VkUjk3RHdCOHlaLUdiU0o0V18ybWRwWkhSbFBPZmpDcTRWXzVB?oc=5" target="_blank" rel="noopener">Projeto prevê programa de assistência a crianças com diabetes e autismo em Maricá</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="notas fiscais revelam repasses de r$ 10,8 milhões de suposta pirâmide financeira a paulo guedes brasil 247 ">
+    <small>Brasil 247 · 16/12/2026, 11:28</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQbnd3dnNxUGw3ODNjM3U0dkxLNmJ4QXhObTkxbEI3enoyMGZBZlVqeGtzTzM1bklwTVBZTk1FTkl6bjNuUUFlZEROalVvZGJMeGZYRmo2NDVPYUZnMFZ0b2Y3TlFPcHpLWXNXVlZaUVVrZ1BJNlpyV1N2QS1VaU4zNEZmX056a0RhbHpCS29NbmJkVFZQcHVTcDJsa1V1WmR1SnRicFlkaEZTVW5Mc1VobTU2SHBJazNIdDlIc3hOY2dSdENjNnZ3?oc=5" target="_blank" rel="noopener">Notas fiscais revelam repasses de R$ 10,8 milhões de suposta pirâmide financeira a Paulo Guedes</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="joildo santos: o brasil digitalizou a economia. quem vai proteger os brasileiros? uol notícias ">
+    <small>UOL Notícias · 16/12/2026, 11:27</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQRGwzcEVBSHNaQTNMeDlDYW5hSGp1eV9nczg4ZGhWSElMcmFTWWdBZGM0V2FGSVFtaDdnRGRLb09kYXQyMUVETVJ6ZGJPcm9UX0xoc1pjY09kNm55WXh3a2JyV0ZLdEs0TTRTeG9MeXN0WkJ0NGZiZjNQUW9ONnFYU2lpYk8tXzlVZGdmbnJBMTR1SUEwWmJrNllwektSR3FEVXRydjFNSDdfX2QtVzlUZFFjZ2szTnpXc3ZhMnJZbjlucEF0OVZGOVp5MjFNQQ?oc=5" target="_blank" rel="noopener">Joildo Santos: O Brasil digitalizou a economia. Quem vai proteger os brasileiros?</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="coop implanta escala 5x2 em todas as unidades de supermercado e drogaria abcd jornal ">
+    <small>ABCD Jornal · 16/12/2026, 11:24</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQajBNa2xEQTltMEhLN0N0R3VnLVNPc3c1UldBZHRnWWJaYXhtcEh2b2h2THloMFhvUGpUbk90WnYyaEJPdmpCS3dzUzh5djlVMGRMM2djcDB0emRfVUpGamIwOVh1ay1TTEYwaTE2LWVlSm8zREJIdWFXOE1BdV9qRkpGMWRDcjlkanZEWUI4eEtUd19lUTFLRllFNlNJQ1VENW4tdU1sQVNLb1B0RlM4?oc=5" target="_blank" rel="noopener">COOP implanta escala 5x2 em todas as unidades de supermercado e drogaria</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="condor planeja abrir 7 novas lojas em 2027 sa+ ecossistema de varejo ">
+    <small>SA+ Ecossistema de Varejo · 16/12/2026, 11:18</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3lqY2ZrWmR3cHAyMDBUam5SMmsxaFlNS0piYXZIVUtFZlVqazhWZ0lYZTFZQ2QtSTBRSHJETG9ZcTNlR3B0a1N4T2d6ZGJTeGx5RTZDT2xLTU9haURFZF9xNF9hSWhGU2JneXhGUTNvbkdmTUhCUElRU0dYb1lhdDBaQnlocVVrY2lGaWxLZw?oc=5" target="_blank" rel="noopener">Condor planeja abrir 7 novas lojas em 2027</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="grupo db lidera top of mind e consolida posição na lembrança dos amazonenses a crítica ">
+    <small>A Crítica · 16/12/2026, 11:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2cyV3pTc040UlIxc0dRUjJNZmRwUTJESHV0cE44bDV2TE5IWVJxWjh6TUktazZmaGdTVWdPZ1RabU5Lb3BaR1R5eUM3aG5HSGY2R1pTNlpTTzVKY29DMkI2bGhvN0FiMkxrSkk1cVJyZy0tbTZfSHFabzhGUW1jbUZ6M0Y2ald0eGV4clV5VmZwdlhlN1lFZ1QzSlppalc5M2pEZFFrYVNISW56TEhXcg?oc=5" target="_blank" rel="noopener">Grupo DB lidera Top of Mind e consolida posição na lembrança dos amazonenses</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="na cidade de ho chi minh, as pessoas vão aos supermercados para &quot;caçar&quot; produtos ocop (one commune one product - uma comuna, um produto) para o tet (ano novo lunar). vietnam.vn ">
+    <small>Vietnam.vn · 16/12/2026, 11:07</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmsyYUJGOGlWcjJ1b1BVTWczRzhKTzdQTkpiaVZHVEFaNVJlVTQ1SlEzN3lTRU9BRFg2TDN6SXh6WUdLQUpfSHpwNktmalhrYWVZSlNFMGd3Mmt1Q3pyeHBxZ0hEVU1Eb2lVWnFEM00xamlPa182VHZSYk1XVmdWTg?oc=5" target="_blank" rel="noopener">Na cidade de Ho Chi Minh, as pessoas vão aos supermercados para &quot;caçar&quot; produtos OCOP (One Commune One Product - Uma Comuna, Um Produto) para o Tet (Ano Novo Lunar).</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Diabetes|Varejo" data-b="bistek investe r$ 20 milhões em nova loja em florianópolis superhiper ">
+    <small>SuperHiper · 16/12/2026, 11:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNWVc4X3I0VjFaajdWR0puTnBUMGt1aS1wMHFZZTAyZXZSN3Y3VlVMTU5LdE5jaDdYeTBVdmx3MW5RTTdxUk96UkJ5NjlNcjJqVlBSS0Vrdk1iNEFRSU9YQXQ2Q0NrUUVzc1c3Q0JxRFZ4ZHRiTlNpWGcwUGNNMDRWM2dNTDVpbUF0N0dWOHB6Q0lUUQ?oc=5" target="_blank" rel="noopener">Bistek investe R$ 20 milhões em nova loja em Florianópolis</a></h2>
+    
+    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Power BI" data-b="prezunic segue consolidando presença em goiás e finaliza com 13 unidades no estado em 2026 sa+ ecossistema de varejo ">
+    <small>SA+ Ecossistema de Varejo · 16/12/2026, 11:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlZTRUVjTXlTOEJYd0FjVmxhOFVkcTJHaHlQNHMyX29FRW1OZGdGemNOSnd0TlFnRG40VkhBNzctN2pJU2V6cGNwODU2aVdtelhocGlVeXNSOFNuTFQ4UUFUZ2RoNlU4WWd5blRTUzNLelJqWGtMZkZ2RmVGM2dHNlJ2RHR1aTN0Q29lY1JPZ054dVhhMVpTMXFaM1Vlendnc0p2cS1jN2I3YVRQcWc?oc=5" target="_blank" rel="noopener">Prezunic segue consolidando presença em Goiás e finaliza com 13 unidades no Estado em 2026</a></h2>
+    
+    <div class="tg"><span>Power BI</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="ex-chefe da omc vê risco “neocolonial” em data centers sbt news ">
+    <small>SBT News · 16/12/2026, 11:05</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxORjhVQXhqTkFCMUloal9zakR3VlZiblREVTk0MDJmc3RYZXVJWXhzOEF6UG5iamgwRHdKZjlQUk9sV3ZZdVJRclhRNU9IQU9wWUg4TXNjVDk0UjZ3LU5rMFUxSmh5UTQtUXI3X2dZV0NKdVJRcWhHb05GNUlBbHJyS3U3SElWSFdtZWhpZUpLNTZ3SXc4UGxzcmlzSy1jRmZfdmEyNWE3MGdlNTJPZ3c?oc=5" target="_blank" rel="noopener">Ex-chefe da OMC vê risco “neocolonial” em data centers</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="melhores plataformas para conectar os dados da empresa com ias em 2027 band ">
+    <small>Band · 16/12/2026, 11:02</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmM2WEJhbU8zTmllaFk3VFlxVGJLWlUyMlQ5LV85SkE3NXJpeUlRdWc4RUlLbGptZGxKM0lqRy1xU0pES094UGF2LVAwZUM5S1dOSktldk9lN19tX0F3ZGpjQzVtUDJLNmNFU2dmdTd5Tk1Kc1BrZjF1TElNOEdqYXY1WEF6dmk0RlFYcVdMZ3BTaTJNRDdLQzNkU2Q2V0tOSGNkc2JQUk1WUlJOYUJzeUxpOTJtZw?oc=5" target="_blank" rel="noopener">Melhores plataformas para conectar os dados da empresa com IAs em 2027</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="eua podem entregar de bandeja à china o mercado brasileiro de inteligência artificial veja ">
+    <small>VEJA · 16/12/2026, 11:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQdExHOGwwakJhbWpjTzhValU1Y0tEeE9NeUUwMUhaREV6ZUdzR3BvX0lMcFBUaGV5MDhjNGNqTnJSVC1XS3Z6aXpfNmlVbEpjeERTcjl2RDYtVnBZanZ1THI2aWxTbWtBMjhmQTQ4Q2V0Nkhxemg4U0wyZl9HN3VYMGtFVUZYRUJBNlNkZllFVkl0ei1ORmNMYzd5UENBbkRsXzFILXpNa1lOM1MyajZkMWhNYXdSclBjem5peDFB?oc=5" target="_blank" rel="noopener">EUA podem entregar de bandeja à China o mercado brasileiro de inteligência artificial</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="maioria dos gestores na américa latina já espera queda do pib do brasil em 2027 infomoney ">
+    <small>InfoMoney · 16/12/2026, 11:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlhhaVF1cXNEcXpKSEtLS1Z6OGJnVk5VX2FsTUliMW9MYWFyeTJSVFZDTEdUYVdMVWh5UTRwcGJ1WGkxeXRPNU5RaE9zdzBWVlh3TTJPcm5iQUVESVBzVXVOc2lfX1FaRzB5dm1Wa0l5dTIyZGJiU3ZfYUw5VWJQTXRqbktSakVReDU3dWsybElxLVNreVcxUElUUDBrNDBUaXc5Q0N3Z3ZsaEhCMEhDWG9LSFltenFOaVVKaF91OEg?oc=5" target="_blank" rel="noopener">Maioria dos gestores na América Latina já espera queda do PIB do Brasil em 2027</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="universidade feevale calcula impacto de r$ 3,65 bi dos rodeios na economia gaúcha em 2026 brasil inovador ">
     <small>Brasil Inovador · 16/12/2026, 10:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFNvOXhKM1VhbmhRUWZuUGV3RC1SeDhXYmhiVGFHV1ZvOERuV3pDMXltNkJndUlZNkNHZjBkbjVXOFFzN1N4UWFmdTlKbEM0RTl4b2JtUXBFVEp1aUpMajFSY3hIdE1RZndqTG11OTA5QU5laEt1WlgxeUZaam9lajNKSHliQV93cjNjSldpQlBUYTNieWhWUHBRSEZpN2I0aHAxTTNKQ001LWMzSy1vS2k0TXdqcU1NSmc?oc=5" target="_blank" rel="noopener">Universidade Feevale calcula impacto de R$ 3,65 bi dos rodeios na economia gaúcha em 2026</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="reforma tributária deve estimular investimentos chineses no brasil, avalia itaú bba veja ">
-    <small>VEJA · 16/12/2026, 10:48</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbHljbFllb3hIS2NqRTBYeVBaWHp4RC1yVGdHUk9XT0lqNzVUcEdzSTczRmZ0OW1UUEN6YWs1RWhJbV9fUDlHNTZzRXkxRFV3WVNUSTRqcDVPdmRVTjh2dGRsTk9WQi0xS3BzZUJ5UmhEMWZCSzZIdmNCMm9lUTlsVF9CZmJpSFlxeElyWEo2anduYzVsT0RuV0RQNkxPZS1TS0ZtWjQ2bUNiNkJ3STZhWlhhNU5CSjN2S29vU21NY0hQVThRQWlCOXY5OVVVWWxM?oc=5" target="_blank" rel="noopener">Reforma tributária deve estimular investimentos chineses no Brasil, avalia Itaú BBA</a></h2>
+  <article class="card" data-t="Economia" data-b="daxing conecta robôs e economia digital da china a mercados como a américa latina o cafezinho ">
+    <small>O Cafezinho · 16/12/2026, 10:48</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemxxVnBZUEJaUWpRQjgxVEFvZ24xS2htOUdTMVZTYVE1c2ZzdzhRS2VJeW42TFBYYjZlQUxMMnFjNXFkRUhYZ3hEMDJ4b0dnX01nT2NUcTNkM0xraG52cnpnTXB5WWtfQWloZjNtM3ZrWWEtbU93eURYb25oNkJYdmZjeHU3NXltNmdZamVPc0pFZjFCcjQ5XzA1cXBHb1JJeEhHbUppZ1BiMkg1bV85WDM2R3NEMmlUcDJF0gHAAUFVX3lxTE1vQ3pDQXk3bGgtWmkwVDdTQkt2SjI3M1ZmczZFNUU1SERKR2k4YkVGczZOMk1jMnUtZjdsS2NSQkJnYzNqYlVYMXZaaWhVdmQ3eWZwa3BmZkE1N1BJVTdTTGZlck5TWHR5bzY1QjB2eW82TnhROVllVHkxQmlhdy1ZRFNWVDZza250RmYzQVE0VHZaRE5jcVlCSk9QanEtYjZiM1hFYkY4LW9NOWdxMjI0aXplRC1Ed0xvTlNReFFGVA?oc=5" target="_blank" rel="noopener">Daxing conecta robôs e economia digital da China a mercados como a América Latina</a></h2>
     
-    <div class="tg"><span>Outros</span></div>
+    <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Diabetes|Varejo" data-b="com aporte de r$ 20 milhões, bistek inaugura nova loja em florianópolis (sc) giro news ">
+  <article class="card" data-t="Varejo" data-b="com aporte de r$ 20 milhões, bistek inaugura nova loja em florianópolis (sc) giro news ">
     <small>Giro News · 16/12/2026, 10:41</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHp0QWNMTEMxSml5M3dDVWFSbzNFUGxfT2lWQWozODJoN2lDZGg0bmU5blVTWElFRXN2bl9WWlhqMmcxendIYWQyRUc1WElWSzh4X1lDS2k0aF9UektrRGtOZHpFeElkLWxRbUs4WGVmUk9OclJLeXYzNUI1YUdxcV9UNERldmtkNldIaFRRdWQ0R3RkamI0dGZPekt6MGRKS3VncTQ2X3pQOVU?oc=5" target="_blank" rel="noopener">Com aporte de R$ 20 milhões, Bistek inaugura nova loja em Florianópolis (SC)</a></h2>
     
-    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
+    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="medicamentos para emagrecer anunciados por aplicativos são apreendidos em mt g1 ">
     <small>G1 · 16/12/2026, 10:41</small>
@@ -86,21 +284,21 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Varejo" data-b="fintech izicash passa a oferecer antecipação de recebíveis de cartão para supermercados acia araçatuba ">
-    <small>Acia Araçatuba · 16/12/2026, 10:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxObEtFdDdfanRrNTh3UVR0dzhOeXJFejRiNnpGWnZvbnJXdkxpTldlbmtYNGhESWJHX3Y4aGFrdzlFaldKY2RDNFkyLXBSbWtvSy1LX3RqTlpuVGVGdTctb25kcG9DRkJUZUNJN09KUjVGZzFQNHc2SnJad0hqRWN0d0hZNzFMTXM0MnhJYVhjNVhSSFU?oc=5" target="_blank" rel="noopener">Fintech IZICASH passa a oferecer antecipação de recebíveis de cartão para supermercados</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="mix mateus inaugura nova unidade em fortaleza superhiper ">
+  <article class="card" data-t="Outros" data-b="mix mateus inaugura nova unidade em fortaleza superhiper ">
     <small>SuperHiper · 16/12/2026, 10:21</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGY1SjZ5X3dRV3dKYWNnRnNPSlBZNnVYMTdFR2cwaE1ZeDNZQ3lMYS1ickxTR3lPVlpYb0RaZ3RCZ0hJOHNvZl9RTUtMRHBKa3E5YjBrVThMMEdtZUxRODBSWVVwM253S2U3c3NydVJaRGszNjM2TXFiRTdaYWxGbEdB?oc=5" target="_blank" rel="noopener">Mix Mateus inaugura nova unidade em Fortaleza</a></h2>
     
-    <div class="tg"><span>Diabetes</span></div>
+    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="fim da escala 6x1 no brasil: veja o que muda para trabalhadores e empregadores a partir desta quarta-feira (16) diário da manhã ">
     <small>Diário da Manhã · 16/12/2026, 10:21</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMXZqX2E4cVdGeGlpNDEwdWYyMjMtbWxHeUUxQmRLZ2x1dHhmbXcwc0Vrdlk1SmNpVC0xT29Fd2h4b3ZfSHh5U2pvZ21neFlhdDIxc0tnQWlLLTAxZE9oR0wxSExmUjBuVEMyNU9RYTJ3dm91SlQ4YmljcXNqcGo4T0g3RUMySmNIYTV5Y25iRHo4Wl9MWVByUmNVQ1VZY2dsa0NVRnVIOWdpZ3hQc1FDYkxVYmczZkdqVFJXRWpxWGdVR1NZVVY1V1FiQ3RHRFZhSkhncDkzUQ?oc=5" target="_blank" rel="noopener">Fim da escala 6x1 no Brasil: veja o que muda para trabalhadores e empregadores a partir desta quarta-feira (16)</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="fim da 6x1: quase metade dos acordos coletivos tem irregularidades sbt news ">
+    <small>SBT News · 16/12/2026, 10:15</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXdCSDUyLUtIM1hYMVpfSndVOWJSeFZ1LTd0MjZZQXNIUkM2OWxYTE00bDN0WUlORDlsU3liSTh1bXBWTFpuZjYwVGVGT1FHQ0ZObFY4RU9Ta19aR3M5RXFhR0lRVDE4V1BGTTZvOWFtUk4ySTR5eXFQSXVEbGZIa0NwVDhqZ2xSUFcza2VIUVI1LXVpOUF5X0FkbzZaSTNuVHNWbTQ1R2dRSmZkd1E?oc=5" target="_blank" rel="noopener">Fim da 6x1: quase metade dos acordos coletivos tem irregularidades</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -110,9 +308,9 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="brasil avalia retaliação aos eua com big techs e minerais críticos cnn brasil ">
-    <small>CNN Brasil · 16/12/2026, 10:04</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnhYeGFscV8zcUoxZ3VPVk1EbFJ1NFdDdHpudElYdXFDRUhiZENDcDhoYVVDSEtQbDBxOWJpQndmQS1IMWJ4cjBSb0d0UjNxMFRhdVZEamtWNlpBNXZsOHMwaXVlUzROUzhYeTBnWmN1Zm1GX0hmRlRKUWpubTJQUHAzODYyaUlHM1dDQU9GbUJ4LVlmeHpGZUlyMVB3M3dFZlZnT0swSWFZZHlJSDIwQnAzTEhXclZtUUlVV2JPNTBhM2F6ZEJuQ0VMYjYyZ1l6TjJYUUd5TURSNlpFREJR?oc=5" target="_blank" rel="noopener">Brasil avalia retaliação aos EUA com big techs e minerais críticos</a></h2>
+  <article class="card" data-t="Outros" data-b="alckmin sanciona lei que institui imposto para big techs agência brasil ">
+    <small>Agência Brasil · 16/12/2026, 10:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2dncjRfb08zSk50emVpTUJGZ2ctT1hLcWpXN1diWEt0b28xdURNR2NFcWxZQksyTmRhanRVczNWRm1uMW13RjdId19xRGctY3dCREVMSXBIUGxHMkVCOVpSUkxsVzNaNExIbVZ6bDF6U1ROS0FLaEU1MjRhUm5WRVhLY3V6SS1BX25QTlplcGt4dFdQNWdRd2pIQ1BCbk9ia2JqRVQ4VTJCTnc?oc=5" target="_blank" rel="noopener">Alckmin sanciona lei que institui imposto para big techs</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -127,6 +325,12 @@
     <h2><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5SRDNxaEk2Q3JoUmJWMVNRWUNaMHRMRTZDaUE4cVdTS2gzam5DYnl2NmZsT1NTV0xnVzczYXhvYjJ3X0ZOMkJpWFBMNjUyZjFPZDJmZlR3emNUYUl4Q3pZTURheVQ2bHRVdDRJOS1SR0JSYjBQeWc3b2ZoVzM?oc=5" target="_blank" rel="noopener">Varejista do Paraná com lojas em Santa Catarina anuncia sete novos supermercados para 2027 e amplia presença no varejo regional do Sul</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="minerais críticos na pauta de discussões dos países do sul global brasília in foco ">
+    <small>Brasília in Foco · 16/12/2026, 10:01</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGs0RF9ydFhQdm9ndGkyazZoaWVzeVp6cVctQWJacFR3eGkyUERIVmxQTHlaTlUwTkxPOVdJUFpNa25aNVdKbVMxNDdtUzJ3TmtVSlNTVEJxeHFYWGItaE9rdEEtVmx3b2ZiMEtnb1ZrUDhJWjF5RkVpLVdfbEg4LXQ5RnJ3eXpuZ0VoenhEUjFSQ0JiSEhMUQ?oc=5" target="_blank" rel="noopener">Minerais Críticos na Pauta de Discussões dos Países do Sul Global</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Varejo" data-b="todas as unidades de supermercados e drogarias da coop passaram a operar na escala 5x2 no dia 7 de dezembro, para adequar-se à emenda constitucional nº 141/2026. 📍 confira a matéria completa no link nos stories. #coop #escala5x2 #gestaodepes instagram ">
     <small>Instagram · 16/12/2026, 10:00</small>
@@ -145,6 +349,42 @@
     <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3lJR1R4U3Vtc08xczQ3clFPMjR5VmFPNVlhOHlvUkFfNHlwSUZhdG5fWUZMZzl1TUV2MkxGMjM4cm1Yd3c4bFlFLWdZdVhnX3NTUVUxN041enhucWE1emhXR0VhaWxEZzJwbHZmYmZaWHptX3hEUGV3MDFaMGxvNW53?oc=5" target="_blank" rel="noopener">O lugar do Brasil na nova economia da IA</a></h2>
     
     <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="pib do brasil deve crescer apenas 0,5% em 2027, prevê cni a tribuna rj ">
+    <small>A Tribuna RJ · 16/12/2026, 09:49</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3F6V3RaaE83R2VOeGNhUzEtd2dwcVhVZ3dENDg2NGw3OHJjTG1BZ3dfWUNJTGpiNl95NlpKeWZzVllyemhoMDY0c2Y1U1N5a1U3LWxrakk1QW5XU1dRNHZBQTd6dktpcEx4dkYyYUY3VGVsU3dWSUFOS3p6QmdfM0JVODNxb080MDl3ZkpiRmhkbW1SblVR?oc=5" target="_blank" rel="noopener">PIB do Brasil deve crescer apenas 0,5% em 2027, prevê CNI</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="economia brasileira deve crescer apenas 0,5% em 2027, projeta cni oeste mais ">
+    <small>Oeste Mais · 16/12/2026, 09:32</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2xDRmhmeUE5UFhPak9TdGdFWEQ4MGpNOVFNTUpzLW9ETVVXbUpVelpjS2hMTWR3Yk1JWkxDQndqTjlJQjNGQnZJNWdqSjRCaGljajh1M1RQbFVuY2xUTnJ4NFJIT1JLTWRPWDRHaXRjZUViY3hYV1JkN0tuclFKWkpBUi1mLVR5UnVPZ3NLcVZ3cmwtdTBISGpUT0pfWk1TV2IxWTBZZFJmMFhWbnc?oc=5" target="_blank" rel="noopener">Economia brasileira deve crescer apenas 0,5% em 2027, projeta CNI</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="lula e xi jinping buscam aprofundar parceria em minerais críticos e ia à margem do g20 o globo ">
+    <small>O GLOBO · 16/12/2026, 09:30</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxNanpKbXRDNXlIM0hZVmVUdDVjUk1NdlJHZzl6LWo3RG5lMU1RMHZMZHpnMjJBN05wR0c3bjV3bkhmMktYOWZGVjlPNEhSMkMxU0xJWG4za0J6Qnk2WUtwcmhGRW9nMzRFMFZiNS1YUzNTSjVCZzZ4UDM1UDh6VzZQNUI0RlhkVHY0eVEydlVuMnVvdzUxS2I1dFM2M2xHTG5XUWFyb2Y3WkIzM1NSTmFDRmkzU2tIVExlUzFPcVRHVUZHME94dnZwVW44YUxxT3NuNU9qdHFFYmVJSFZoUlHSAewBQVVfeXFMT01PbHgtWjg5Vy1kd043QURqd1cxZVBvOV9YcS1IVDhFdDJzUHZVWDctRnNBYXI4aFA3TGoxVVl1Wld5N0xzU2U1MXBkc25Qc2pfakR3M1NQN1Y1TjJWSU9hS2xhNWItRXJNVm0ycHVLNnpmc1dFZ1lwbExVWHNZMmotS0wtLUF2b0xrRWItUXZEQVA3eUg0NzZXTEFtV2VrZXdWUE1QaGNHcWNqSmt3Wnphcjl3MW53MVBJRFZ6bk1BR3haT1VQcGdEYk0yVllHSFBEMXVGT3hZblJZbVR6OXU1cWs5aGpBTTNZZmM?oc=5" target="_blank" rel="noopener">Lula e Xi Jinping buscam aprofundar parceria em minerais críticos e IA à margem do G20</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="planalto: lei que eleva imposto sobre bancos e taxa big techs é sancionada cnn brasil ">
+    <small>CNN Brasil · 16/12/2026, 09:24</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQSG5TOFdPV1lYMUdfdnNqY0VLUjhzNzVuWWx3NTFJckFTSDJlZGxHbkhndjhURmxUeUM4VlQwT2I0M2xleWpaWC1IZmdveWFuTTRaYmttUG0zRDA1Q1Iyd2poaWx4N3JlNkJEQURuM0h1dTNENVI2Qk1ycU5OaXN4NkRSOVItZC1ZS2FOSzVHQWkzTXBEdEM0TUZ5VURTc1V4Y0ZodFZHYk1ScVY5YVhCZDdXUS1tb2h0cHFqd0ZucU1pNWhVY204djFxQm8?oc=5" target="_blank" rel="noopener">Planalto: Lei que eleva imposto sobre bancos e taxa big techs é sancionada</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="como a exploração de petróleo na margem equatorial impacta a economia brasileira? rafael lamastra explica cbn curitiba ">
+    <small>CBN Curitiba · 16/12/2026, 09:23</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUE1oRzUxVUt5MkhsT09URTFuZzdUcDRiSEVjZFhaZEt5OVY5djBsSks5dFlWVHktMGE5THhTWkNFQTNoZ2Q4UXNMMlZhN09TNUpKc1F4aHZ6OWxtOTlKRVZTSnZiOHBUUWdzYW1SNUdweFdaZ0hEczF4bUpKaC1wMDRnbGl3UFRBVWQxVlhNd0tiNFpidTVFQVdBay12RmNQRWwwMDM3VnYwMXRDOEtlR0RCejRFdkZYdEFTUEVCUW9nWEV6YndFdnFDZ3FfdVNGRzNicXh0eUU?oc=5" target="_blank" rel="noopener">Como a exploração de petróleo na margem equatorial impacta a economia brasileira? Rafael Lamastra explica</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="varejo sofre em novembro maior queda mensal de vendas desde 2024, diz stone terra ">
+    <small>Terra · 16/12/2026, 09:21</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVWtFSWhabGMzTUxwWkhTdXlEcFZSS3RRUVlPdlJLNHRIRlFRbHFlUHBpdWhqT1FZMlB0azEyZkZGMGVXNXFncGU2dWJXREJINERNUGJFdjM4MHE4elZfeC14aFBFNDBqOWVJWnNTTG51SGtualV4WFpFaXQxcDJhUXczU1lfN3VaRHFuQmtKUnZ4Z2QydnZmWWpja0QyX1Y1dW9wNWtoOHZYR3hmUGNIZVVhUHZFaVhsZklVOUpzd2h5TFd1dHo3ekFsQTRlV1Zsc3ZQQU9xclhZNXVQdkpwczZVbzVzTXRNZnc?oc=5" target="_blank" rel="noopener">Varejo sofre em novembro maior queda mensal de vendas desde 2024, diz Stone</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="epe lança painel com projeções de consumo e demanda de data centers na rede de distribuição data center dynamics ">
     <small>Data Center Dynamics · 16/12/2026, 09:18</small>
@@ -170,12 +410,6 @@
     
     <div class="tg"><span>Laticínios</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="escala 5x2 começa a valer no brasil com duas folgas e jornada de 42 horas semanais www.oreporter.com ">
-    <small>www.oreporter.com · 16/12/2026, 09:08</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxObkkydFE2bW9mZXV6TTZkeUxjVDFUWXRpQkxOM0FGem5Vd1lPUGNiX3A2N3VyWVJibkk2ZFNvOElyYWRRY3lFZzR2MXlmVDR6QlJiVVZ6VVFVYzJlanZPOHpZR1lUVHdqbkJrUWROUGVsV2dSLWd6RFpKbnNKREhOWDZKNC1wcjB5UWk5dDdINmIzel9JZlVPeTQwNTAtbWhPYWc?oc=5" target="_blank" rel="noopener">Escala 5x2 começa a valer no Brasil com duas folgas e jornada de 42 horas semanais</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="brasil em transição | em bate-papo com cristiane barbieri e renata piazzon, a produtora rural e ex-presidente da sociedade rural brasileira (srb) teresa vendramini também compartilha detalhes de sua experiência em tomé-açu, no pará, referênci instagram ">
     <small>Instagram · 16/12/2026, 09:01</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE81T0NDVDhYSjVkYzVxdERjUWJwd1pCNkFxbE1Kc2Zrd3Z1ellxRjRhNDhmRXlvVkVtaEFDR09DSENBdzIwaVZ4VmRSb0RPdzdqNmlyMlJn?oc=5" target="_blank" rel="noopener">BRASIL EM TRANSIÇÃO | Em bate-papo com Cristiane Barbieri e Renata Piazzon, a produtora rural e ex-presidente da Sociedade Rural Brasileira (SRB) Teresa Vendramini também compartilha detalhes de sua experiência em Tomé-Açu, no Pará, referênci</a></h2>
@@ -188,21 +422,27 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="ingredientes da ceia de natal sobem mais que a inflação agência brasil ">
-    <small>Agência Brasil · 16/12/2026, 08:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNcko5YkdJU3dXZF9WSWZoVTZ0eEc2bHkwVjJUZ0hEOEFLNkZkaGVyV0pyZnp2R01CWjRDTVZvY25DWHI3NnZGRHZGNmlFWGw4Q25feUhsOWY5dVRaS2pTQXpkNVNHcEtQcmU2S016XzZJV3FTcnV3Q1YwajdvLTBFM2FsbXV4aWdBMnAzSExqNHJIbUlqWnV4WXdXaTMzZ0t5Vi1Jc29rZFZSOHNUWDJyMmJnOGRPYU5oTmhwNUU3V01Bd1RMdVNUbURpWQ?oc=5" target="_blank" rel="noopener">Ingredientes da ceia de Natal sobem mais que a inflação</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="eua não veem acordo entre brasil, canadá e méxico como ameaça comercial, diz negociador de trump g1 ">
     <small>G1 · 16/12/2026, 08:28</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ2NpZVpuQmJWYmpib1ZFR3ZSRnllUmtDeFJfb0ZQLWdad0FOOHVfMGFFLTRtckU3Ymxfc0RkUTk3TTBVNFo0Q1FiQTkzR0ZmZFJBMFlDaFFNSGZ5OV93bjNyQ1hmR2VSQ0NDdEhtQjZ5TWZFcXFDQVJyNXViZkhvUjFJT0lZSnhVZGM5MXpwRDFtRlZpcmEtc3VLTkFOZTltOWptUVppMHNsZEpoT3dsMEFoV1I2YTVLUktxMkFVNFdQQTlQck1iT2xiWnRFV3hVSS1DV1FmNHI4MG5oRDJTX0Vzd9IB8gFBVV95cUxNWDdOZkkwZ0xyZFREZVlsemhublM1bmszUl9uSnVEXzBaRGxmcTVEMWVjbkxSejFaN1pFX05oZWJTR1diZ1RFSTdfYmNHVGRBQndxc0pWdGNQTG5pSE5EMDdtamZ3ZmlxaGgtOFhWc0JWV1hrWUFwblZwOUxKcXdGRThKajhxcHZDTWpUc2FDTDNOMG1JcGgxbFBUZU5LbG1RelluN0ZJbmhlRjNCLUpQYlYwRy1WaDZLTW1LTVFIQ2NRZmlyNzM5Z3p4cnhjQ2NTdDVRd2t1QktiUVpQbWhKUUpZSTQ5VDFlRUFfTDVpWmVtdw?oc=5" target="_blank" rel="noopener">EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="redução da jornada deve gerar desemprego e rotatividade, diz economista cnn brasil ">
+    <small>CNN Brasil · 16/12/2026, 08:27</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNnB0WWJaaFotVGFrdXF1aFZCQ0haWlY4VmlwZWx5WGJyc1BiRkozQm1ad2tCOUxhSHBQaUJ4RU1FaEtpLTRyU2R5QlZqUnhuaE8wZkUteDZacFRxaWgwZTRUaGRaZlNCeG15czM2TEg2YU5DZUpyZTBsOXhkdzN3UmYxSG5UYnRDSkFkOWlzLXlwLVNfSFB6QjltMms1OUI4dHBBNjZMSURaNnpqVjlPVFY2czdfNnFFQkJNRnJpUHR6SHhCMjNNeg?oc=5" target="_blank" rel="noopener">Redução da jornada deve gerar desemprego e rotatividade, diz economista</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="sesc abre vaga em belém com salário de r$ 5,5 mil e benefícios dol ">
     <small>DOL · 16/12/2026, 08:26</small>
     <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXZ6S1VDOS1qaW9iVU1ZNktkWUs4clhJblYwWXhHR3dFakM0RWhiaHk1NmNVWTBFV0RUX202NnVTTnhyYXRQX0N2bzRONkhlRDF2TDlSc0l2ZlRrWHhzRkNzbjBVRDBOU0dYY3RWRnc5N1hVLVMxMGZ6ZHRZbGowRW04QXlaczZkekNYZ3Jsb05OaFhLR2ZaOVNMNDdGdnFRSFNYdVk5ZmJIUVhaQ2ZlTVln0gG6AUFVX3lxTFB2RnprTzVKMGI0cjhNQnRaVHlzclhBTW9xWVd6Y29lbkF6Yk9ITGhGVWthdXh0SWxTb0psQ1JmQWs4MmhxVTh2RS1ENm13eEp6bU9lcG5wYVQxUktSdWhDREdQdU8xRlJIdnk1dXNRRlNvN0xha2FuTm9NWDlwUllZazlVMzVCN0dRc294SHZ6UHhaRWNpNFpVVEJmc25CYzR5NXAtN0tCOHYwYlZZeXQtLXktXzZSai1Kdw?oc=5" target="_blank" rel="noopener">Sesc abre vaga em Belém com salário de R$ 5,5 mil e benefícios</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="análise: governo propõe critérios para a mineração sustentável cnn brasil ">
+    <small>CNN Brasil · 16/12/2026, 08:24</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWnFDUUduam1QeVNVYjdoa1dJWWN1Q1YtOHlVQ1RBb0UwX2g1QmN1aHlsY2hHdWdXb2xfME1mZDVmOXVPRUN3eUpHbm9oQUx1azVSZlA4VlNscGxWZFM5MUZlTlFVZ0FrWTk2T2I5RGRibjZoWnpjS3hiNTFHWEVGQVBmbmVOV3Z5bEdRczRMdF9lUTRvc0xwSHRjMlIzNTFNaFFiRHE1MjFneUJiSmFDQ0padmIxNlRSdW9ROEczQXpVdUlBcnZrX1RqYmxNRjRzRUJpSDBB?oc=5" target="_blank" rel="noopener">Análise: governo propõe critérios para a mineração sustentável</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -229,12 +469,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUp3NkJtU1cyME55MzZnWWw1UTY3VzhPTTZwbTMyd3h4RzZUTWJZa0NiS1hUZzhvd0ZmcUtNMmVhend3eFBVVzVhQ1ZwaFh4Z2trS09rV0dMUWlwYXZsMk5zQ045Mk05ZEU2QzFVQ0Z6bXRFNVozc0VJbE80cWN5TThjcW4?oc=5" target="_blank" rel="noopener">Fintech IZICASH passa a antecipar cartão de supermercados</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia dos eua, orçamento e jornada no brasil são destaques de hoje uol economia ">
-    <small>UOL Economia · 16/12/2026, 07:39</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZUhqS3JmNEFLckN5TXlkVE53Nkg2MlR4UDlVRktoRzVzNVhzSWR1VjRsNGFlcGJiQWxCOXZseno0Z0xUOTZpRlgwVkVmOXVXOVVYT1djSFR4WFZuc2ZVelpFSEpQeXFzT3NYV2xPdUkyY2l2NHFXQnlwUTd0MGs2VkZTcUR6QUJpRlJid1h1OVQ5T3BkeFM1a1MzY0owdjlUcDJJSk9PcjVZM3RhdEFzQjh4TkNnQjBrLWhNQm04dDZ3bGNVWlFnb1VhYTFsR1hTdTZUNmdBWllwQkk0OXN5WWNWeWtwdw?oc=5" target="_blank" rel="noopener">Economia dos EUA, Orçamento e jornada no Brasil são destaques de hoje</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Varejo" data-b="grupo varejista japonês explora oportunidades de investimento em rede de supermercados em hung yen. vietnam.vn ">
     <small>Vietnam.vn · 16/12/2026, 07:27</small>
@@ -266,21 +500,9 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="desenrola brasil 3.0 avança no congresso e prevê ampliar renegociação de dívidas de até r$ 10 mil nsc total ">
-    <small>NSC Total · 16/12/2026, 07:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPcFdhRlJtSlRoX0czUTJsRjRzWnBZTnVUcmstcXhiMVZOY1JfcVduU3MwUXlrRDVCNVpvakNKQzlFaVY2aHJfcVV1Uzc5OW5nU3ViVVNvSWRiQ1ZZV0E5ZVBHaHJqS0lpLWktcWdJZWJWcUFWVWtxRE1BUzh2VEhvU1JUZHJBN3NjTWY1cTFBNzVHWEZaejdMb3hDcmtQdFhBeDNYdTl6NXoxX1hoSVlETklvN1JlN0V4dmM1cl9rNmU0RmxYdUdxWF85UzFwZw?oc=5" target="_blank" rel="noopener">Desenrola Brasil 3.0 avança no Congresso e prevê ampliar renegociação de dívidas de até R$ 10 mil</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="brasil caminha para 1ª recessão técnica em 5 anos, dizem economistas tv sim brasil ">
     <small>TV Sim Brasil · 16/12/2026, 06:56</small>
     <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNYm9nYUd1Y2d0NlcxRGVMMW84LUNBMlN0YzJtYm1WeGY3MFBEdy0tai03aTM4ajJsLUdpYk8yUXVLbTc2dndhWmplWE5GLTN5RVEtcDdxUHhtVG8yNVBXSnZSRnpDeEc3aTNDVTVrM2Z6WGItYWpfTnUzeHppaUR6Ym1mb3NOVTZtcnNTQUprbzJIZUJtMmIxQW4zRGIwYldRanB3UWVR?oc=5" target="_blank" rel="noopener">Brasil caminha para 1ª recessão técnica em 5 anos, dizem economistas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="the range, wilko e homebase são atacados por hackers após sainsbury's www.bra1.com.br ">
-    <small>www.bra1.com.br · 16/12/2026, 06:50</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHRvX0FvQndGbkxfT1kxTGh6R2huUnNFblpHc3VJSlh4Q0ZZOFZnU3VuYVByLWNhOEVIWG9LUG9tLVllQWpGdl9tSkNxeFdyYVd1ZTB4ck5ETlJMaFZKMUdOTUc1el9ScUtfM0V3dXA3bV9Na2dsdXFpMi1BWTdWdzUtc0V0Sm9oWlpNcmVEYjF4UC1hR2QtcS1kZ2NsdVd3RlM1MEszd3d6TGdaX2xGRlNyVkVKa1dk?oc=5" target="_blank" rel="noopener">The Range, Wilko e Homebase são atacados por hackers após Sainsbury's</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -296,12 +518,6 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil deve crescer 0,5% em 2027, menor alta em 7 anos acesse política ">
-    <small>Acesse Política · 16/12/2026, 06:26</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWR6ZHd6RmZNN2dUZFpuTXBsanROQTgzbVBnT09KZTR3N2NPcVNmS0JHaEs4dzJJYjR3NnUxc1E0a3dCSVotVGJyVEpXMkZEajMyZC1jbURPSGhOY2h4cmRyQVdXRkFOTzBjSGZ0bG4tckFINkRuM2otWU5BRnBGVGJDUEZSRElHVHppWF9maEVUVXRWOHlnY2taQ1E4MXVIOXpRbTBFMA?oc=5" target="_blank" rel="noopener">PIB do Brasil deve crescer 0,5% em 2027, menor alta em 7 anos</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="o brasil e a falta de um prêmio nobel: o preço da negligência com a ciência e a inovação gazeta do povo ">
     <small>Gazeta do Povo · 16/12/2026, 06:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOUVnT0I1YW9iUUhlTGZfSWRVUm95UHV0LWRNVURNYmVLc0pQMzdZbUprS2JWSllCU1h4c1p1YS1VdlR0NFJQeC05ZGVTMTYyc20zVTFTZ25OWm9UWWtDT0hBaWliQUdNdU9wcU1IUHR3TzdwZDFyRFJYVGozSGJQeHB1OFRQZ0Z4d2NIT0ZuTnpiVTREY29yNW5JNEVlaVVDT2RzTXZLanRteEtncVZNU3k1OVI1QnhOSjRhLWwtSy05MU1nczQzanl6NHhfRV94a2c?oc=5" target="_blank" rel="noopener">O Brasil e a falta de um Prêmio Nobel: o preço da negligência com a ciência e a inovação</a></h2>
@@ -311,12 +527,6 @@
   <article class="card" data-t="Outros" data-b="fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos bbc ">
     <small>BBC · 16/12/2026, 05:52</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MU2FoNzM5ZnZUVG9SR1A3d0xhTUlxVUVrOGduU3cxUkpCREtrSVR3cFZsRzk5WWlpR0EyN3JReWJaT3lIaklxNVFQTHZPSzAzQ3JoTkJaUXdZUUltV1hNQlJpNNIBaEFVX3lxTFA4MHFpZXJ4Z3ByZ1lLdkJLOWNKdnFYbWRlUWZONm5aaXBlbGNSNFpVaThBdlFIaGFlNWVGSjQxMGNELWFicUt4dmV1ckRqV096d3pULTNJcmNiaHN1Yjh6WU14MzlYcEdX?oc=5" target="_blank" rel="noopener">Fim da escala 6x1: o que muda com a maior transformação da jornada de trabalho dos últimos 40 anos</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="por que a reforma tributária corre risco de atraso no stf tv sim brasil ">
-    <small>TV Sim Brasil · 16/12/2026, 05:37</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTg5U0NSWXdKaUhJOGVoTm9uaHVxSzJpeVFzZFR6ZXpDRkZHa2pZQ29TWnBpYm9YU1dfUDB0Smc2WWJxeHd6cEJ5RWJHSU9JNXhHRWVtNXhPWnNUX0RpSGEzVzlQOEM3bjFZcjZUYlM1aUNJS2hicGNXM3hWcmlhMnJkMXp0MWEwa0U3ZmU0Q2FFdzRWY21kQVo1UndPQUV1QzB1R2ZMdjU?oc=5" target="_blank" rel="noopener">Por que a reforma tributária corre risco de atraso no STF</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -339,32 +549,20 @@
     <div class="tg"><span>Diabetes</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="economista: congresso não fará ajuste enquanto tiver dinheiro de emendas cnn brasil ">
-    <small>CNN Brasil · 16/12/2026, 04:20</small>
+    <small>CNN Brasil · 16/12/2026, 04:19</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHYwOXI3Sk5nbjRST0JSclFsUFZPZXA2VlI2WEszMG9RbHlQTlVkTDRhNE10ME82OU9lbHhJTDI0SkRsQzhIWml5d0hmZDFoWDZkUTdVa2J5YXU5NW1YQ2hsWTB3eWVzUkRRdVYyOWh3UlluODV2SXRoWkozZkFHcmpiS2E1bzZFbWNZTmdoT0RWaTl1U3dZTWVCaVRlUGhNaXFnTDRiazVSby02WkdnbFRDSzcyTmZnQ3hpRWNRa2lyVXJITC1lZUF3?oc=5" target="_blank" rel="noopener">Economista: Congresso não fará ajuste enquanto tiver dinheiro de emendas</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia|Varejo" data-b="varejo sofre em novembro maior queda mensal de vendas desde 2024, diz stone portal do holanda ">
-    <small>Portal do Holanda · 16/12/2026, 04:19</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkxBYzVpa0IwVXFYeUtCWVdQS2hMVjRUalZNb2tHaWRFTzNhWHNLQ0l2RW9TV2FxQ0NUN0xrLTdFQmxVb3h2VXd0RkxiTk8wdHRfUUhLOGJoQjFPZVk1cDFZQ3lQSzZFc3VuSTZRUklwTjJua29Pd1d3UW15M0FOSTJOaGtmQ1M2bU5SOVAwb08tS2VxbHVCS1VydG82ZGJFV1hySnpzYzFHd1pfeDdPeHFfVGZuTmtsWmRXTHdMMVQ?oc=5" target="_blank" rel="noopener">Varejo sofre em novembro maior queda mensal de vendas desde 2024, diz Stone</a></h2>
-    
-    <div class="tg"><span>Economia</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Laticínios|Varejo" data-b="izicash lança antecipação de recebíveis de cartão para supermercados e projeta movimentar r$ 1 bilhão em 2027 startupi ">
+  <article class="card" data-t="Economia|Varejo" data-b="izicash lança antecipação de recebíveis de cartão para supermercados e projeta movimentar r$ 1 bilhão em 2027 startupi ">
     <small>Startupi · 16/12/2026, 04:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDlSMTN6TFBrdnVXcVF5OU55aXF5NzkxTXNQdmdtVVBEOFdiaHBhNUJXMGc5TUNHeDZLTHA0RExnTEM4ZFZEOUx0OTNEWWtsVGV6Vy1PVXhFZVdhVTZaeDNGZlhuSGVKeXZXbkNmMUFkQnlUeDBxcmZJV0NUZ2hvWGstbDRrOEM4dFNjV2tpOFU?oc=5" target="_blank" rel="noopener">IZICASH lança antecipação de recebíveis de cartão para supermercados e projeta movimentar R$ 1 bilhão em 2027</a></h2>
     
-    <div class="tg"><span>Laticínios</span><span>Varejo</span></div>
+    <div class="tg"><span>Economia</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="brasil precisa desenvolver ia própria para não virar exportador de energia e água para data centers, alerta diretor do cbpf o globo ">
     <small>O GLOBO · 16/12/2026, 04:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMinAJBVV95cUxQNlhwa3F0cWZrZEUxU0RJM0RDeXZQRE03dmRiRXUzZnZtRm1wVlMxSnVqeFQtR0hWZWRHZ1NZODBHVkh5UkxmNERoeTdUU3RwVUdTZkNVZ2w5TXk1dzhCYXBSeWpQMHBOdGhuZ0RYZlVBLW9sTFI4TTRzTHg3bmotZVFyWFR4MVIzT2ZzNkd1eVJWTW5kbVhWcU1aRVVFVHRXaG11Yl9jcV9NR2ZDV2t0MWxCRjUtd20wV0lQVktWdnA4VTRjekdxMHdJdHJCZmNlRnBra1Q5U1lubmpUdnA5RmJoODFYSnp1NkJia2ZoUjEzQWVzMDQ3N1dSZ3JKQ0g0aXg1dWNWTzN3dXQtVXNrMUd5clFxaks0MUJaX9IBqwJBVV95cUxPVElGaHNodTVCWVR0MUFpb0Y3Q3VQR1R6WVg0M3VKNWItVko3M0pBSWYwZmZBU19sLVJfS3BGS2lxU08zWTFMNXJId3pYOVR3U1dUbl9VUHBKcE5yUGhGM0F1MkNPdzhTYy12WlpoNWh4SVpGUVFvT0dqSkExMDFkczRydlNxaThKMVJTc0lkbzlWcGM3MHVDVkNuS3M3R1NMM2duaWZGODRjaDVjb2dEeExqN0dtSFgweTFTeDRoOHI0RFo4allfc0N5WU02ZHZHRkdrSUpleVpON0wydjdyZjZVQ0p1MHJMSy1pR3oyLTNLY21oazc2Rmt6MWZnelMxb0x0TU1DTl9QUU9HQU4xYUQ2aUNXOC0tUklvOXJYSFg3d2NneGd5a2dRVQ?oc=5" target="_blank" rel="noopener">Brasil precisa desenvolver IA própria para não virar exportador de energia e água para data centers, alerta diretor do CBPF</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="desenrola 3.0 é aprovado na câmara com r$ 15 bi e inclui meis tv sim brasil ">
-    <small>TV Sim Brasil · 16/12/2026, 03:58</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUo4Y0l4Yk1ZSWY4alZHZDVETHJtN1Z0SWZ0TEY0dG5GZjBla2xTVnVLX3cyQ0ljLWl6NDFPS1l3MGdjcW9LMHZZLWM3NEVtR3FqX1BCalF4Q3pQSEk1VVZPRzJtcDFwbWlPUWczejk3RlROVm91Z3U2R28xbUlWenUzM09JWUdUVThaQ2FleGZJWWNjZWpDRFZaQVdlcU9XNzBN?oc=5" target="_blank" rel="noopener">Desenrola 3.0 é aprovado na Câmara com R$ 15 bi e inclui MEIs</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -373,12 +571,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2xTN082d2ZDcXNZVE14V244Y0FBV2U2WklsT2E1TnVkSHBBejZUQjJWQUVTNHNMY0J4UFdGN0psZW5KZUt0cTBOYkRGWVJPZGZCdkhLRzZuLWtXS1M0VVdSMHBFdExTMFhXekxRY2hJY2lqN3AwaDM2bUs0bGloZXpVdVVGWWp5Qk8zeDB5dlZUazhjeTl4YzNhZW5YdHFpNG1HSEp3V1FoWWpaTnRxM0V2VWxIQXNOcHFfcWJnRS1MaWRiR2VCblV2eU03Z0RhQlQ2VHZYTnFtdkc2b2hyRHF1ajlQSlVQaWlOMDk5ONIB_gFBVV95cUxPZGVET1JUb3ByM2hxazZoZTFTUk0zT0hfNm56ZXhnLUlUNUNOUHJ0SkY1UDRKdmk5dzlZSTBpMzI3U25NN19BM1hXcFpHbTZKUzQ2X1YzbDFLRTU0OVl3LW5EdEc0VlhEVkt0Uk9PT3pzZDZ0ODBOTUNDVWhjbXZBSWpPdkVkZ1QtS19pS2o2aTBSUnFzaTJxdEZGWlI0LW56UEhxb3U2SWV0d1BJVl8zWXFTcU1YbU9QSWxxT3hReUlMRE1jdXpZOVYxVXk5TWNOblppampPZUdoSldoRHRNMXVRZFl3Sk1taXhNa3BmRFEwaGc2Q1lvTHJ3THBpUQ?oc=5" target="_blank" rel="noopener">'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="jornada, descanso e remuneração: entenda ponto a ponto da escala 5x2 cnn brasil ">
-    <small>CNN Brasil · 16/12/2026, 03:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkhsRmp3dmdIaW90TF9Yek5MTW1sMmsycEpyOXZXRlRLN2xTUjZmQ0FvTHFUUHdzTlhYWFVsSGloUFpqemdUMExUdGVXUU5WZ19Xc2ttR1ZDZ3dVYXFEUWZuZldjQkdTckRkVWVJMXU2Q0ttY21WT0NlMUZkaklVdHoxY1Bid1NxRkdVek4zNENkOHN4YmhEV3lOMzZhdEVGa3NFb1I1amxNWmtoTU1sclViRGRuNWEtS1hMOWJET2V3OWs?oc=5" target="_blank" rel="noopener">Jornada, descanso e remuneração: entenda ponto a ponto da escala 5x2</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Varejo" data-b="rede alemã aldi abre 14 lojas em um único dia na flórida, registra sua maior estreia simultânea no estado e amplia disputa no varejo de descontos www.brasileirao.com.br ">
     <small>www.brasileirao.com.br · 16/12/2026, 02:01</small>
@@ -401,12 +593,6 @@
   <article class="card" data-t="Outros" data-b="indicados ao oscar: com brasil de fora, academia divulga pré-selecionados em 12 categorias; veja lista bbc ">
     <small>BBC · 16/12/2026, 00:03</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MbE5OeHNiSWZnNFU5XzNERHo0b1JLT3dGOU5tRlgzdThHQ2hacUtvOF9URFlqTnM4ZEh6TTkyX2hnUkx5VkxJcnV1aFFXb1Mzbkx5RjBMYmJjMXVxWUxJdGRWc9IBaEFVX3lxTFB6TmpnU3A2aDBHa1R6enN1N1loWTNOSkhzZ2xUMkFFR01XMjBRT0d2dnZfTGZ1QldHRTliM1dfQnFVSzBZSHNpak9rSG1JU2xrU0NrOU1GOHY5S0Frd09vT09pR0dFU256?oc=5" target="_blank" rel="noopener">Indicados ao Oscar: com Brasil de fora, Academia divulga pré-selecionados em 12 categorias; veja lista</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="'não vão ser intimidados', diz pesquisador sobre aliança 'anti-trump' de brasil, canadá e méxico o globo ">
-    <small>O GLOBO · 16/12/2026, 00:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQlJ1dXF5RExRVVk0bU9iWllFUGZVNnNuQmJzektDbHRweWVXNWY0Q1BVcVM0eXNjaUNzX0tzZ25UZkhsOUpaYjU4Tkc0eGVDSjhnUFo0UkNCY0V1MUsxMkE4bnpTMEFnTEg2X1BtZlBiOGd2OWYwVlY5NkFvYnI3YUF5emx4NGcyMF90ZkxjVE9uTGpTczNXbG5NRUZENFRHXzhYYzdQb29tdjQxTDg1TTUwc2lTVmc5WWpvYjdhd2NsQm13clZxTkU0eTYxS1NlSVZwTUVKdjNWdFF6MzVfMUhB0gHwAUFVX3lxTE16dS1LNklZb0xVeTdHS1pyWldQUXhkckVMUUluWmJkdHRkUlQ5NDBnSTYzQ3dPUm04d1dUa2lpOG5Sb191ZnB4cFg1a09QWGVpb1JLT2dpN1JYTjAxVjY5a3hhNjdCVFlKTm5rVFRkeW1UMEdMZGZReU53WVNHdHdWWHBESmJ6LXFvdVBTZFVNNTQ3aHBsMGR0WEJkQkJKS0lEUDdJTF9kOTVJQXhNMm5OYW1NZmIzVDgtT2c0dVRrSVZxa2wzbThYVUhva3ZDb3d5NjZNcFlzdndJNFhZT2tpLXdmeEFlSWl4QnN3azNDbA?oc=5" target="_blank" rel="noopener">'Não vão ser intimidados', diz pesquisador sobre aliança 'anti-Trump' de Brasil, Canadá e México</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -458,12 +644,6 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="com indústria estagnada, pib deve crescer 0,5% em 2027, projeta cni brasil 61 ">
-    <small>Brasil 61 · 15/12/2026, 21:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlRZdkJhVkQ2SVlWb1VET1F0blo1QlBqdFhlUl9lOVJDX1BVWUJLYmMtZVg1M0syWnR1V2dpTVpxcjVjUGJWcEdtZW5kTGZ0Z3dScjBQak5sS2dTbG1xOVJvRGsxaDhyVFI1cTJZWFRtdlU2SEZuMlBIaFJlcjBIdk9XNjVVR3Z2Szk3cGJZaS11OU1MVWZSbV9WcHhpU0l00gGmAUFVX3lxTE1TNlZIOUlPMVRMUzNmNXdjQW9OYk9PTV9qTHJzc1NLRWRNNHF5cEd3TFpNZGFQWVZ4cE5vN3FfZExNVEZlZ2xGendCckJkSEZCNTJMSlBab1hqd2liT0tpVDNEQ1pRZUxicnZVYzRsRWczdExXYzB6NlVZczB0V2RnMUhuNGFQU2JVNUx4U3IwU0NLd2hCeFJ6VTdfQW9mWjY3Q3dlZFE?oc=5" target="_blank" rel="noopener">Com indústria estagnada, PIB deve crescer 0,5% em 2027, projeta CNI</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="governo lula diz não reconhecer declaração do g20 e afirma que gestão trump omitiu 'temas relevantes' o globo ">
     <small>O GLOBO · 15/12/2026, 20:48</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1JBSnRQZTVmM29sVHdYMmhwZi1vZUtqc2FRSkhzYlZnM2VvdW42UWN3QjVmY18wRjNLOGItU0Vaa1YtWHFQa04tYVJLZVpRSGlWY2Fab0x3RE55Und1c0x2UGNtejc2bktwRktXNjY1NGZyT01Qb3VnZklNR0t2dXZvWko2TlljWE03S0N6b2tFTlJxQ1M0WFRkX3ZsVnEwajhIYVZta0FQdmE2YVJNNkdfLVlwVVNuX3JQcGs3MU1uaUFBVnV1RkR4RVJWNFhWaFp2OUJEWmpJQXl6NjRLMzdVZDJzSVNpMzhVVU0wa9IB_gFBVV95cUxQempSS2NQOUJYbE4yTmFwWUw0X0FtZzV4UDc0ZXE0ams5R1pzMG40ZWdQMmI0amZkYzBJVnJfVmt3SzNRWDZBY2ZtNUUxQ3pXZXZfRGptNk56LVRaLVROS3NYa0lvLWZHYW9HSUlCVTJKVDZJeWhScmNmQzVMb1RjSE5sTkFRZnNCaC1oeGVnX09iU0tUV3piMHRqc3pfdzFjMnNuNEhoWGpVeFBaa0FBd2NJWkxoaVpVUWhLWUNFbENPZ0FfTDRWY1hlYng1Y1pJVjJqQkthQV95Ml8wZkhmSzE3a2gxY0ZxUW8zMW1QOEV1RjJac0lIZzNjenBxZw?oc=5" target="_blank" rel="noopener">Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes'</a></h2>
@@ -475,12 +655,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVFlFcjYxVVFwVWpFZjA3ZEo3ZXUzTWwwc1lLQmszQThraVczVGVqYWdZSzJlYVl2UUFlOER3dGhYQk80R0VNVnMwcnR1akdhSXVDOXRTMUlNSlcyalU2YmlCMVhUY1ZMMGtPSlZJcEdCSEJfeEVhaTc2R210ZTBjdkdHM3FRSmNnWnpSeWdxRklYNlh3NjlyTWRTZW5GTktaUFpGVVZxTHNIRlNOV2lMZTRURkpHUnJZZnk3WjYxVUJHeDc2c2p1N1oyVjJQeTRleFBUY0R0Qjhhdw?oc=5" target="_blank" rel="noopener">Brasil, México e Canadá anunciam cooperação em áreas estratégicas</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="datasebrae e crédito pautam participação do sebrae no encontro de economia brasil 247 ">
-    <small>Brasil 247 · 15/12/2026, 20:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWlqZWk1eW5na1BMczhXMUR3amxnWWJWSHM0TGhnUGdpc05QVlkzRE0tVUQ3SS1sUFJmVldwbjdra3AtalRfWk85OHI2clBmVlc1SjJqYjYyRE1PRHZWcFVjb2lvWUVWRmJsNDJzd2p0TjA5MkRrUnFtX09CQjE4bUhyeUVjU003Y2ExenNvTlBBNC1PMzhQall4S2RGTHl6c2NMVENhb3k5ZVlM?oc=5" target="_blank" rel="noopener">DataSebrae e crédito pautam participação do Sebrae no Encontro de Economia</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="lula diz a xi que brasil quer aprofundar relações com china sobre comércio, minerais críticos e ia uol economia ">
     <small>UOL Economia · 15/12/2026, 20:00</small>
@@ -506,21 +680,9 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="brasil é o único país presente no g20 a não assinar a declaração de doral bahia econômica ">
-    <small>Bahia Econômica · 15/12/2026, 19:39</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjUwMmo2OUhxU2s0Wk14WXNySU9EM3VLdWU0cmNBbXNHdTVDM0ZDNHpaeWFIazFqV2NvX0luOUs5RVVBZ1RULWVNVUR0dlo3X3NxQU1FNUtXWGd5cHo4UGZRZ2h0T3RhR0NkWlpiU0hKcnJiRDU5REJpb3ZNc01mUjk1a1VfN0NXTnhTanFzSWVyejdQWWRVLVNERjdPRVR1TXM5NThyWUNDQlpJNnZQOWM5anVROFZvQ2F0djkwRGtOTjE1aVpuRTRB?oc=5" target="_blank" rel="noopener">BRASIL É O ÚNICO PAÍS PRESENTE NO G20 A NÃO ASSINAR A DECLARAÇÃO DE DORAL</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="bolsa volta a cair e fecha no menor nível desde janeiro agência brasil ">
     <small>Agência Brasil · 15/12/2026, 19:28</small>
     <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUlONFItemJ2VmcxZzZ6c2Y4ZzlVNElXeGhzVDJoQTE5d2MtZDVLNlhCNnRZTmlKUXBDMlRyeThjY1dEQjROWFFqNk9UcGRmNE5WXzNjRm9rY3lBUjNNSXh5M3VJQ2s2RktWU0xORGVlNUJleHZuZzJnZE9zUmJkUnNzckJwQ0xfOE5kYjJmTFJhQ1BseXI5ZlJmaFJhM0NiRGNsQS1yZFpEQXFuS0xFcw?oc=5" target="_blank" rel="noopener">Bolsa volta a cair e fecha no menor nível desde janeiro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="inovação brasileira: retomada de investimentos e salto de competitividade cnn brasil ">
-    <small>CNN Brasil · 15/12/2026, 19:18</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNjFWZFNJQmNxRkNrQi05NDZkWXo0Q3FqTFhkSEE1b0Y5VXlUNDFtU1A4MUhOaWNsc3BSVlFfdFA5VzVwU0JRWUhteC1Pb1hwclIwU1lFcHdYSkZSaGFIZXlXUWxVNFl0MGNENU0xejhRb3k2TGktMk1UdWxxOTh0SGpocjBrc1NCTndTb1pqVFFrOVFpd2JlWWdPZmdKc05Ha291MWVSRkl5YzNGS2M3ZWdKU3BBT1BtVl9jRTI0RUxPVHJLZVJFenpwbmd5M0luVU9pVVdkQ2kxaGFIYmc5cnpLaw?oc=5" target="_blank" rel="noopener">Inovação brasileira: retomada de investimentos e salto de competitividade</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -590,23 +752,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="economia do es deve crescer 4,1% em 2026 e desacelerar es brasil ">
+  <article class="card" data-t="Economia" data-b="economia do es deve crescer 4,1% em 2026 e desacelera es brasil ">
     <small>ES Brasil · 15/12/2026, 18:08</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSG9VaExMUkVCVGc4WVAxOFRXelZXNmhaaWVQTWZYdlFzOVlTMV9CZDBEak1iT1BFU2RkdHBwdmxESk9Zclo1T05IeERLMlRaWFpnYjhZcVdFVVQ2UmRyaA?oc=5" target="_blank" rel="noopener">Economia do ES deve crescer 4,1% em 2026 e desacelerar</a></h2>
+    <h2><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVeUtDNXJtaW9xekkxZ3VvTE50UjlWMG5MdF9iRndaMERmWVZwbDhZSTZDSkQ5c0IyalN4eVdWWDF5Z04yNm50N2xnaExtT1J2aXZ2WmNhdWlpMzdFMVdGUlJQbHA?oc=5" target="_blank" rel="noopener">Economia do ES deve crescer 4,1% em 2026 e desacelera</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="análise: 5x2 começa com alcance limitado e muitas incertezas cnn brasil ">
-    <small>CNN Brasil · 15/12/2026, 17:58</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNktWTkZrWHJPRFUxemVzNExmSmQ3TWdmWFZYLWlxN1NzNlEwc1FrU3BsdTd0RUNfVHBlek1WNzAxM1dBbHBvbkpwZ0xta2FjaUkzOWpHcFNHcXpfcGFsLTZHM294SFd0T19fdUJSQVJpblV5NkJPaktiQmRvS3pGS0pIYVZmZF9zaDNWQU5mbjRpZGpMeU1RZ0RsUlh6czR3MElXZzB0aTNYV0dWV1NWd2M1WWgyR1RMVFM3dW8tSEF4NjBKSHZ4b0NQZzdtejdRY3I5Sw?oc=5" target="_blank" rel="noopener">Análise: 5x2 começa com alcance limitado e muitas incertezas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="no fim do g20, lula critica omissão à crise climática e volta a pedir a paz brasil de fato ">
-    <small>Brasil de Fato · 15/12/2026, 17:41</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWRtcGhEZWtfcFlrSjlQNUpJbERkeU5ucnVWSWhqaEpQRUlPaUx1N29IclBzYlNKaEJGY1JXMjIxdmMyaXl3NWphaXpZMkRGMXBUeUJvd0p5RmVDWlNNLUNwSTBfNHR2SDdKT216S3hEa2Z3eEFSWVVDdlp4dFJWRzM4bHZpcTFsZUo5U2REb1lqWVBFTWJuRFhWWnFoUkd5X1RPQjM1dllINUZURjlVMEtCTWg5TXVJbUE?oc=5" target="_blank" rel="noopener">No fim do G20, Lula critica omissão à crise climática e volta a pedir a paz</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="brasil se abstém de assinar comunicado do g20 após divergências sobre clima e direitos trabalhistas o globo ">
     <small>O GLOBO · 15/12/2026, 17:28</small>
@@ -619,156 +769,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGhReGgtTmFobnJjem5WTnRaN0dDN3Q0LUxiQnpoU3VtX1liQmh4NHpsdERwMHdSODdzNFFjWnVLRzA5SlhxejVqZTRLR0h2OGpBLUN5dXEzZEQ3R0lTM2JpaWpiamVxeDdzYUNJTUxIWXNvbDFWemJhRG1HUUpORDBKMi04THRSaU5YMk9BaGxKSWkySUZibE05Q0NMeVZpTk1GZDhHYjVWbHUzeHhDZXZMOFZ5ZUo1MVhFRlRRdw?oc=5" target="_blank" rel="noopener">Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="caminhos do brasil debate reformas e desafios para ampliar a competitividade no país portal do comércio ">
-    <small>Portal do Comércio · 15/12/2026, 17:26</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkdScUIxTEpzZHNzSW9pcUZ6Z2FRWDJSeVFGSmVnbWctbnUxR3VBOGd2Um1PYVBBUjJpTXVER0JScnJTS3Z2YUdPR0t3MG4xcmxQRW82QXZ1a0ZHdm94dkgwNlQ3Qm9kYndoUzVacGp6ZXh6bURxNzFNVTdNU0Q5QzdDZE5qSjJBR0NoUjNPTGw2SXV4Q3hHQTB2cmN4WEJLMjh0SGpJZXViTU8tejM3TnJSYVFpc0RfQ3NWUFRBNk1zeXpSWDVTOVRaeXAtNVdPOVJWeQ?oc=5" target="_blank" rel="noopener">Caminhos do Brasil debate reformas e desafios para ampliar a competitividade no País</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Power BI|Varejo" data-b="dois meses sem apostas no brasil: mídia perde receita e supermercado vende mais sport insider ">
-    <small>Sport Insider · 15/12/2026, 17:16</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ05OYk9mOFlLTUNRM1lDbHlQMmx5VUxoVlQySVVNY1phMjZCZE95NTFERkpYdTV0TEpJMjBfRUo1MjNLcU9wbEpjd1VUTlM5dEZPeWc3cjFrQjVHQmhmMFFmTDg5V0NXX0ZwOVRodmVQQmhtUTE5SkVmZjY5SnhSa2JRd1EzRU02YVBRZTRQTHVBbG9tbE9NMUM3SmZOWlNvQ0pFUlJ5SjF6MUF1WTRtMnJxR21Pb2dxaTQ3MkdwNl9oUjhhUTNNeWo1a2JCWUhLcGttejlhT1QtQQ?oc=5" target="_blank" rel="noopener">Dois meses sem apostas no Brasil: mídia perde receita e supermercado vende mais</a></h2>
-    
-    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira deve crescer só 0,5% em 2027, prevê cni agência brasil ">
-    <small>Agência Brasil · 15/12/2026, 17:04</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOTE1HV3g3Zk1xT21RclZmRnBkcHNsNUNtZ3EyUVFKU2xmMVAxMkVFOTlxeENWbEtkWUszRkpNNjBBWDRraVNId2p1Y2ZwQ0tJTEUweTBmQXN2QjRsMnFfNm1xSXVqOVhjaTI4NXBnSFVfSHlUUDF3RGxncmNmMmYybDJNZnd5aXlYSmZ5Q25nWUlFNmVmMXZ3a3E1T19xOVhIUFFHekJUbEFIXzhMWW00SlZwd0hFRkp3eldlcm1KS2FoQlNWVWpldVY5TzcweGs?oc=5" target="_blank" rel="noopener">Economia brasileira deve crescer só 0,5% em 2027, prevê CNI</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="woolworths: ciberataque deixou prateleiras vazias e pausou vendas online administradores ">
-    <small>Administradores · 15/12/2026, 16:57</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxObEZnNmZXcEZBLWlOWks2VExNRjVialVjZ0RhVExWS1BIUXhnQ092VFV5LThVT3pfVndHRFIxWHVxQmR1S1NvamR1S1ZLQWVpUHhoZGppbUxUNFM5MDBmcE9aOFJta2ctR3A1UEdMWDgxRzhtMXlPak1uU0U4cnZESlRSVzNLU2FPSU5kRHVuT2VLX0NQV3pxNEk3WHRIc21PYTBwbXNNZ3NaMTY3UWFEeVJWUzFYQQ?oc=5" target="_blank" rel="noopener">Woolworths: ciberataque deixou prateleiras vazias e pausou vendas online</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="lula e carney anunciam negociação de acordo entre brasil e canadá jornal do brasil ">
-    <small>Jornal do Brasil · 15/12/2026, 16:57</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTlHeTEtOG9GRE51SGh0ek4xTnVxZUN6SzZsQXpiNUlqbl9aSGxVSnNUam1EMzhLRzA0QUtfVkJmR2pfcnJyYmdfTnVGRS02U2F5MThuZTlOQ3E2RHBBZHR4STdtbVE4TmhhUjBTYVJGWThnMTctSzNJX3d3c0E4YmFEa2I5cVViVHdNQUtnNk1LRldJMjNRaURQdlA0SHEwZHJ0NlhCeDRpOVhyaHR5dC15enJSVkRTemfSAb8BQVVfeXFMT3lGV0NTb2U3aVNXMzh4U2RHVTNkS2p1WDVQcHBkYXE3cGR1dXlfajRkVnc5NnNmVThwbFBFR2dGNTY3ZWM0Rk1qeFNobDZlZXNSbVpENFRQNnRKZUoxZ21Ibm11empSekJkMHJmN2ZONGx1Q1ZuS1RfNUJTd2NpSGhCdElDS3BvcG5LelI5ZTc4TDZ2Q0lNa3ZnV2I0MWItUUZDdkxVRHh1MEJvd3JQMkt5c0dsTzRHM2tSLUFNUWM?oc=5" target="_blank" rel="noopener">Lula e Carney anunciam negociação de acordo entre Brasil e Canadá</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="inflação argentina cai para 1,5% e volta ao menor índice do governo milei cnn brasil ">
-    <small>CNN Brasil · 15/12/2026, 16:46</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSkJsM2J4ajdwaHl2Tkx5YjJZUkhNRHlWYTRqTlRGa2hBYVBBTTViOW4yNDdJcy1MSXI3QVY0eHRTR2gwZGk5d3kxMnB0aG1BZ0lkVjZhenA2bFhyenA1OHB3Y2l4MFFGeWZrWm80dHczUGFmbWpWREpsZ3pUSE9MX3FvczBUUHlCMGJqWENIbGZTNVpQTXZvczNSdExpSVN1a0ZjTkhXWmJHYUtpLTNBQzlXN0JYN0dkaEtzUnlBbF8xYmhUQjVIN2tNamxFVGFHbDBXeXQ3Mk9yd1VKWU1WOW4xTkc3QQ?oc=5" target="_blank" rel="noopener">Inflação argentina cai para 1,5% e volta ao menor índice do governo Milei</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="por que o brasil precisa de juros tão altos para a economia funcionar bra1.com.br ">
-    <small>bra1.com.br · 15/12/2026, 16:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDhlNGdfS2RMYUxrcFRwaGUwLUpQYVpydFpvRHhjREFsR1dnM3BMQjk5bzZTWVh2c1E0UmdrbThLMHAxbnE3N2w1amNwdlJWOFdIQWNGd19tMU05NlNNakhmd3oySkloZ29DZWd5VFQtakowZ2VMTzFjVkJMZGNrMDlpQWpBYjRjcEVPcGdxdl9zTFB3bDZkQ0lZUTAzRWJSYVdwdTBibmI3WXpFVXM2TTBn?oc=5" target="_blank" rel="noopener">Por que o Brasil precisa de juros tão altos para a economia funcionar</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="grupo bavaresco estreia no atacarejo com bandeira bava+ superhiper ">
-    <small>SuperHiper · 15/12/2026, 16:32</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ01lQzVFdWJ4b0dHZFdPUWIyc25jQ1ZBblNuMkZzR2kxY1VBeGtzc2xiejJQVmFJdGo4cEI3WERLTy1RZTdEbnN1Vk41UFIyMlZkUXkxN21rOHFBOGJaczJpRS1iYjk0ZUo5R1U3dzFlY0FCcVNGc24weHVWSVJJWDZFZlhiRWgyQTR4YU1R?oc=5" target="_blank" rel="noopener">Grupo Bavaresco estreia no atacarejo com bandeira BAVA+</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Diabetes|Varejo" data-b="bistek supermercados anuncia inauguração da 5ª unidade com investimento de r$20 milhões em florianópolis (sc) supervarejo ">
-    <small>SuperVarejo · 15/12/2026, 16:31</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY00yODZJN2RyY1pwWkUtR3NNZ2hBeDB3XzlCWEFxeURZdWxWTzlKMUxfbWMtRUd4ZWV4SFNIeHJoY21hS2Qyb2ttRjZyTnFYX05STDBPVE04SE9tQ01lR0o4Q3A4YlFMekxNcTdhU0hvRHFKaVF6NEJYelZIOHR3Uks0ODgweEZMbTFic0FzZnhYZW1SUHFtUzBLcmxCVGxpT0Q1dXhrMnBRR09GY1dIbUhBQVR4d21KSUNBd3FRNnAtcFFRRXJKUjlSQUU3ZjBjdTZlaU5VVWw2emM?oc=5" target="_blank" rel="noopener">Bistek Supermercados anuncia inauguração da 5ª unidade com investimento de R$20 milhões em Florianópolis (SC)</a></h2>
-    
-    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="'não estamos parados, chorando aquilo que perdemos', diz lula após firmar parceria com canadá e méxico o globo ">
-    <small>O GLOBO · 15/12/2026, 16:24</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjZoaTFYM3lUeWphWTNZR0F3MEhGenFXYWtfdHVLMWhnUWV2bl9qVkdDRzMyRXB3bDNLd1FlZHVUWTlwOVNiZEd6aU9qT2o4OFFqTkNQNFdXekszbmkwMi1wQXFMRC1uejVVSGdqZ0pXRWd1dUppS1R0Q0FDVV9xRzhGZGE3aERkc19FSDBLaVNtUjlUbFJReTVaYm5rcTBuaGlHcmNFNmYxMlJEaWVZUW9vOExmbU9mQ1dLSTZ4eHQ3eVFwR2NiZ01tTExHZ3JabFI0TmJrOUJpSG93ZGI5Ul96Qm9aV0tNRGtZMXV30gH8AUFVX3lxTE9KRFlOdlZUOUwyZThNTzdQSFhaYlNqTmNta2k3eU0wMXJRMWloZU9VQmhLUDRUZE5jUVZXQjFBUW1ibjNPVXl1ckZXZmxNSDF3SWxHQUZYLTFpcTN6QkFBd09jM0Jwek5rZm51ZFdVdkNJLUZHcWlKYngyTUxfSHhIdWVrNlZpMHgtMlE3LWVZWkdjV1NudFNMUVZfSkhIckU3SG5xVExQWlpnMlRqOGZRRHB2RmVpYzJGWGtaX0x6ZVRldzhYc0FZbFNzMTI5b3k5S3NYQjI4eTN3Mi1QRHhvLVlSTUNSaW02LVdhZHlUWFVJYzFHQmFtODA5UA?oc=5" target="_blank" rel="noopener">'Não estamos parados, chorando aquilo que perdemos', diz Lula após firmar parceria com Canadá e México</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="minha casa, minha vida soma 2,9 milhões de moradias contratadas agência brasil ">
-    <small>Agência Brasil · 15/12/2026, 16:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTdNS0tsU2FvUVZjVWF5Q05fd3hkUWJkTkhfelVTQU5XLTNRT0VrUy1aNTB1dGJvTFVWRGdiQW9WS0E4QmdxSGRtNmlBRnRaWk9RUnVrQ0lVeU9rOTl4bW9fMENaYVFhOS1ZTkxHcGt3NjlTRWlYYW9Ndi15N0o3NDZHQ2lEMEMyM2lpaC1Ta2JzbFpMZG81ZU5VVUI1RDdmLWNRcGw3ajRlMXJTNHNsYi1LNGZ0UVZkUTVz?oc=5" target="_blank" rel="noopener">Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="gigante do varejo oferece 73 vagas de emprego na bahia bahia econômica ">
-    <small>Bahia Econômica · 15/12/2026, 15:58</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGV0R1lsVy1Sa05WMGc3MGFUdXdfdk5lSHNSRTNIaVd2d0xtdE9NTHdXUXZ1RElzUkNpMlFiSUFZLVdQbUFZbHdCaU0zWXhlX0NlOU13RXZPbUF0WG1OQm5IZ3pDaDV3a3lyU25tc2ZYeEZwSnAyRUFmWVJJMVU3elZFQU43ZkQtYTlsT1E5dG9QT0lfZ3NGS2FyOEJZRnBoa2xmR3l4cTVWWDF5MWpINXhB?oc=5" target="_blank" rel="noopener">GIGANTE DO VAREJO OFERECE 73 VAGAS DE EMPREGO NA BAHIA</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="bistek investe r$ 20 milhões e inaugura quinto supermercado da rede em florianópolis nsc total ">
-    <small>NSC Total · 15/12/2026, 15:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdW1zY0Z6QjJPUUVSODVJZlFEWHRuZS0wM0thajBuQkZEMDFzVEJMd3FERk51aVBGcFRHNlROWlEzUjBwd2EyUm1IZ28tU3JUdjM3VFJKUHludHVOdzZWNk5fVVVOaWFYN0g1eW5WSXpwR1ZLdjR2QnZUZ2U0d0hNblFhT2tvXzZya1JsR0NsYnNzQ09YWE4zSHVkMlhLVWcxQjcwT3FVcElYbmtYYTJYV0FmYmFCaFJreFVvZ1dBajRFWU1vc3pWV0Y5WHcySUQt?oc=5" target="_blank" rel="noopener">Bistek investe R$ 20 milhões e inaugura quinto supermercado da rede em Florianópolis</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="fundo amazônia destina r$ 96 milhões para projetos sustentáveis agência brasil ">
-    <small>Agência Brasil · 15/12/2026, 15:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1NtWkZLN0tqYml1TElXWGdnZWlySlFhTzhaRHU4bHNGbUpVaU1iT1hFUWhydF83N1JreGdfOFo4SE1UZjFEelRhWVBLOGdobkFLNDUwSEhkaXlfRmxSUklCS3J4U2JlTUk2UE1wbk9FSVdmSzd4Ykg5MW92ZkxBenY2andTZFcwbFVzZ0pqT0RnZ0J2Qk9mWjd3MTBXVmFnYUhEanJMUDd4ZzNReXFzMXFBXzJJSTFGNWtkdw?oc=5" target="_blank" rel="noopener">Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="pinda é destaque em curso de capacitação sobre tratamento do diabetes portalr3 ">
-    <small>PortalR3 · 15/12/2026, 15:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3ZiSWxHalRacmpvb2Rmelh2dExuOHVhYXFlTHdVaGFyY1JGY2tDR0ZuSzVDMGd5eHI3ajZiaW53YVpOZ3NtRjZyME95TnlXSUd6V2NrNzlLUm9VS3B2NVFhSzY1OTI2b1RCOW5kOGtCMi12amRHNUZEN0xueFlCc05jeXlacnhvczhmSzMxLXlnU3R5clVDNzZ1c3ZkSzN6U192SC1PQ3JaNlpHTmNDNGg0bTdXTFVm?oc=5" target="_blank" rel="noopener">Pinda é destaque em curso de capacitação sobre tratamento do diabetes</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil deve crescer 0,5% em 2027, projeta cni setcesp ">
-    <small>Setcesp · 15/12/2026, 15:47</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHlfczlTVjRyVEFRZTIzVUlaY0l0SHFMRFdOeHZ0a25yRF85NFBHQkFRaWxxakRGaDBKUFdVWVE3RFVhQ21EeDduTEtHcWg5WDJKdjdaZGNVY2xsZzNYZ0lqQnRnLURVRXVxN3d4eXp4UnVISkJ4SVh3OW9Bd2RiYUtSeExhaWtUYkhmczZOTG1ra2EtNGc?oc=5" target="_blank" rel="noopener">PIB do Brasil deve crescer 0,5% em 2027, projeta CNI</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib do brasil deve crescer 0,5% em 2027, projeta indústria o globo ">
-    <small>O GLOBO · 15/12/2026, 15:09</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTZOTUlxeUQ0ZTNuRDN4d2VFYVVXenBWbWdWRkw5NjNMc1VUb3U4U0RSTTRiM3lDUzBod21FaEx2OEJwY0J2UFZOaU1fNDZycGtIRUpldVJWZFVxRkhtQ3dIR2ZnaTJaS0UzRkV4eFRfakpSbW5HSG1jT3JXSUloNjZseHBYMnVXcmpmT0hhQTFYU0FTVEdHbUtNZ3VhNkVud25NbmRuXzBaaXVDWXBPakUtd2dybHFlSUV3c0pB?oc=5" target="_blank" rel="noopener">PIB do Brasil deve crescer 0,5% em 2027, projeta indústria</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="grupo pereira lança bandeira aloé supermercados para atuar no estado de sp sincovaga notícias ">
-    <small>Sincovaga Notícias · 15/12/2026, 15:05</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXJJOUdiOW5kcTVBX25tYmFaNzVsUzlmSU90aDhBbFdEZmNMbDVyNWNNR1l0TzBOOTA0N05uYm9HbFZjYWZHN2RXZl9qU2NvOEs4b01nU3RadmhpYjNrTUtJd0VYNU43WkJuQmhUeEhZdllTVmRHRjJxTXNfem1kcEtpRkd4bW1UUFAtWFlJdXZBM0xzREo3RkJOU21FNXhtRlpyUGYtbDlLY3VDeHcyUnV3?oc=5" target="_blank" rel="noopener">Grupo Pereira lança bandeira Aloé Supermercados para atuar no Estado de SP</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="fda aprova foundayo, comprimido de glp-1 da lilly, para diabetes tipo 2 guia da farmácia ">
-    <small>Guia da Farmácia · 15/12/2026, 15:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnZ1aUdVRGRzZG5qa3hrR3cxbHd5dWhYRnBwdTlWNXZxN055eDYwbjVpal9GX3J3ZnpVVHFUek5HV2g3TjFHOEwxWnAyMFpNT25uVnFuX0liSXYwT3BCbUxYMGtwalVrbjRHdXEtWDZPbTJfSzhRRlZ3MjVOS1gzMWtFWHMyeGdOXzNQWmlhbnF4djEya1lScVA2TC1OdGdNblE?oc=5" target="_blank" rel="noopener">FDA aprova Foundayo, comprimido de GLP-1 da Lilly, para diabetes tipo 2</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="gin, spritz e drinks prontos ditam o brinde das festas supervarejo ">
-    <small>SuperVarejo · 15/12/2026, 14:31</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNSllRektqSmg5YVFFVTl4eGNiRXhVQjBvT1pnLU1NWEoyZnFUb05YTjJfX2xQUXZDeHIwTzRXUjlLNTNlb1FMcU13Z0lLd1NvSVBCc1NYRVBYZGRibmhfLVVselZDUFJ6MlNiVWNyR19YUjcwVnFwVG9jS3B3RGY5bHJnc1BINnMxVU1waWtIcVoxYzIzbVE?oc=5" target="_blank" rel="noopener">Gin, spritz e drinks prontos ditam o brinde das festas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="amm participa de reunião sobre o programa diga sim ao sim amm | associação mineira de municípios ">
-    <small>AMM | Associação Mineira de Municípios · 15/12/2026, 14:28</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjg3em1nMlA3WW9PTFJiYmtkbkpCYjYyNWpYVURJY3J2TDVIakh6QjItaGVPVzd5LXBUa1lmUjZXTTBXR25rcTUxdnZZTWFkX0sxMU1jQ19jc3FleEVWLUhEdjkyNUkwS3RLeFRyRnJ1YXVjZm9DZlpGQjc1b2JIOUdlam4wUl9hU1NzUldOY0NEUm1iZmc?oc=5" target="_blank" rel="noopener">AMM participa de reunião sobre o Programa Diga Sim ao SIM</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="como lula negocia acordos no g20 com méxico e canadá para 'driblar' o tarifaço de trump: 'não estamos apenas chorando pelo que perdemos' bbc ">
-    <small>BBC · 15/12/2026, 14:18</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3dnZEt5Ql9YLUx4ODhDLXI4X28xVXRPZXgyNWVUWG15VkJTTHd3TlNOa0dNR0tPQ2JzMGtIX2h3d1F2QURaWGcwSWpBVmM3M0pKcWI5RXBreFZqTHZCcW4yMNIBaEFVX3lxTFBrdG5VLW5mUnpSaFRraTVEdUNiZEVGMXJ2d2F0c0oyTTQ0MzUzVjRDSE9XbXBublJOX1dKZHN6ZWI4d3Z0c3Rhc3V3cjRqWXZTMmRQWGd1aU54dm90VGlSSzRNTmNxeDc1?oc=5" target="_blank" rel="noopener">Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump: 'Não estamos apenas chorando pelo que perdemos'</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="ada divulga diretriz de diabetes 2027 e amplia opções de tratamento afya | home ">
-    <small>Afya | Home · 15/12/2026, 14:14</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1ZJVU82QlZ6Nl9pX1JlcklYM0FBSHFaUzk5ZmtnZnExQ1NFQkpKb1NfY1JfNk5OZ3VaZ19tRnA1TUo3Znc3bl9CdC14aTZfRmw1MG02eThNRk13dEU3YjBaS1NtRUxSX2VKUUZQN1puSVN3b3JqdTcwLWNXTGJLZXl2aTRhcmdFdmI3TmMyc1pINEVqRkFiUUZDdUxEY2xLbTloWl9FeE9GLTltZGc?oc=5" target="_blank" rel="noopener">ADA divulga diretriz de diabetes 2027 e amplia opções de tratamento</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="com duas lojas em uberaba, villefort é alvo de negociação para venda jornal de uberaba ">
-    <small>Jornal de Uberaba · 15/12/2026, 13:55</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRjd0R0dvQUJ2dHJzaDJBN1plLWZKQ1AtX1gtOERtVTVpcDU5QmEwRThpYVBkb0xhQ24zbV9IWlFfZGV2MlFxREJhV1hoX1Y4MFNyOURsbzNEelF0bV9GLXdIWF9rSWtGbWt1b0pDTWtjeHdGbkhVQ0tMNDZxdzdDUzNxeUN4bjZHbW9SUGUxTUtodTFxdUFnWm9KNnJJcm1jdnNCaUlxdXV5ekhlRUU5cEpQSVNNaGRh?oc=5" target="_blank" rel="noopener">Com duas lojas em Uberaba, Villefort é alvo de negociação para venda</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="redes regionais de supermercados assumem dezenas de lojas concorrentes, trocam fachadas em poucos meses e mudam os preços nos bairros www.brasileirao.com.br ">
-    <small>www.brasileirao.com.br · 15/12/2026, 13:37</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOenlsM0M1ZWlhMnFwSmZvdGVIbFpRYkxMVzVKQWdUaG9BWE5Ibmg0RWpjeWVkWEN0RDEyQ2hJeGp0NnMxN2VVMjMwTXZkSTNwbVhScGwwUFRSVmJPdmw2UVpPcHdSb3BYUW15THpfWTRlZ290d216cU5Hd3FkeGo1Z1VDSF8?oc=5" target="_blank" rel="noopener">Redes regionais de supermercados assumem dezenas de lojas concorrentes, trocam fachadas em poucos meses e mudam os preços nos bairros</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
   </article>
   <div id="vz" hidden>Nenhuma notícia encontrada. Tente outra palavra ou outro assunto.</div>
 </main>
