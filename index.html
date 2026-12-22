@@ -40,27 +40,171 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 22/12/2026, 17:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 22/12/2026, 20:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (17)</button><button data-t="Varejo" onclick="tema(this)">Varejo (16)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (30)</button><button data-t="Outros" onclick="tema(this)">Outros (59)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (15)</button><button data-t="Varejo" onclick="tema(this)">Varejo (16)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (31)</button><button data-t="Outros" onclick="tema(this)">Outros (59)</button></div>
     <div id="ct"></div>
   </div>
   
+  <article class="card" data-t="Outros" data-b="cnh do brasil reduz em r$ 8,2 bilhões os gastos dos motoristas no primeiro ano das novas regras d'ponta news ">
+    <small>D'Ponta News · 22/12/2026, 19:33</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGJJT1NpN0dVMnU3MUhZUUlCUExCdWtlRXZkNmRYTWJ5WXdsTHp0SWptMVhEV1AtOHptb0JxZnpTTkFZdkxTa2xlazNycXozUzRvMmFWbmFOdGFKT3ZSSFpRa1FiXzR4dmlCUnhsakFhRjRhVjQ2TnFiUUJsbXk5cTNyQmRFVnBseVBKc3ZOZzVqMFBFX1pQVDZaUUg5TWpYcF91VTIxTTdZV2hjSnk3dnRpT005VzIzdmxpM1FWZWJZZHRNUmc?oc=5" target="_blank" rel="noopener">CNH do Brasil reduz em R$ 8,2 bilhões os gastos dos motoristas no primeiro ano das novas regras</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Power BI|Varejo" data-b="dom constantin supermercado celebra dez anos de história e inovação no varejo de santos santa portal ">
+    <small>Santa Portal · 22/12/2026, 19:32</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5FUTJKc3F3bndnci0yc3VpQTExSUtXN2RUazdxNVlpOHpRek9yRkx1Q1ZLN05ENm85ZDEyUWFscXFpeVpURThGaWxVT0FmcmNNSTItdG1KMTZWQjRXNXZpWWhWU2VZZS1faExkcDI0b29RSjFzZUE?oc=5" target="_blank" rel="noopener">Dom Constantin Supermercado celebra dez anos de história e inovação no varejo de Santos</a></h2>
+    
+    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="minas é o segundo estado com mais veículos financiados no brasil em 2026 diário do comércio ">
+    <small>Diário do Comércio · 22/12/2026, 19:22</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFB6VXhaVlJodGs5QXZ5NmFEbml5VFZuazNNam5jMzNSdlM5V2JqTDVGQjNOeUlhZTNtMFE2aFQ1WTU1SGtkQVoya3MxUU9hYXhkSURBRVFWWGJRaUQta05sY1B4T1B6ajFWSUljOVZnNnBrWEJ5Ymdj?oc=5" target="_blank" rel="noopener">Minas é o segundo estado com mais veículos financiados no Brasil em 2026</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="fernando simões vê cenário de ajustes na economia, mas com oportunidades de negócios bloomberg línea brasil ">
+    <small>Bloomberg Línea Brasil · 22/12/2026, 19:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWhKa3BOUDdnNlUxLTUxejUzaWlCbmtuRG1CaFFkSWc5bVlFS1JpRUY2X1VtWVRmUHpsVUtXRVdTWUE1b3prOWowQjh5Q3lKdXllbEhCNzRHOTBiR3VuSWJjdjRzSXFIMlNiOGpRdlhjNXNwc2xoZGhiVHl4UXBVb1NkY0xIYlZTSll3SGVXUFlzREVDUklVdUlKZzNEUXFLekpvbnVEWldxdFhsb2ROMHk1NERyLUhRRGtfNmdNMzF3bnlQR2fSAdoBQVVfeXFMTXlZZ2dvVE5KeGpreHpwRjJVU21HVEx1NlpOSGhRNEk4LUJ5d0xPaEE4blpRS29xNmY3NlprdWt4NEVMZlE3OWNsSEdCODhDYlhmSVhSWW94RFNubERXQmw3UXM5SlVoT3NJR19KeWVUc05jX0d3OXU3N0JueVZUbXBKMzEzRnQtbGVhQjVqS0hMUUlIc0plR3NXSVBVdUt0SGNaVUMxd1ZzVnVQdVdNY0tXc0c5dlplc2MwTGZ5ZkFrdHEzT0FhZWhrZW9KejNWUEZKeWN5QjNwaGc?oc=5" target="_blank" rel="noopener">Fernando Simões vê cenário de ajustes na economia, mas com oportunidades de negócios</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="expansão da energia solar no brasil deve encolher em 2027, pelo 3º ano seguido investnews ">
+    <small>InvestNews · 22/12/2026, 18:43</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQczFnUm9hNXdPTlBnbnpDSmltZ3duUDNZckloTVpNNml6UW9QdG5yWnB6Nmk0ckdYZjdjLWZUQ1phNVB6dk9ydGZXQnBwRnhfckJFVWhoTTlDT1NzNFA1cmZGUWJwQ054MnR2UnJ6TkVpWDRjVFFGRHVMUWdWQ0VUcmxSSV9vQdIBiwFBVV95cUxOcDZFTzVObEVjMTg0akxLQ0RITFRBVGpFWHJ5NWE5ODduRGJYZFhYWXU1eTFKQUEzTGoweG9sQ3BXRk1fek9qdnE4aHktZjF3MXR2ajgzNGhCTlE3NTNhVS11aGNGdXNWUEQzYVNpVTVVNmVTalpvTlJlVlpQRVFucGdrOGNnTEp1UTV3?oc=5" target="_blank" rel="noopener">Expansão da energia solar no Brasil deve encolher em 2027, pelo 3º ano seguido</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="mcdonald’s passa a parcelar lanches em até 3 vezes no brasil pleno.news ">
+    <small>Pleno.News · 22/12/2026, 18:31</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPVG4zVUdva3U2elpRdndxclZMTHlyX0h2MjBraTc4RjY1aWlxYkVwa3BNSjZCWnFLdklvYWNfODhSTHFaVWdldFJxbkc3ZjNRRzI0OURJMXFuamk0ZW00VTEyVE5PR2tZakJ0aWkwRThLT0wxZWpoSTZzVXJKdDZRcGZHTTRKNGhndUpjR0dpMTNDWVF4dkd3?oc=5" target="_blank" rel="noopener">McDonald’s passa a parcelar lanches em até 3 vezes no Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="agroexportação fortalece economia, mas expõe brasil a crises internacionais tribuna do sertão ">
+    <small>Tribuna do Sertão · 22/12/2026, 18:14</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTREa3NueVZVOWpNYkVfeTNYNDZyQ0RWQTF2VHJUY1psaldKMkFmQS1wZVhjVTlXbExMMTYtNW5Kb2NvdWRRZXY0WGlsMmhGUWI0UGJKNzNqd044MHcyOWJBQk9RU3ZQM3ZZVXk3TzUwWk43ekRLZnM4ZVE3c0MwX19ZaUpoTV8wWmcxWGFZSmZPTzY0eHdnYTBoOTE4VU0xeUswWnozNjUzNEpUODhuT2szYVRLN2JGZmVHZ0l6djkwSG14ZFhCc1pIeWdiQkk?oc=5" target="_blank" rel="noopener">Agroexportação fortalece economia, mas expõe Brasil a crises internacionais</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brent sobe a us$ 93 após irã relatar navios em chamas no estreito de ormuz tv sim brasil ">
+    <small>TV Sim Brasil · 22/12/2026, 18:12</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTG9hdjhGQnpaYWZoNE9pbEJHblJlXzZKOXVZclpySG9sVkEzNUgtTzdGd01tbzVUMmdFTnRkOVYtdjdGaVROenhVSHlrT2MySXFINjhsN1c3ZC1KSFdIMzlFTTlEOVJTR1drb2VTZHotTU5lZHg3UndFUnBLd2dELUE3TUZaTjN3LTd2blNJb3hXbnJaQzRTUENMaFJxeERMYVlZeEJzcDMzUU1VSmNmM1dTZ3VNQjNzaDBaZHNfbUg1QQ?oc=5" target="_blank" rel="noopener">Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="análise: equipe de trabuco ganha cara. terá autonomia? cnn brasil ">
+    <small>CNN Brasil · 22/12/2026, 18:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzM1TG1Pc01RaE56Z1hIMjZpeURlRUhJcmF1R1Rpbi02WmZGNEJ5RXAweFNaRm9QVGpjM1I4dm9SLW5ucjAxMzNocjZFd3pJaHdEb1hNTWotNU5VN2hDVmFmT3d3b0ZQaFpfTkJrV1RjRjlLbjM2WmFYdXdrSzkteU1mMDlUMVBHOTVOT0k5b3pqNlVtQ2hXMGlDOEZVMUZxMVZRV2lhN1Q2YjhiM1VGMUhEQTRxb3EwMU5taVVxVVB5UWJiQjdnVkVR?oc=5" target="_blank" rel="noopener">Análise: Equipe de Trabuco ganha cara. Terá autonomia?</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="celina envia à câmara projeto para executar reestruturação do brb agência brasil ">
+    <small>Agência Brasil · 22/12/2026, 18:01</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGFPcnRkc0hFNlppNDlPclZFdENBOS0yckh1MDRkZ3F5bGxSSkxkdEhudHJidGpsdTg5SkdRejNoU3R1VHJ4ZE5uR09CT0N5V2dRSi1Zc2ZfY2FweFpwSHU4Q296Y3Y0R2hZUGFHOWd4akxlbWxVVW1OaFpPN0RJOUtVeE9PTElmNzVxdk1yWFlBVzBRdUE4eUo3WDRsNEQ4X2lrcnQ4Tzd6c0V3cnU5MTJRd0Q3VWxjSTJ3LUZ3?oc=5" target="_blank" rel="noopener">Celina envia à Câmara projeto para executar reestruturação do BRB</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="economia prateada: plano de saúde na aposentadoria times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 22/12/2026, 18:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWQ4dktOckFzOUl2OW4zLW13QWRPZ3d3ZHRHcDFhVTVCcmU1SkNORGxqYjNaWHRiTVNBUzFqR0EwcEZWbnItSUF6a1ZnSHROeDRfNWRwU1ptNGw3ZVd3Y2U1OHZSM01MUnYwTFNoZl9PQzk5R0VadnEyZGp4VGhXQzBaVHBPOEdWODNrM3g2NmkyT0xzN2hrd0Y3ajZjTWRkQXFPTU1n?oc=5" target="_blank" rel="noopener">Economia Prateada: Plano de saúde na aposentadoria</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="laura carvalho deve comandar a secretaria de reformas, e bráulio borges deve ser adjunto de política econômica, dizem fontes | brasil valor econômico ">
+    <small>Valor Econômico · 22/12/2026, 17:56</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjJSemVYX0dCU1dZbkJqUld5bDdsTTduWS1BMXRHSjF2VVNCcWV1dDNjcVFUWC15X3VLRHNJcVUyczZIRnhBaVRHYUxkdWlYVzV6Mmg0SXR1U3Riblg4V1BwZFdfSnlRaDBtSF9icVBoYzhZVFBVdWhfUllxc0djU1o2T25iVXF1NW5HclkxaDdDYjItcW8xTWxRVlc2LWxkOEN1VDZYa0RoYkFoUFA3WjdYQnhuVmpFSnNzWlhfMFdRc0s0OHUzS210RWJ5TUVrQy1oa193NXo3MjBVcUZ2Q2lJU3V1YWJKMmRzT1ZqSW9WbnEzaFF4UXlPUWlaSll0eXZGOWNlbw?oc=5" target="_blank" rel="noopener">Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes | Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="cnh do brasil gera economia de r$ 8,2 bilhões para a população em um ano rede brasil de televisão ">
+    <small>REDE BRASIL DE TELEVISÃO · 22/12/2026, 17:45</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHJfbGNlZDhEYWZpUDA2M1Bhbjg2VUZ2dUNsQUhkNVdjeXhhZFlWdnlrLTlrMVZQUEhfY1k2UVk2bFRHR0xjbGM3RHY4M3lyRzN2cVdnRkN0b2Q4N3QwZGEyaXZJU1lyTGxKZGl6N19jQ2lDbUpsMndheGpaVUtLaXljQzVISUs5R3Zwa0M2cmZoNzFPcHBmOVVrZDRpTVdLRHJwRXE2aFg?oc=5" target="_blank" rel="noopener">CNH do Brasil gera economia de R$ 8,2 bilhões para a população em um ano</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="dólar recua a r$ 5,65 antes de dados de inflação do brasil e dos eua uol economia ">
+    <small>UOL Economia · 22/12/2026, 17:44</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlo2NDR1dkNGSGtqSjNOd2I3anlSbERsUjZYNHExYmJZSG1ueVdiY0o2MHJjdFhWRWx2RnE1clBZYVJObjhDTXVSM2xFdDVWS0JhOV9EQUN6aTVFMERTLV9EaFhXU3R0cFRWb1FkMEpPWm5hMmZEWmJzQmtGaU1Qd3pwNmRPR015WWZ2R1VXYU9CT3VkeXBFRFcyZG5pTUFlby1zM3otNEg4dFZtMlNlN2Vvckg1M2ta?oc=5" target="_blank" rel="noopener">Dólar recua a R$ 5,65 antes de dados de inflação do Brasil e dos EUA</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="pessôa e santoro devem integrar equipe da fazenda sbt news ">
+    <small>SBT News · 22/12/2026, 17:42</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOTkhwaFJMMWNuV05PUVBSTGlMYUJUUTN2Z0IycUZjTEJkUDhJOXVwM1pmVnFxZ1V6S0lvN0RycTVKR1YzQUpxVzQ5aGxtZTY5Vl9FVHVHTE9qVS1YUnFMSDZON1Znd1RlNTkwRmRLVFhqZDBpelBPSGhQN3FFNDVSS2l1YkNHampveS1EUmsxc1VHREdWWFZWZmpEQ0xFWHBHcThZQWJMRQ?oc=5" target="_blank" rel="noopener">Pessôa e Santoro devem integrar equipe da Fazenda</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="viva o sus: governo lula deixa cidades de oito estados sem insulina no sistema único de saúde diário 360 notícias ">
+    <small>Diário 360 Notícias · 22/12/2026, 17:38</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakZNc2pVRVJjZTluWkFlLU1SZjJjdVV4WDZ4ZWlYZ3FudHlKLW9ISXg1WmF3cnRmbEJkZnlxcElGS0lMQkx5TVBPbzFnTUtQMXdtMlJFM0o4VXNHb0FvRXZvOEdzeHVpcFBvTWhpUVBUWVNwdEw4OTFSWlRzS2xCWnA4Zm5uVm9Yc3M1MW9XUnhDSjVseF90c3RsNzlwc2tObFRrT1pDQkFSc1dsc3EtU0hIQ0V2d2Y1aDdaZlpndklHdmpzUHUySw?oc=5" target="_blank" rel="noopener">VIVA O SUS: GOVERNO LULA DEIXA CIDADES DE OITO ESTADOS SEM INSULINA NO SISTEMA ÚNICO DE SAÚDE</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="exposições da king eventos percorrem shoppings do brasil jornal de uberaba ">
+    <small>Jornal de Uberaba · 22/12/2026, 17:26</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdE5mZXRMdzlELUpFRU8ySXgxSWh0VjZybTl5Z3dPMlQxeWxlR0FfbDFwdmwzNUJDYUF0VzUtSDdmLTJUSm4yanFOV3c2NjlJZFRjRUs5ai1kWnpHRkNZRVU1dUNvTXY1c0xmNzB5V2ZlVnJlN0MwSVM1LWRISGZIalpfMUNxaU96cUYxbjJ4MEk0LWlJM3ZCUkQ0LUlmMlpMODY0X011QXpwQQ?oc=5" target="_blank" rel="noopener">Exposições da King Eventos percorrem shoppings do Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="pelotas prepara concurso e novo plano de carreira real news ">
+    <small>Real News · 22/12/2026, 17:20</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNanNBZUFraG1YNEM1RW5wMGZlRU1TWWhhRXdhUmFWS0tFYzZfVU9EVzlCZGRkQWtSa0ZNOTcyc0RlOXJCcUx1cjJVTkVwbnRYUkxaSUItamhvVjVZLXZwRUZUak1lOXdvTnRoTTh4ZHljaWI3RGY1WUhscHlmMDV1ZVhicUFkSG0yTkZ2SU1ZZlpzZmdGQ2llbk5n?oc=5" target="_blank" rel="noopener">Pelotas prepara concurso e novo plano de carreira</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="china leva robôs e economia digital ao brasil e à américa latina www.bra1.com.br ">
+    <small>www.bra1.com.br · 22/12/2026, 17:15</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3FsX1RpejZNaU5VbzR0OFEzTkFkQkxwTDBUVVFDWEJhenlEcGh3ZFY2azhZODFMeExObG5GbGlmdXJSbnM2VDQxUkc4VGNSYkViVVNnN2tiY3dlUF94UUlONTdaeVkwRTdITVFSVEdUVHJWTFB1ODhVTmJHTzA4SHR1dF95eVBtMk8xQU9WU3pDWi0zbTQ0OGNSSnN6bkJ2Z2RYSi1HcU4tcWduZlE?oc=5" target="_blank" rel="noopener">China leva robôs e economia digital ao Brasil e à América Latina</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="o mcdonald's está testando no brasil uma modalidade de pagamento que permite parcelar compras a partir de r$ 85 em até três vezes sem juros. a novidade viralizou após vídeo do influenciador leo mantovan, no domingo (20), mostrando a placa “parcele instagram ">
+    <small>Instagram · 22/12/2026, 17:13</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ta3k4OGdXNEFDMURSZnVpUjJ2endnQVJlNjJPZlpaVW1YNDdra0NiUDBiY0RhZDRNakpJWjYtazJRZjhtNlRJV24zQTFrTUZvWnc?oc=5" target="_blank" rel="noopener">O McDonald's está testando no Brasil uma modalidade de pagamento que permite parcelar compras a partir de R$ 85 em até três vezes sem juros. A novidade viralizou após vídeo do influenciador Leo Mantovan, no domingo (20), mostrando a placa “Parcele</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="simone mendes revela que foi impedida de entrar nos estados unidos com a família jetss entretenimento - ">
+    <small>JETSS ENTRETENIMENTO - · 22/12/2026, 17:12</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTJKUEdOZENYQUMzU0g5b0hFNllaT1pKQkIzRlV3YWtadU5qY2FlUXFhRVlrOHR3TUlQczU4eFF3Um1nTlA3RVA0WHlIbWVmcmZHS0dqb3d5aURPUjZxa2xHZ2ZEbW9sbDYycGZVNk5UZmE5WTBYRmpQM1BnbERtWTZqOEN3S05ETkFkaHpJd2RNRHhnRE5GM255OWY1cG9Hc0xfMlhybEF4dw?oc=5" target="_blank" rel="noopener">Simone Mendes revela que foi impedida de entrar nos Estados Unidos com a família</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="tfff chega a us$ 8,3 bilhões um ano após a cop30 mt agora ">
+    <small>MT Agora · 22/12/2026, 17:05</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOM1Z1R3A5dEVrRWpTLTZubEVVbE1abkEzd0kzSGZXdjZFUWtUc1VjZXg4bzBZRmtjdXIxOGxla0d5alNJNDJQa01keTh5eDhnOGs0OGZ3eTJkWTE3UXNZSGZka3BtbWdsYUdJb3Z3R05NLWhNRXphWEVyY3lTX2Voc29XeTlpZkp5NVM5aVNn?oc=5" target="_blank" rel="noopener">TFFF chega a US$ 8,3 bilhões um ano após a COP30</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo neofeed ">
+    <small>NeoFeed · 22/12/2026, 17:02</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHg3X1E5Q2Q1eFl1eXU3YlJGMTdOV3QwY2FEX25FNk5NUjJYSUtKanQwUXo3aUMycHJCRjhXUl9sRDlGc0FjaWFXOXpxendWR3FXaVY4alp0cThTNWhrc2ZCbEozTTlwZTFnZU84SUc5cnQ2b0JsTlhST2JldWxPM0xZOFI0ZGlYSUxXWUFWVjVCQ3Q4ZGY4Q3Mzb0RTczlWVHd6Mlloa183dkxYZFJjcUp6UFJvcVN5SXdvaEdCRm5iejU4VEFiNE53?oc=5" target="_blank" rel="noopener">Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="base em daxing mostra como a china leva robôs e economia digital ao brasil e à américa latina brasil de fato ">
+    <small>Brasil de Fato · 22/12/2026, 17:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVEFLcDVDSVpES0NreTJNU2xqQkdSVHp2OW10NEozVHJJX3dqdmppbXFaajk1cmxsSVpCc1otT0pDV1FIRmphemQtaWw2bjR0OEZUQ3hiOEpNaHRjZmVELUNYSEJsYjVITmNubEtjdllteHpFVFlDUGh6Vnh1cTRqcVk5Znk2V0s2d0tBWnIxejdmUTJWQUtXRmNVb0F5Z0dDMEYzYjZ5amF1UFh3ZmN4WkhLdFR4UnVnTUhCaUNTUnRxZV9RVFI0MXV0OHdPRGtWNjZv?oc=5" target="_blank" rel="noopener">Base em Daxing mostra como a China leva robôs e economia digital ao Brasil e à América Latina</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="recursos humanos: visão sistêmica de cuidado e valorização do servidor prefeitura de pelotas ">
+    <small>Prefeitura de Pelotas · 22/12/2026, 16:58</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2lVZzNEbjBfaGFiYXg1TWtueGZ1M0QwNXd1b2xzWFBpMXVSR3dqdGduSGQ2RUVhN1NtZXh5T3lDMlR6SWlnclN2TEpDTy00Y0pxMWIwLTV4VVJfSzFqYmdCU0xKaTk1MklnZmh1ZS04cHdlVU0talpHeks2eEFBTUFWTmpDZmFkYWE1a0hFV3ZQUEhPWUZELUtPSGdJaDMxLW1KX2Q4dw?oc=5" target="_blank" rel="noopener">Recursos Humanos: visão sistêmica de cuidado e valorização do servidor</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Diabetes" data-b="cidades de oito estados relatam falta de insulina fornecida pelo ministério da saúde portal vv8 ">
     <small>Portal VV8 · 22/12/2026, 16:55</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTBPdlpITjR0NHM1TVk3M3pqaXhPR0pzX2lQang5bGJJVXBiNjBPeG44R3B0Sjg3NzFGMnZGZjhPd0dPcllrczI0cFN0Q2Z0SmZ3cTdWZ1hSazN4NUxsVVpDdE8yTFdtYXM4Vmwwd2EyenhqTFZ2Y0syNWdxclMzTk4zLTdMV1IxRFk0aTR5ME8xS1psRllGRDVVRGNRb1dvWlRyMWN0b1RPc2d0dHVZMXNaUjZpN1cwdXNqQVVrWEI?oc=5" target="_blank" rel="noopener">Cidades de oito estados relatam falta de insulina fornecida pelo Ministério da Saúde</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="internet das coisas chega a 61 milhões de conexões móveis no brasil portal giro ">
-    <small>Portal GIRO · 22/12/2026, 16:52</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmRKM2cyYlhBeVFKd2t1T2N2R2Y0NjVsYk1vUzc5MDV4R3NQLUdXRXdWdHBuZ0NEUGUwWHNTdkRkVkZ4X0dYRS1PT3pjMUxzaE9UZHlGUGp2d3FpaG1MY2N3YU1vU29jbVVmRzExdG5pcnpUb2NrTmRVNzRER3JWY1BiWGVaZzdZdXlZbXRJSkRscFZhU29KNlppZjNPTzNpY0p6U3lLT29hRkhpVkNBRE92ektXblhBa0VGU1U1OHc2NkI2YUliRW1iVExuZw?oc=5" target="_blank" rel="noopener">Internet das Coisas chega a 61 milhões de conexões móveis no Brasil</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="só 16% veem economia melhor, o pior índice do mandato de lula tv sim brasil ">
     <small>TV Sim Brasil · 22/12/2026, 16:50</small>
@@ -80,15 +224,21 @@
     
     <div class="tg"><span>Varejo</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="criada na época do império, empresa mais antiga do brasil adota escala 4x3 com home office e vê funcionário mais &quot;saudável&quot; nsc total ">
-    <small>NSC Total · 22/12/2026, 16:24</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHZZVzJ5bjNGQ3hrYkREWXB1QU9uTm5OV18tdG94dnVWcmhXc1pFckhuTGd2YWNyeUxoaGhDVHhxQjljT01COXhLSFFDUVN1YlRtQkZLbkFTOTg1QzJnSTNqWEw2REVpSkR2SVctVi0tZlV6eVQ0bzViRV8zTTl1X2pZelQ0eFBKdm1KUzVDZ0loMFJ2UlpWUHRTeE03OXV6Y210UzY0cTVrdGlGOW1uT1dYZG9zclFKV0xSSmNnZVVOZjdZdzRVSzk2M3QzNWNHcEJRTEJVcllrTmhxNWZESW93TU9OcTJTSFJaQ0ZB?oc=5" target="_blank" rel="noopener">Criada na época do império, empresa mais antiga do Brasil adota escala 4x3 com home office e vê funcionário mais &quot;saudável&quot;</a></h2>
+  <article class="card" data-t="Outros" data-b="exposições da king eventos percorrem shoppings do brasil cna7 ">
+    <small>CNA7 · 22/12/2026, 16:25</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1lZNHpyTTIybEVUaW9zVDFnVW9fRlQtNzA4Q2JBZUY5SkJ1bDdZX2VhQnJ3UUNJSTZfVUJidC1uQ2g1U3ZQX0d1UDFpM1M1OWhHOG5jSWZCWFBXNmdHVk9uX09XZmRmbzBKeHluN3dKYmRpOUtnY1pxOXFPV0ZlYTRKN3Z5c0F1Qm8wcGhtNFV5N05YRXRwUzZB?oc=5" target="_blank" rel="noopener">Exposições da King Eventos percorrem shoppings do Brasil</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="trabuco indicará george santoro e samuel pessôa para equipe na fazenda cnn brasil ">
+  <article class="card" data-t="Outros" data-b="criada na época do império, empresa mais antiga do brasil adota escala 4×3 com home office e vê funcionário mais “saudável” nsc total ">
+    <small>NSC Total · 22/12/2026, 16:24</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHZZVzJ5bjNGQ3hrYkREWXB1QU9uTm5OV18tdG94dnVWcmhXc1pFckhuTGd2YWNyeUxoaGhDVHhxQjljT01COXhLSFFDUVN1YlRtQkZLbkFTOTg1QzJnSTNqWEw2REVpSkR2SVctVi0tZlV6eVQ0bzViRV8zTTl1X2pZelQ0eFBKdm1KUzVDZ0loMFJ2UlpWUHRTeE03OXV6Y210UzY0cTVrdGlGOW1uT1dYZG9zclFKV0xSSmNnZVVOZjdZdzRVSzk2M3QzNWNHcEJRTEJVcllrTmhxNWZESW93TU9OcTJTSFJaQ0ZB?oc=5" target="_blank" rel="noopener">Criada na época do império, empresa mais antiga do Brasil adota escala 4×3 com home office e vê funcionário mais “saudável”</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="trabuco indicará samuel pessôa e george santoro para equipe na fazenda cnn brasil ">
     <small>CNN Brasil · 22/12/2026, 16:21</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOWlRRzB4anhia1pDZFA0aGFCRVhQUmlxcHRnZ09TTkZsdWdNekxjNnJTb29XdWhjQ0k5N2dYMEUzcU0wVUdKRm9ZQ0FYaTZOeWhWd1dTNG5xakNsMDJwbU9JQ1BPdEVRLXpIQUUwbFJuT0JIUXFxdW5weXc1cnJjekIwbjZmNlFYcTRBNUFHS0swdFNkWmtPSHJTTG5QMWRyRWhPN2VlbDd0V3NCczFrNFdPUnFhOVlxS3MyR2lkVDIybEhrY3g4dzRHTENSdlBpcXY0N1BJMVNsR3IzMFAzdVhWbVRrLTJo?oc=5" target="_blank" rel="noopener">Trabuco indicará George Santoro e Samuel Pessôa para equipe na Fazenda</a></h2>
+    <h2><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOWlRRzB4anhia1pDZFA0aGFCRVhQUmlxcHRnZ09TTkZsdWdNekxjNnJTb29XdWhjQ0k5N2dYMEUzcU0wVUdKRm9ZQ0FYaTZOeWhWd1dTNG5xakNsMDJwbU9JQ1BPdEVRLXpIQUUwbFJuT0JIUXFxdW5weXc1cnJjekIwbjZmNlFYcTRBNUFHS0swdFNkWmtPSHJTTG5QMWRyRWhPN2VlbDd0V3NCczFrNFdPUnFhOVlxS3MyR2lkVDIybEhrY3g4dzRHTENSdlBpcXY0N1BJMVNsR3IzMFAzdVhWbVRrLTJo?oc=5" target="_blank" rel="noopener">Trabuco indicará Samuel Pessôa e George Santoro para equipe na Fazenda</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -116,6 +266,12 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="sungrow avança na energia residencial do brasil portal chapada grande ">
+    <small>Portal Chapada Grande · 22/12/2026, 15:39</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1ptaUU2aEdtNnE3OUJhZWdxZVdZX2lrb1VNVjZ5MjUybk5fR3BDcFk5TmRZcjNaTnlQbC1YYzRlWVZWWFZaRXhydkNDS3BvVHVfaGk2NWV3TWlRNE90dENGMFRrYVFrLUhrbnJld0RDeUoxWGIyMmo3dGJrWnZGRXBSR3plTDBUTjlUVzFFRjZQM3hVOWln?oc=5" target="_blank" rel="noopener">Sungrow avança na energia residencial do Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="governo investe mais de r$ 200 para impulsionar soluções tecnológicas no brasil www.gov.br ">
     <small>www.gov.br · 22/12/2026, 15:32</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXItUzhySDlYazNoRk1vbTFDbjZObHhWYUxCV0Y1ejRDeUtvTUxxc2RfaEJTYWRaX2d2VEpHLUF3SDJoc0gwdUhLRVJCQUZ4ZGhRQ09EcGlERi13Rm5UbUVkYTdEZ1ZtcTBqNlBVNjNoWG42Ulh1R0UwcGJKSUtWZW1wU3RXcEE1QXlEcnBJMVNVSWNmUWNkbWM1a3Rjbmptbkc2Y2F3TzF3YTJqVlMwQzRWMXl2dm1UdWRONWRQWHRBTldfZmN2c2g2UWpuVEFQbDlOSmp3QkI0WHBa?oc=5" target="_blank" rel="noopener">Governo investe mais de R$ 200 para impulsionar soluções tecnológicas no Brasil</a></h2>
@@ -133,6 +289,18 @@
     <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMnY0aEtlVi1oSjRlcDIzR0k2YlpHM2tNbHJScldrOXMwT3BKU2RHVXc0MG95bHBlMjRjbnRSM1otV1FjS0tlVVpoUGNla3dMbENYeUhGcnN3TTFEcHItZ3dlOTZ4a3ctcmxSSGhxVkc4MThUazFxYzN3OW5Ed3VLUy0wZkhCdUxfNFBTcGtBMUZJVGNoUFNQUld6YW5COExHb2JFRFBfMFdVQmdLT2pTOWVTVTFTdklyYUZpR0lLbFdqdE54eVNIUmpuU3JKT0ha?oc=5" target="_blank" rel="noopener">Loja que diz ser o maior supermercado fitness do Brasil chega ao Shopping Nova América</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="redes sociais lideram inserções promocionais do varejo; tabloides avançam 38,8% mercado&amp;consumo ">
+    <small>Mercado&amp;Consumo · 22/12/2026, 15:12</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEhlWjRZbVpBU2NvRVEwcnhnVXVRSkhQcDl1ZzFwT0MtVGV1TUNXbHBIUjF6MmVzUVI1eEMza1FxUUJRek11aS02MDcwcnR2d1ptY2xHSHQtS2VOc3Z0MFZLa00zUUdhelZ4MlFVeUNxNWRUdC1meE5qS1JnZE5GTDJKSTV4cTZnTGNaeVhuQnFUanlfa3VOUTZWcFppTEpZak1yMnlMd0l3NzNfWkRKSV9aN0d3TjNQdEUxUXFFeDVzYVp6MmdkYdIBzgFBVV95cUxQOTdLSmVoS1JHU245Y3VjeWx5LVBYbnBoQjVpUi1IQk55dzJQMmNHbnNJbDdBNG1uUVVTOWRhZjc5blh4Sk1YRDJLc3dBTnFxWHJBNG1NTE1wbWpRaU9zTTVkYXBBMkxKUVZIaEdmR25wY19PNmNxUjFGRTZyNjhLODBJMTdIYVZ3M1hCd2ZFMFY1MnFzVGhJRllZOU5PSzFCZlBYcVRsMVhueFhxWXpmbTVISm4xVU9mWTRrVnRVdXVEM29TOTU3ZnVWb0dWQQ?oc=5" target="_blank" rel="noopener">Redes sociais lideram inserções promocionais do varejo; tabloides avançam 38,8%</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="mcdonald's testa parcelamento de lanches em até 3x sem juros no brasil band ">
+    <small>Band · 22/12/2026, 15:07</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEE2VE1iOTZGdDZ4dFpmVWMxV3d5enBtQjFnbUd5VUY0bVVHU1I4b0UzcWZzWGtfdW5uUjVCamhfSVp1NW96bUNpNmttb01Fc09JVW01QXpoZnltNi14UUhmR3hqZ2VqelFJMWxiU1VkZXFKNmNkVi03MWU4TkJfRzZobU0ycmZ6Uy1YZDNxcHpLN09iSkh2LU94eU9nT09oVmxKdQ?oc=5" target="_blank" rel="noopener">McDonald's testa parcelamento de lanches em até 3x sem juros no Brasil</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="quatro frentes da cop31 afetam o balanço de empresas o repórter regional ">
     <small>O Repórter Regional · 22/12/2026, 14:36</small>
@@ -169,12 +337,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPc25pRzd0R0RGS2dqLVRfdHk3dzZlNVltcDRkeE82VFlKM1Z1bWg5eFg4bEtsdnNFZ1Q3THUwTFVBSl9XaGMwZDIwZkRyWXh5N3dXVmVjaFdfWHpIaVBMY044ZG9VV200ZjhsTkpkQXViWVpabl9yMGJIVTc4cHRRY090a01tNE90cGdseDFlakExMjFoQXNWd3FWaE9IWmt5UmZER2hjLVpMdVk3SzRnYnFnYV9QUFpNQTJTQ1JjejJMR2VfVUJMTlZ3?oc=5" target="_blank" rel="noopener">Nova lei garante insulina de ação rápida ou prolongada de graça em MT; veja quem tem direito</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="queda na produção de trigo deve elevar importações no brasil n3news.com.br ">
-    <small>n3news.com.br · 22/12/2026, 13:57</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTVvaFJoZF9sZmc3X1RBUGpnY3RheW9wd0lKdVZBempqUE4wcjRIR2pXa1lDbGwyMzZiaC0yUkpYYU5vRXlxajlpVDkwLXZlM21YeU9MYktoaERkUlg3QlVqaEZ4X1BDZGtZS0d4aTRtVVVqOGxMNkFJak8zM2pwUHNR?oc=5" target="_blank" rel="noopener">Queda na produção de trigo deve elevar importações no Brasil</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Diabetes" data-b="novas diretrizes dos eua para diabetes priorizam glp-1 e reconhecem tipo 5 uol notícias ">
     <small>UOL Notícias · 22/12/2026, 13:55</small>
@@ -218,11 +380,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Power BI|Varejo" data-b="supermercado duarte reinaugura unidade em piratininga superhiper ">
-    <small>SuperHiper · 22/12/2026, 13:03</small>
+  <article class="card" data-t="Economia|Varejo" data-b="supermercado duarte reinaugura unidade em piratininga superhiper ">
+    <small>SuperHiper · 22/12/2026, 13:02</small>
     <h2><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQSElhaXNNY1oxQkZsUXJhcFhRd19kUGUzOW1SRi1scmNVUVl0SThidGVfR1Q2bmtMSC1vYWU5RlpwUWhiRG5pUV9XREJzWV8yWTdnT2NQVTE4dEF0S0pDMkRhSDFmUzBHU0hKeXlIdFRxQTBBQXY5cVI1NktSYTZYX3hIejJRRVpEUFJjSQ?oc=5" target="_blank" rel="noopener">Supermercado Duarte reinaugura unidade em Piratininga</a></h2>
     
-    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
+    <div class="tg"><span>Economia</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="após negócio de us$ 835 milhões, abu dhabi amplia apostas no brasil veja ">
     <small>VEJA · 22/12/2026, 13:00</small>
@@ -239,18 +401,6 @@
   <article class="card" data-t="Outros" data-b="exportações somam us$ 379,6 bilhões e emprego sustenta a renda, mas crédito caro limita o consumo portal canaã ">
     <small>Portal Canaã · 22/12/2026, 12:42</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxObE0zd2txd1JINHM3MFZmdmpnZDBHTUxKa3VCT0ZBWldUMjBVaWZNMExBc09fRXhUZ1pkYnBxVGwyUW9WVTZBdmhhMFg4UGctdVZDaFByVE5rejQ4d0RwWTRFT185OUZGcTUtcllnV1BlLUlvejZGS1JGcEk4OGdvdExVbXlQX0NyWWxJdmpmMnF4a1BxRG40YndBS1ZTeWJjaTVaQ25rcnc4eUphaGFLVGFTTEFXQlRyN2hzTXFPYjB2ZjNFSlhSMVhFaw?oc=5" target="_blank" rel="noopener">Exportações somam US$ 379,6 bilhões e emprego sustenta a renda, mas crédito caro limita o consumo</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="otimismo pós-eleições perde força no brasil, revela ipsos exame ">
-    <small>Exame · 22/12/2026, 12:41</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxONDE5clVJMXVnX2p5bTRpZnY1TDRGcEg1eExqcWJDbU5FR3gxd0hfX1dYaHRuMVlEZE9oSGNtSnRTQWZXRWd3dW1oWUN3R0syN2FUSUMyRVFmZ1UyX1RGRkJpRkRncU9XU2NObnE3NjFORFM4MElRMjZmS0RiWF9JS3JrLWkwWTRDb0E?oc=5" target="_blank" rel="noopener">Otimismo pós-eleições perde força no Brasil, revela Ipsos</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="governo ordena retirada de anúncios de bacalhau de r$ 15 mil, vinhos sem registro e azeite irregular times brasil | cnbc ">
-    <small>Times Brasil | CNBC · 22/12/2026, 12:31</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZmMFF4aUVzcHBDQkJEOS1ZREZjQzdCcVNKM2lNaDNaRF9ibngwSjdadDVwZlc1RkFWcVk3cnFDQTBvZVg0WU9FMlB1REVmblVQZ3d1Znp0dEhBZy1Sb0pUOWNSellxNWNaclc0T2F4MWtOM0VyTHdPa29XX2Q2Yk1XWjdzNEtUNjk3V2Z6bEVfZDctWmh1TjFvRVhpVkpERHAzMU5MemhPWFJ0bWYzcG9lVDdmdHMtVHFwVnQySXF0VFVKY3hkYXlNdTlzSVlTc21Id3ZMVVZMcmVacVBMZVdzS1Fmalh1?oc=5" target="_blank" rel="noopener">Governo ordena retirada de anúncios de bacalhau de R$ 15 mil, vinhos sem registro e azeite irregular</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -284,18 +434,6 @@
     
     <div class="tg"><span>Varejo</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="biofarmacêutica amplia parceria com chineses acessa.com ">
-    <small>Acessa.com · 22/12/2026, 12:02</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxORTlrZlMtX0RvWmdpMDd2Q24xZUN1Y0Y4aUsxLXdBOXBDcEdLNUN3T09XRTEtYTBkYldBYjBvZXlNLWRUcl8ya091V3ExbmoyUk9nU195MXRqdGM5LWhHWGRZQXZBSTM4TWdqeVV2WTRqUGhqX2JSMkxOc21lbnIzT3RPN0FnSVlYWDY5R0JnN01uWHVKWkQ3VEttQ0dmb1F3R3U0SFVBclZhN0Mt0gGyAUFVX3lxTE5aYV83UW9qSUduN3dqQmV4MzZid0d6TzNBOFhSanlKMURFQVNSRGZ1amZvU3ZBRzBhNWJaN2g5VnZINGNCWlZpb0loZU56azBMUVc2SUU1ek5PYTZvYmplUEQ5S2dFZzJ2Vl95MHJvNkZ2NDRCTDhmVUstbDBqdXJYUDdMeFFSRGZ4QW5GWDliTGE3dk1iYTZQeEpxUEN6R1NZeTZNV0JEWV9vMmlLMU1WYUE?oc=5" target="_blank" rel="noopener">Biofarmacêutica amplia parceria com chineses</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="só 16% dizem que economia melhorou nos últimos meses, pior marca do lula 3, diz datafolha icl notícias ">
-    <small>ICL Notícias · 22/12/2026, 12:01</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNmk3TzdWWHo3OEV3X2ZhMlZ5dlFFRVR3bGpvX0tKZWJZb1ZsS21xcUt0UU55NXZBQU5JcEItcFMyUFNCckZrU0JIZXZ2UVBjMkF1Rnp1WlFLWV9JV2tCT1NwVkhZQjM3UnRzTkphQzk0WmNGSVpXS1V3?oc=5" target="_blank" rel="noopener">Só 16% dizem que economia melhorou nos últimos meses, pior marca do Lula 3, diz Datafolha</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Diabetes" data-b="diabetes tipo 1: terapia gênica nos músculos é testada em humanos gazeta culturismo ">
     <small>Gazeta Culturismo · 22/12/2026, 11:55</small>
     <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQcVVrOEg3WWtvTnJIUHVHZG55Q1hSTXU2U0xNWVpfd2oyUFYyd3p6bWpMZ05rMEw0bEFjamJtbm5sY0I1cDFLNXhWODFZMUx5b0Itc0hvVkhjUHc1a1NVOXhFSno2VlpxekNFM2JLcEFvZlhEMXFRRGZaRDNDVnJHVHdGN1dkc1RINjdXUnBocnZUSHdUSWtDTGcwT2ZjOVZ1d05JU0FR?oc=5" target="_blank" rel="noopener">Diabetes tipo 1: terapia gênica nos músculos é testada em humanos</a></h2>
@@ -308,21 +446,33 @@
     
     <div class="tg"><span>Diabetes</span></div>
   </article>
+  <article class="card" data-t="Economia" data-b="com a economia desacelerada, lula empurra o brasil para uma nova crise de crédito enquanto promete prosperidade diário 360 notícias ">
+    <small>Diário 360 Notícias · 22/12/2026, 11:52</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbVRYUUNmWk1JOUx2OUV5amNxTnNDajFYQlVVUW4xTEY0WVZZcnF3Y25obEhyX0UzVWdtV3poMVBsT1JERHoxZHk4akQ1YnBxeEgweTNtMURFTVpHaHNIRW9FamdyZ3NjakgzcmhuUmZwaWJtNTdxc0U0dkc2UWNOb0VwT25LUHo5R1hMYnpwb09PSGNJV2tCUmVJdDMtQVJOd1NCeGZJRUtDOVVVMU5MeGNROGtpVG5zRXJ1ZU9lRG90cVZzWTVmOElFc1RxNmFtSUpJNW9ETm5naXZQN3p1Ug?oc=5" target="_blank" rel="noopener">COM A ECONOMIA DESACELERADA, LULA EMPURRA O BRASIL PARA UMA NOVA CRISE DE CRÉDITO ENQUANTO PROMETE PROSPERIDADE</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="casas bahia apresenta plano de recuperação judicial com projeções financeiras até 2043 mercado&amp;consumo ">
     <small>Mercado&amp;Consumo · 22/12/2026, 11:49</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHEwbEw5ellheVlWTDhzNzY3SThVZ2lxMVNiSnc0NHpab3Q5SHI5dno5MUttZUhyMTYtZW1UZU1ReHRHNFAxZ2R1TVZXQ292T014cFF3dksxNFZvbzdKRFVoQTg2blJkcUg5cFY5N2xLQm5IR2JfOGV6bUJUQ19BOXhzakZURlowVXdCOFBoZXdDLU1UYVlrVkxNNlNMNlZUNE9JTkdIWnBjSU1XNDAzWFB5TE1PYjBvMW9reGtOU09ONGhwU1lfZHdxWGl5VWhWdFM0UG1USnJRdTNkRXfSAeMBQVVfeXFMTjlpellVUldNMUlieU5YSHVfTk9WM2RMaTdGLVV2OS1jMXRxN05tc0pjTUVnOTlxblJwc29lMnNDTHF3djhWbjNJeERUQUlodTdrYmdmU2dKWGpiUF9waEl1SXgzeXJiM0NnVmYzOEQ2eXV5bTFhX2JTbnBHWnJocnFfWkVrMEl5UjYtYU5ReGdxTDBGeWFINUxhUmJMNUFTdTQwa25rWDh0c1pfVjRXcFNTRGhCSDVfaXFuMmhjZjNlLXZWSFdtTDBWejNKNTFIaWlJcjZMWHRIWEZxR0F1NjBTNk0?oc=5" target="_blank" rel="noopener">Casas Bahia apresenta plano de recuperação judicial com projeções financeiras até 2043</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="dólar sobe a r$ 5,67 e bolsa cai 1% com incertezas fiscais jornal da orla ">
-    <small>Jornal da Orla · 22/12/2026, 11:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQYTBuaS1JTkh2aXRYRlBXMHNOWVgxa3pqcFltb0RTd0JxTl9sMnpsQUVzem80S2tTM2RGTDJSM1l2N1BlM2wyZVB3VDB5d1hYUjFXRGVCNEd1UDdkenFsU1ItbF9HYl9TaDJlVWdmdVJjSFBYY0dPTkNnQ1ZUbTRsVExPdw?oc=5" target="_blank" rel="noopener">Dólar sobe a R$ 5,67 e Bolsa cai 1% com incertezas fiscais</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Diabetes" data-b="nova terapia gênica contra diabetes tipo 1 aposta nos músculos | segs portal nacional de seguros, saúde,... segs portal nacional ">
     <small>SEGS Portal Nacional · 22/12/2026, 11:38</small>
     <h2><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1JkTGh0eDNBNTUyVzE0N250bWRhMFdXLWMxczJkUGlCNXBibmRQNXAzeGRfSkZLMXBmd08xbmduQ1lrYTlZS2JvWGh4Q19ZLTcxbDVnUTAtLTA5SGtXb2xoRnpWaEUwN1hkM21MUjdHa1QtWWNsR01ibk1KNWhxNTExN09LNUN4c1U3bUVtZDJoUkNxQ0dhdFdQX2JGczZF0gGmAUFVX3lxTE83N0oxbXVwVzUzQlB5N0JqWGlud0c5OFh5QTBjT0FibXB2eWZZMlp0dVZaWWowNlJ1ZDlaLV82OFRXYjFBNWtaTWJqYWotZmk3TDZuX2JPb2pTWkxzOVROVThJdnNqbmR0YW5GekdiXzZybE9oNWNLU1MyRm9Yb3o1bFB4bmJqLXVfYm5pSGlpa1hvaEZKTVlTUDNiMU9RUmtfUzRlNlE?oc=5" target="_blank" rel="noopener">Nova terapia gênica contra diabetes tipo 1 aposta nos músculos | SEGS Portal Nacional de Seguros, Saúde,...</a></h2>
+    
+    <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="masan está abrindo mini-supermercados em áreas rurais de forma agressiva. vietnam.vn ">
+    <small>Vietnam.vn · 22/12/2026, 11:35</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE80NFJJdzktNWFOQ3VXbEFhMkRVWjJlbnJVaUtsT1U4MW90N20yVDIyWnN1SWpmcFFZLW80Sk1WMjRqVE9zRkxMenVPRThhNlNkVV83OXVTRkJvOHdFcFJoM2hSel9qSWFHOXp5RlM0blZfWEk?oc=5" target="_blank" rel="noopener">Masan está abrindo mini-supermercados em áreas rurais de forma agressiva.</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Diabetes" data-b="especialistas recomendam rastreio da diabetes tipo 1 aos dois anos de idade netfarma.pt ">
+    <small>netfarma.pt · 22/12/2026, 11:30</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNV1lOcnVJQ0NQRnVRd245cTNuU3A1VG5PN2w2RWNudlhYaXBBd0hUWlRzbFBhTk85NXgxTk9yS3lJUkVOeXdQNVdfVmhkZEFpaUQ3Y01NSTc0VGVKSnZ4ZWlVMl9YVE1Vc2lEQzZYMlBpbThmR2FRbWFQdHY0TzhZREUtdUtBRUphV0NSNEVfbjhpZHk4MEhXcXdZTjllZVQ2OGc?oc=5" target="_blank" rel="noopener">Especialistas recomendam rastreio da diabetes tipo 1 aos dois anos de idade</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
   </article>
@@ -331,18 +481,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamF3M0sxVXVDdVpWZm0zV25RVFFoWFVUU0FUUkhZOXQ3aE1SNUpsSHdpenVpeWlMTU9fLWQ5T3JsLUtMOWo0aWFIaXFmZ3dnSWJmUXl5UnlkX0hZb1BlVVRiOHFDdEhfemlIOHMxNkQxWW9ncjBWV21MQXItMHcxNXg1NjJuVm9kTHJfVTRlVVJYSzFScWhiNnJHNkVJSHhxdXhXWXNMY1pHNlJtdUd1el84Z0FJOG1DQ2FqcDZxM1A?oc=5" target="_blank" rel="noopener">Tomate dispara 28,3% no varejo em novembro e pressão sobre a produção preocupa o setor hortícola</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="quiche de camarão impulsiona ceias e economia no rn band.com.br ">
-    <small>band.com.br · 22/12/2026, 11:24</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGJiMGtzMDcybmVRVVJXanpoa21TWFYxaEQwTTFLbzRmd3VyMExuT3JkU3ZYN2JrYmlxdEhzajNXbXdrTkVmVDFqVFVFdXE4blFkUDFLWFVnNmZsQmlkUGVkd29GOUE4ZVhDMElrb3ZLR3NuXzBJLVdpaW5wcVRWNnhFbG9zMjZaSWlNSS03QTlnOHJMQVE?oc=5" target="_blank" rel="noopener">Quiche de camarão impulsiona ceias e economia no RN</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia e futuro mostra como preservação e restauração da floresta geram impacto econômico e social portal making of ">
-    <small>Portal Making Of · 22/12/2026, 11:22</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWpmd0swN0x1b2JKVHloYTh0eTM3QUMzZHRmUDR1X0ZGSndqbjB5UGdOaWEyaHhCd1VUVzVtZkp4Mjh0NmFibFhDX1dEZzhBQkgyVFRLRDZ5ODJ2aW5vSUhRN2ZOdFBIVWRDZXFYU1Fid2pBazF3RkZmSzdTSG10Ny1waGZsUTY4WTNNZm8tRE5MSW1oMHIxanp1bzBjTlJFR0tUUEZ4Q1Vkd0Rxd25pdi04SHlkWDJmbjJNUjZ5THdLeWNSZkxUY0ZHTQ?oc=5" target="_blank" rel="noopener">Economia e Futuro mostra como preservação e restauração da floresta geram impacto econômico e social</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="datafolha: só 16% veem melhora na economia no governo lula - times brasil | cnbc times brasil | cnbc ">
     <small>Times Brasil | CNBC · 22/12/2026, 11:20</small>
@@ -363,10 +501,16 @@
     <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Varejo" data-b="super samy inaugura loja em balneário quintão (rs) superhiper ">
-    <small>SuperHiper · 22/12/2026, 11:03</small>
+    <small>SuperHiper · 22/12/2026, 11:02</small>
     <h2><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPUlQ0QkxzRnVZUTZBZ0N2aW1FUUdBWDV5R1dJX3JuMVJOQ0N4UHRwbmdGaXljcFJKaFhERHRXZC1ORFQzcktOc1FjRWFQQ3lUdkJzTmxHdUJaRVE5QllROHR5NF91R0Z3ekd1QWoydkRXZXluNTRqT1JsNFdxODVKb0FlVnlLdw?oc=5" target="_blank" rel="noopener">Super Samy inaugura loja em Balneário Quintão (RS)</a></h2>
     
     <div class="tg"><span>Varejo</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="só 16% dos brasileiros acham que economia melhorou nos últimos meses, diz datafolha dcomercio ">
+    <small>DComercio · 22/12/2026, 11:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFNhQkZzWTRNTGI2dEdQYlY4U0t2aTVCX1Rsb3NNaWdSYVNlRnRSYmY3N0hYQTRnTUs1NE9TUENKT2YxNGpXeWN6ei1yaVk3TV9meDU1OV9IOS1UeVRVV3ROck9RSHhfd3ZDNHRkUUJZVWkxQlgxaDJCVldLSlF3bWthNmJrUm1yRjQ3YXRtRG5CM0UyeGhzV0lRUlpOOUZzdlY5WnM4ZnRDdXYwdVp2YkJ1QkFidWhmLTBlcXJtcUU?oc=5" target="_blank" rel="noopener">Só 16% dos brasileiros acham que economia melhorou nos últimos meses, diz Datafolha</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Diabetes" data-b="sus nega sensor de glicose, mas o plano pode ser obrigado a fornecer | coluna | dr. hugo soares sete lagoas .com.br ">
     <small>Sete Lagoas .com.br · 22/12/2026, 10:53</small>
@@ -380,35 +524,17 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="aviação brasileira transportou 11 milhões de passageiros em novembro e teve alta de 3,6% no ano, mostra anac times brasil | cnbc ">
-    <small>Times Brasil | CNBC · 22/12/2026, 10:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM01ndXNid1hFbi1IZ2xFZkl4cWx4WUFYZ0pDRWpSVHR2MURkUFRsVVFRN0xPc3NiX01hZmZCYWZDOThjd3hxVmg0bFlLWktvT3MxNFJ3R3QzUEhtZFZqaUxGNWNFdUhqTjZaRW9HMU9IaWsyRVVKVG1YS1hENlptbnVCTUphRzIxTlptQTNPWEZkQzJBckc2TlM2UnJxZHBNbXRvTXlwMkJNUlJ5bXhfd2NqNFZ1NWMzcDA5Z25QS3FuZ0x4TUpTQlZPdnRzbzVWbGRwUGF1TDRlaTNxQVlzQk1kQzAxTGpydDlPbDhxOTNkQQ?oc=5" target="_blank" rel="noopener">Aviação brasileira transportou 11 milhões de passageiros em novembro e teve alta de 3,6% no ano, mostra Anac</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Diabetes" data-b="live da sbp aborda diagnóstico e início da insulinoterapia no diabetes tipo 1 sociedade brasileira de pediatria ">
     <small>Sociedade Brasileira de Pediatria · 22/12/2026, 10:43</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFpIRHJMRmNNQ0FNamtUNHp2d1dEcnlmZXI5N19nZkx1RVNIay1lb0RvdVczMzZnNkFOc0NqQUhCX1hOellUVmhtbU1xSnBDelZQZkJPVllrWkNmS3FWRmd3Umxham9ZM0trMWZyenpxWV9CSzhkVVV6SElOTUd1WlUyel94NVBpY2IycUpxajZsQjliOVZVR1ljdVhJaFVWaDBV?oc=5" target="_blank" rel="noopener">Live da SBP aborda diagnóstico e início da insulinoterapia no diabetes tipo 1</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
   </article>
-  <article class="card" data-t="Diabetes" data-b="especialistas recomendam rastreio da diabetes tipo 1 aos dois anos de idade canal s+ ">
-    <small>Canal S+ · 22/12/2026, 10:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXZiaEZIWkUzaHNTWEdnT05DTlAyUEdfZklYNzZ3cElvNDZHNXJxZUhPTlYtdzlXVWJJSWFzcXNOb2ZNLXpqU0VseWstOVR3OUoyZDBfMklST2VDbkt3U2Q1ajY0TnZpQmNyLWhUWnlEUmQtTXIwV29hSjRsSjdvc3EwTWFQUUdDbjgySWkyNHJiclVhX3ZHYk0tMkNLYVY2TWdFTDVabmROdk5xRHZDRWxlRWo?oc=5" target="_blank" rel="noopener">Especialistas recomendam rastreio da diabetes tipo 1 aos dois anos de idade</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="bilionário de sc prevê inflação acima de 6% e crescimento zero ou negativo para o brasil em 2027 4oito ">
-    <small>4oito · 22/12/2026, 10:42</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3BESGJCRWU3c1BIdTR1dXM5dEYwYi1xZFZZbk5LSm44SUJDbG9BZDVWbTQzUHJ0MVlvcEwxZHM4NnNyM0lhY204SWZNTERZTGp0VUV1SzZoenE0SWVhQ1YtS1lZQWRXaHR6YndFUVBENmtNZWo4Q1h3WEFOb0RKUWQweE5iQy1XbndhM1dHMThwX3IzOW1xaHltTVpDbXVBaEdmSVJFRGdXNGtRdzR5NXE3cGx4UldheE1GdFlLd2xDUFNzc19NQ0hkY0NybTQ?oc=5" target="_blank" rel="noopener">Bilionário de SC prevê inflação acima de 6% e crescimento zero ou negativo para o Brasil em 2027</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Diabetes|Varejo" data-b="rede de supermercados com 50 anos de existência e que faturou r$ 7,9 bilhões, trabalha na escala 5×2 e divide 25% do resultado entre os funcionários todos os anos diário do litoral ">
+  <article class="card" data-t="Varejo" data-b="rede de supermercados com 50 anos de existência e que faturou r$ 7,9 bilhões, trabalha na escala 5×2 e divide 25% do resultado entre os funcionários todos os anos diário do litoral ">
     <small>Diário do Litoral · 22/12/2026, 10:40</small>
     <h2><a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxNeGstLWVvZFZnU1FWYlk3bEVoTzduNGhnUV9QY1FZTGRzMnRNTV9YUElKWDA1MGNfQVotbUV5dDVXSm43VnFmOVhySmhtQk9HX3NNUjQzYjhpazdKZm9qSndxbFZtdUs3RmdvT3F6QUVhaC1LQ3YxR1B4UlBqdGI0QTJPZFJHWkJnQlV6NUZnV2pDUFllZFdMUlhLZ1RKZ1l1cGVHRTRpc1QxMF8wLVloTFM3TXpYZ2tBcjlGSHl2TTA0S1RqZkZ6a01ReHo0MU5hanBRclMwUkNKTjdoWHpyWEpDXzM0SjhEUXhMQ2ItYlh1NWkzek5UejNSNW12R3B6d1dLT3pVaw?oc=5" target="_blank" rel="noopener">Rede de supermercados com 50 anos de existência e que faturou R$ 7,9 bilhões, trabalha na escala 5×2 e divide 25% do resultado entre os funcionários todos os anos</a></h2>
     
-    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
+    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="maior centro logístico da shopee no brasil fica pronto rádio centro oeste ">
     <small>Rádio Centro Oeste · 22/12/2026, 10:39</small>
@@ -434,17 +560,17 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="16% dos brasileiros avaliam que economia melhorou nos últimos meses, diz datafolha cnn brasil ">
-    <small>CNN Brasil · 22/12/2026, 10:25</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE5hbTdablFxdEtldTl1dllvblR4QzZkd3RZcUI5ZWgzN2lGN0ZGeFVNczJ0NGRPR2FsVk1rNjNKOHRJSE0wV0NpaEc3SXdzM0YxaXBOejg5VVpQMmxmZDRZenZDY0tCWkdzR3JVaVk2VDNiQzBsaTdUTzhydmx3ZVBSZ2xJYU5MbTNWQTZqeWo1OUVsOWxENzdRSXg2MVVBV0N2ZWhNWm1GbTVCQzg1M0dtLVh6YjhrMU9adkpKUW1LRXgtcFlLc28yUkc2NVRDVWhfSnJpX1VSQQ?oc=5" target="_blank" rel="noopener">16% dos brasileiros avaliam que economia melhorou nos últimos meses, diz Datafolha</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="suzano abre novas vagas de emprego no extremo sul da bahia e no espírito santo siga a notícia ">
     <small>Siga a Notícia · 22/12/2026, 10:21</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzRBUXkxUWxsQ2l6RlZpUGxxMkdMNGtIR0dNSlpnLWFXVE94RkhMakNnbnFuWGdDSjNwZXpqX05oWUpRUmFlcUVMMEpZaWRhczhjQ1B0UlRPZzN0OWlwWVdreXBsLUV5U21YN2FGc0kwMnpOZlRUck04U1R6cFd3czE2NU13cjd4dVRhU3VpNC1ERVZPR1FrN1BwTWVBd25Ebkpjd2FoOVpLYmM?oc=5" target="_blank" rel="noopener">Suzano abre novas vagas de emprego no extremo sul da Bahia e no Espírito Santo</a></h2>
     
     <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="datafolha: apenas 16% dos brasileiros avaliam que economia melhorou nos últimos meses infomoney ">
+    <small>InfoMoney · 22/12/2026, 10:18</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOazdEOVFVTTJJMHdjSzdMNWRJSk9uYzl1MVgzM3pQLXNqdzl5QTBXZlM1LUsxbTJHd0JHQXg3S0JQRVZOQjhXYUhaMldZZGVIbnZjN0lUZWZocjhENk0tYkJsNFFMc1RjS012X3hDbC1CbVFyQUl3d0tsWUJaUzA2Rl9UbmM2T0dzWWVMWVJSQnZwbUk3bVYwQVM5MDh4a1dFUGFEQi0tSnpLR2Z4RzJSaThUakR5VVdoR1pmVy1Ca9IBxAFBVV95cUxQNzQ3TEt5ZHROLXEzTjRiVmo2dlU0c1FzV1Q2blpzWFBvb3hpUG1KMnRUcjdRQkNxU0RPcUNYMGJjS0hvY05wbFIxMlg0a0M0b1hNSjJ0T29BWkllUlEzc3ZVYktyNV9YUlQ2a3R3bURZbzIxUVoyWng0RUZjUHpnYktRdTh3UG1PeU1VLWhlZ3pzZVVrOTF1cmd2aGZWSkZmN243cU82WXVoVTc2WjJVdUFrbXh0LW5pQWZyRXhjVFlFOW82?oc=5" target="_blank" rel="noopener">Datafolha: apenas 16% dos brasileiros avaliam que economia melhorou nos últimos meses</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Diabetes" data-b="especialistas recomendam rastreio da diabetes tipo 1 a partir dos dois anos diário de coimbra ">
     <small>Diário de Coimbra · 22/12/2026, 10:17</small>
@@ -470,21 +596,9 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="proteção à indústria nacional, sim. mas com parcimônia tmc.com.br ">
-    <small>tmc.com.br · 22/12/2026, 09:58</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHpZOVhjSnAzQnZMLVU2RlE3ZEx2ZzVzVkhVOEZNZndHSzlpUGxETGJ5MHhpbHNpVXE3cU1rTjExQm8zSVg3WHZDU0luSnZDVzJRTHU3aXpEREVPTEF4aTBudVd5aUNJN3hJZEpITVJZSTdQNmtYejNobEVNbzRNM01ESDlNb1Nt?oc=5" target="_blank" rel="noopener">Proteção à indústria nacional, sim. Mas com parcimônia</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="&quot;eu decepcionei vocês&quot;: ceo da nvidia pede desculpas a funcionários por &quot;falhas pessoais&quot; cnn brasil ">
     <small>CNN Brasil · 22/12/2026, 09:42</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTy1PNjBYd0NUNFd0LWszNmR1NWZQVDhXTG9LNjFkanJEUUJfdjhjM05LdEpVRjBVXzdhZkNuOUFTT0tERnBsZjg2QkNrNUI4bnFyWmpxUkhMX1dzdUNQX0hNdThGRWFYcTRiTFJlbUJFdk9td2dWcEwyV3dkWHRKMG5DaEtHbG5JRzBJWGxUWUFmVnN2QkJfWVowWXFkaG1NNGVnRGVZbllEejJrWG02S3FBeFlHWExPU1VHcmljZjhhTTlwTkpYbnAyRmp1Q1J2TGNoOA?oc=5" target="_blank" rel="noopener">&quot;Eu decepcionei vocês&quot;: CEO da Nvidia pede desculpas a funcionários por &quot;falhas pessoais&quot;</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="assembleia legislativa do paraná fecha 2026 como a mais transparente do brasil pelo segundo ano consecutivo portal maripá ® ">
-    <small>Portal Maripá ® · 22/12/2026, 09:29</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOTJVaUtNSmdCeWhDOHdpd2dUTVI3VkZvSlpnQkkxMzBTb3BILTVxMXRLNS1ELUZCLWQ1QmlWVGFUYllVZ0VWdkJBXzA2WEFjZk1YdGdEY3Fma2lmZFpZX1BWUXlmWk5XU1NwQmR2aGFJLVFnNWdmWHNURjIzckxVOUVOckJ1WGw4RWZxZmVNZHpLQUdTTXpGelJCcGJtTUlUYnNlT09WT25KdXMyQXFNS0hZSVBnNlJJaVc3bExLOFVYN2NaMXJaQkpNZVlTbDBvNk5DZ2FCT3AyWGxwOFREUWhzSEFfMVpo?oc=5" target="_blank" rel="noopener">Assembleia Legislativa do Paraná fecha 2026 como a mais transparente do Brasil pelo segundo ano consecutivo</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -506,17 +620,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="por que o brasil entrou na mira dos estados unidos por chips de ia cadernomercado.com.br ">
-    <small>cadernomercado.com.br · 22/12/2026, 09:13</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU00zRUltOVBYRGU0ZjRKZV9xX3FJd2hLUlJrQlRDOUJQUjNjX2ZHbUFYUGdzTTA2TjNXYTcwZDc2SlYxWi1rNjdyTW1Ma2RXNTFQWTN6Rm9vV1lzVmI5aHhHZ2hIaGtGZ1JMcklfVHYwRlh4a0tySURDVG5JN3JwUmFLckVEVmQ4aTRhQWh6bGg1SElNbEhYU3QzQmdIZFNpTUVLNEFrZEVmU0k3empmYjBkZERrUlZm?oc=5" target="_blank" rel="noopener">Por que o Brasil entrou na mira dos Estados Unidos por chips de IA</a></h2>
+  <article class="card" data-t="Outros" data-b="bolsas da europa operam perto da máxima em meio à pressão no setor tecnológico cnn brasil ">
+    <small>CNN Brasil · 22/12/2026, 09:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFROOWc3dDlkRmR3aW02TDNZT0ZnTlhfQjByUDl0WUFkZmJRdHFvcktDeVZmMFU0SHhvYVpqN2FXNWJ1ZVRrSk9fXzh1eXc3RUl3UHJUTVU5UW1QbTdsZlROVGt3YjBIVnBfcVZWZ1pHUEdLV1E3aTU2OEw4ZmxsY3BRMkpNWF8tMVQ4Z1lMRnNiU1ZNWjVBcC1VWTdQNzNFN0JfVl9RTHBOVnhMakQ0cUd0bHA3RG1KZUQyYkIzVzJVMzgtcWdCNmpxMA?oc=5" target="_blank" rel="noopener">Bolsas da Europa operam perto da máxima em meio à pressão no setor tecnológico</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="vendas de natal 2026: o que esperar das ações do varejo? acionista.com.br ">
-    <small>Acionista.com.br · 22/12/2026, 09:04</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE15RjNFRVpWWVlWZzJlaG5zWmxTZ255NDJOLVFDVEhJVktYVEx4SlIwVWF6TXl2QlYybzd3TTZDT0hFQU1xQ2t2SUV0UDdsQ2t4WGJ6NV9JNnZFREV2NXJ5SndsZHlFX3pja2FJ?oc=5" target="_blank" rel="noopener">Vendas de Natal 2026: o que esperar das ações do varejo?</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="brasil estabelece novas regras para bombas de combustíveis www.correiodamanha.com.br ">
     <small>www.correiodamanha.com.br · 22/12/2026, 09:02</small>
@@ -596,12 +704,6 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="sete &quot;vilões&quot; ajudam a explicar por que produzir no brasil custa caro rádio centro oeste ">
-    <small>Rádio Centro Oeste · 22/12/2026, 07:45</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnZVNUQ3X0lJVmJPbnppWFczSEp1VVhBZEZvS1RWUmFuVjhvMEE5b004X2t2Sjd4Tk9QazRZcFRKSXBhc3ZhdDItdW9pMS1xZUtnMTgxVFdnT3pqZEhyUGc5dlRHUVNRcTM4cXZHMm1wd2duU3JLbHNiRV80NnQ2TkUxNHREUWhCNng1aUQwVE9mMVNzeDZYWEFlTXJNaDdmWlkyZ1MwTQ?oc=5" target="_blank" rel="noopener">Sete &quot;vilões&quot; ajudam a explicar por que produzir no Brasil custa caro</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="22/12/2026 | hipercalemia, hipotireoidismo e ia afya | home ">
     <small>Afya | Home · 22/12/2026, 07:08</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nSTdFakZBaE82QzNORDVFMW9UMHFzZkdUMGV0dzN6czdRa21aeUNuVFJoZEtGNnR3dGVudWkwV0o0RncxWVJFN0hzbHhiS3lHX0QtalEycTlXS2JiWVVBMHFvT25iS0U?oc=5" target="_blank" rel="noopener">22/12/2026 | Hipercalemia, hipotireoidismo e IA</a></h2>
@@ -620,18 +722,6 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="cotação do dólar hoje sobe para r$ 5,66 com lei de chips dos eua tv sim brasil ">
-    <small>TV Sim Brasil · 22/12/2026, 06:41</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmdEazlIajZfdnZVUm5QQTNnLXQ5ZnVBTi1BT0FsMFZGUDBING02QWpsT2cxSkl2cVdLWTJwYlpxMWZkWl9adUVQWHpVRWJPNTl0dmV0WTJJRERRdWgyWGt0TmN1NWxVVFNCWnpnX1JydkYyNmpvN2NjeGJhV25IX2dkaXl5ZTNjNE1STDNUNkFoYXVnYUVhd3JKaFpFdTBwZHExVFVn?oc=5" target="_blank" rel="noopener">Cotação do dólar hoje sobe para R$ 5,66 com lei de chips dos EUA</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia brasileira não vai muito longe em 2027: veja as projeções para pib, inflação, selic e dólar no ano que vem seu dinheiro ">
-    <small>Seu Dinheiro · 22/12/2026, 06:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMjcwTmI5aWNsOTVKYk0ta0VRbWstWEVMNHVIWnU2U2RZTVdVZ1VPUHZwQXhWLTBCVldfbURPSXluMjJJVnBEWjVueWVpbmFoTHQwM0sya0JYWFVGMV9WQlRBSGNGSG5KcElUMGhMeFdaQ1JfMy1YY0tNYmViTGxMZE1jb1NUb2g2QnlRaW9vZ1RiX2kyUno0TVhmZU01bzRMeEhENzlHQzVhWTBlYTljUkFDbXFvZkpfd3NieGRsM2JzQ0Jjei1RN1RfR0lHc0lrV0VkVkFtd1VjSzNDUW9zREZMcUFraVVhTmdlTUVCcHZNdw?oc=5" target="_blank" rel="noopener">Economia brasileira não vai muito longe em 2027: veja as projeções para PIB, inflação, Selic e dólar no ano que vem</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="datafolha: percepção de melhora da economia no brasil cai a 16%, menor índice do governo lula 3 o globo ">
     <small>O GLOBO · 22/12/2026, 06:11</small>
     <h2><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPOF9KbVFRUTVqaWJUUk9UdU5EU3J3Nnl6Q2tpTW1rOVFyWGhNczZTaDVRaFJMWUxPREgzOWRlY3hBNUpQUTJJUzVBYUxjYy15SDIzNmtZWDlNTnJmNmpJS0FpeXI0QzVfY1NETGdGNXV2bEh6cmtncFl1aFhpM3Y4RXlEUUIxVXZVUmhjbNIBmwFBVV95cUxOZDAwcXhkLW5jbmt6Ym11a1FjSFhOSFoyakl5NlpXQU02bXk0cE02eDVUd2llVFFsUHVQMk01c1IyNU94MmxwaTAwdkJFRTV3dUVpc0VrcUpyMUNvZENPTHBsdkNQWTFSd1R4RHVVeV9pY3E1cS12Vy1wa2d1Um41aWx1MGszSkR2UTQ0UWJhUm5Vd0FIWVNlOWQ3VQ?oc=5" target="_blank" rel="noopener">Datafolha: percepção de melhora da economia no Brasil cai a 16%, menor índice do governo Lula 3</a></h2>
@@ -641,12 +731,6 @@
   <article class="card" data-t="Economia" data-b="percepção de melhora da economia cai ao menor nível do 3º mandato de lula, aponta datafolha tribuna do sertão ">
     <small>Tribuna do Sertão · 22/12/2026, 06:08</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdzdvUU43NGhOR2J5X2pKZTljRTZscEU3QkJkNjkybWtmNHRjNUkwekJtTW5zVTFqRXFpYnNLaVhXRmFDMHdkWXQ5WjkxR2tQcEZVamhOOXlfR09ndWJRQVdQSFd3b0dhblpXU1REdDBlbkoyWll1cF9tdjZVNHR4ZHhHeTBUaHF0akdUSFpKQzl6NWFFYjJnWnc2bC0yWmhBTmUwV056NUZtLVZqTE9TSGRzSU54MlYxMFVmMnVMazdTOTA1cFF1ekI4bnNUZW1Ub3o5RG5wNXVMY2djNURCbHNSdFk?oc=5" target="_blank" rel="noopener">Percepção de melhora da economia cai ao menor nível do 3º mandato de Lula, aponta Datafolha</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="só 16% veem melhora na economia, menor índice do terceiro mandato de lula tribuna do agreste ">
-    <small>Tribuna do Agreste · 22/12/2026, 06:08</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNX3UzUzdHLVJ4OUdycUlhRXFQa0lhN1o3dGs3Z1B4dmE4MHRoQW5YZHFHdkczUVZJQmxIRXM0UVJxVmxhS002djA5S2pfWnlTbDREYjRfZDNyYmJEV1NfRDA1NEFkVFJIWTVyd3NENk9MYjctQ1RWeVVDdnVrTFNpS2NKN1hvalY2bHhOakVOcTZtR2h3Q2pFbW5WRVBpVVBpVzFvS1RqUVBEX1dxYUFOU0h3MVVTNXNsTl9wOTJRUTFLVV9FN2lZQkdMYlY?oc=5" target="_blank" rel="noopener">Só 16% veem melhora na economia, menor índice do terceiro mandato de Lula</a></h2>
     
     <div class="tg"><span>Economia</span></div>
   </article>
@@ -685,90 +769,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzFyemdUOV8wR0tvdG1NWW92Rk1HYktuV0VPNERibVZwY0cwRXFGMnpzcjlfU1BYeEktSDlha2pXcEdCZ1pLLTJXOVBUeHZlRk9GWVZYb2FZRUlWNDhtV1hxUVVpUFlZUlZ3SkY0aU1HQ19rc1ZMajNQWG1vOXFPZG9ETDVaenhWVjhEN2VR?oc=5" target="_blank" rel="noopener">Biomm amplia parceria com chinesa e avança em insulina de ação rápida</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="prefeituras de 8 estados relatam falta de canetas de insulina no sus estadão ">
-    <small>Estadão · 22/12/2026, 05:32</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVNyVmhtdmxBVHRjNm5ZWHlpMXk1NlowMlo5VmN5SDQtUTFXXzhpTi1fdU54elFIUlk3N1U4VGhzd0xaT0xkMTZXdlI2RHlzWkdiN0ZocHI2VWNGdnQ2SlhodFRld3p0Vy05a1lNM214V0dWTjJ0WWJJaXlMRkxaRV9iTDc3aW5ObjY3WHZrek5PSnhYMVJHRXgya2pvZXM2dWV0VXRQRC1RUmxpWk5teDdJN1pvRkNiZzVhTF85OXTSAcYBQVVfeXFMT1EtdnEwT3BXU0lSUEFveTFkN0EzSmdFSkdZczE0TThpYUVjdWFVV2pZWjJFVUpNX29LQURzb0ZwVkNBWEEtUFhHVnlMd0MxOUk4akFyUFJ0dmh5VWNWT0tYc2I4eUZJWVV0Y1BXRHdkNmduVGxFTzhlcndRTnFhSzd0SXlqWDlSYko0TE8waHJfSHJaUW5PQXFXa19RZ2NSQWx0bWN4VmxxZXV5SXRza1lnSW13MUtpeWRKczhaWV91T2FhRkhn?oc=5" target="_blank" rel="noopener">Prefeituras de 8 Estados relatam falta de canetas de insulina no SUS</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="juros altos e importações chinesas desafiam indústria brasileira, apesar dos avanços da nova indústria brasil, diz secretário o globo ">
-    <small>O GLOBO · 22/12/2026, 05:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMioAJBVV95cUxNSkxVMktYUnlLREtaREFFSGIyVGcxTlJ0Um1wWWpaMEV3QW9abU5mYkViUEZYRTI3ZnprbUJMSTB5R2Y5N0hpV3NadkNJZW9oUUY1SnJGUDV3THFfRWwxM1FWMTVIT0ZKWVRfanhJTXVEQXpuUVNwT1pQYjdoVzFCOVBjbmtiLVdES1owV1U4MGs5Q2xVUmQ3WDZ2RHhGeHFFby1RY3pnb09SQUpzX2RRQXdrRGFscjk0aDVlT1BGZFpuRW9GX0VhSUc3UDVGNF9jZldrYjBGazNnVGhScGpOZzI4dmlfVmNxWWZ5eEtpYlp6X201akNMcFBfUVhQY3hjV3ZONXdJbmt4YmVMMGdjbmFzWmZZN1dhUVlnb0Npa07SAa8CQVVfeXFMTzFLMHJLSjhhdW5DZzg3WTFUcnhJa3I5MnV3WFh2SWNxVER4UEVkXzc5MFdhN2pZSThobDUyWXFxdTNiMncwYVlPOTNMXzAzTzRVSDhoZ25WSGhtRDFiTGlaWFFMS2lNM0h6NTcwb3VZbEF3el9TYVhGc3NuWTZlU2xBa2pZRTkwTG11WkFoNDhyb1ROT09XYm9RY3ZSdmI5QU1zMzl2VGgyYnU2TEtzRTF3cU9PNDdBb3hFeUlKY3A3Wk9LRjNVLVFUQmNFczc4SUNaLXhpLS1SNS1qS2lNcmc5djN5ZFNCWXFWc3lmbjRPSUdjNjZBcTRrR09YS29ocV9YenU0Ul9tTkktNXhLdUp2N1FlMjNwUXNHcFZxMHFmWjQ2eGgxV1N6Qm1Ndlk0?oc=5" target="_blank" rel="noopener">Juros altos e importações chinesas desafiam indústria brasileira, apesar dos avanços da Nova Indústria Brasil, diz secretário</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="economia circular começa a ganhar política própria valor econômico ">
-    <small>Valor Econômico · 22/12/2026, 05:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjNCakpmRUdMWi1hcmRCYk5GTTI3NWpwX3VGWkpfMlFhLTlSSzN4YUtWSzVfREdoajN6aWdxZXdQamI2Q3QxV3ZtRzFmMzlJR2RpRDFESGctTkJoQVJ5VlFNcjRGWEVCV3pfdjJRVzN4ZVNvN1FjVm84QVZWWUd3WUZTSk00MXNpRUN3emFWeDZrRnNuTXhGeEptX0pBMjgtRWZROGNBajhiTnZIbGlEZURad2hQVWJLUFppQWN6b0p6WUxZYXJNUXRPTzVKVTJCZnUzLVV0TmN2UdIB6AFBVV95cUxNZFg3N25hZnZWYXBwdlY5TWlnTmdhWkFFQ25FTFpXNXN0M3dad1JwSVg2b05KNkhURjNLR29xblY1czdnSmFhRG5iZzdlTnU2elBnVTZFTGFxY0JLM0I3Vml0bUNXbVduUXdnZzdMSkc1Ml9yYmlBeE9VLUxTUmJiZS1DazVPbXZGUi1PbXpoNFJuWjg2YXVJMGc2RzBaLTg0YzRVdWJNZ2NERUF5X2FNSkJBZjh5ZDhkc0FHZE1rOExXYng2Rjk1amlMUG50OE41SkdRVm1KTjhDX3Q0bkZtakpGVERZMld6?oc=5" target="_blank" rel="noopener">Economia circular começa a ganhar política própria</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="pib gaúcho fica estagnado no terceiro trimestre grupo amanhã ">
-    <small>Grupo AMANHÃ · 22/12/2026, 04:52</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3l6dDl3N1ZqVS1sRkNJWG5jSkpFdGtYU09pVDZnQUE5WkxuNXZYejlsWEpjWHFSZmVHYjN2N3pGVXNwdHNMRU45UmRFeWxqWUlzcVBLSk1vN3Ixb2FJcXVhNHptM0ZqY21Vd3ZDOVpDQUdDR25nbXI1RkRvWGRCYXhn?oc=5" target="_blank" rel="noopener">PIB gaúcho fica estagnado no terceiro trimestre</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="economista vê brasil em rota de colisão e prevê crise econômica mais grave em 2027 o livre ">
-    <small>O Livre · 22/12/2026, 04:43</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWhHZGVnSzJTSXRER2N2dDNHWDZES1RHQ1pWdnBXSzVtSHJmQU8zeHJXZWVLeWdEeks5cFJtN0pmYlU4QkNyZmdVemtZOGN4OXpwSVFsSVd5Y3VFdXRUeVg5VzYyLUhsMDE1U1BXQU9hMTFKLTAxekxTWTVKbFlVZ0V1NExVT1hmbThzU21xXzJ6OXVacHJRenZKX3k2czJtbDd5WlNwdlE?oc=5" target="_blank" rel="noopener">Economista vê Brasil em rota de colisão e prevê crise econômica mais grave em 2027</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia" data-b="melhores faculdades de economia: conheça as principais do brasil quero bolsa ">
-    <small>Quero Bolsa · 22/12/2026, 04:29</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1DV1U2Si00TnFzbmlEZmJHNU5jVGVhLU9BVERudzU0Qjd1Y1N2MVNMd0ZIVzJ6dE1IQk9HVWJzRFhBSHEwWUR4ak5XYzl1N19weHBadkp4bEpjMkN5Sks3RnhjdzhHLUwzeFREejVBdnUxSFE?oc=5" target="_blank" rel="noopener">Melhores faculdades de Economia: conheça as principais do Brasil</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="coca-cola brasil: uma história feita pelos brasileiros estadão ">
-    <small>Estadão · 22/12/2026, 04:07</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDBYVFo3M1RFT1B5Nm02UDVXYUgwWjRUZEhFbGQxQ3ItaTBtQUdmbElKLWwta09oXzd5ZVJOU3JLaDFVU0FyWHAxUHJYLUYtOFZjLU1sSkg1eVhVMEF3Skc1WVUtQlo1aVY3dVVra3lYN2lSdW5yQ0pwbklldkh5ZHAyb1BiMHNxZ1ZzYVFaMnB4MlpJWVVXQlBxTmY2U0JL0gGmAUFVX3lxTE9KYVhEekdab3RnNlJmaWZDSWhIWFlKUmlfQkd2TFQyT3lCRFp2OWZENGJaT0RBMVpqWXVQellCVU5zWXNlS1JhcWwyNVZMLUVQRlFvTlZVWHB1MVkyeHdYM2JFN3RPTjZGN1Y5WVNiX1ZJbS1KWkRCNmZUWW5sOEhCYWlLS3NEVTh4eDlta0JWRl9wTWg2VkdaTEtQTk9qOUpsU281THc?oc=5" target="_blank" rel="noopener">Coca-Cola Brasil: uma história feita pelos brasileiros</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por fachin cnn brasil ">
-    <small>CNN Brasil · 22/12/2026, 03:30</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTVpyMGRzMmUzenl2YkJ5elRiTHFvSU5hNHFBNVVjbHZtTVQ5Q1NkMmFWYUtoOWJXY0hOeTFiRGhSZHdzbTV2MTR0NmNTc2hZdE1MaTdVSzU1S1JvZmRKWjJJeGZLc1FOenQ5cm9Ta1VucEdwQkhtMjNvbnV5VGZQRGQ3cTMxMmozLTRXLTEtNDV2NTNlcHJ2T1g2M1FKWncyUm80SEJPd1JrVGdmWm83SWkwWVYwc0dXYVFEQjJwSkp2WnBvb3NGRGlQaFZqUDFudmI4MTdJbDhRRnBfSURMd05EZWZrdU9MLWFpSnhwTjBpMk0w?oc=5" target="_blank" rel="noopener">Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Diabetes|Varejo" data-b="player 2: por que o varejo deve entrar no universo gamer mercado&amp;consumo ">
-    <small>Mercado&amp;Consumo · 22/12/2026, 03:03</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUERCZC1qSTFjeEVubmh5VkM4ekowY0FuYWMwUEg0bkVKU1NKY1hMdktVeHJCZW1LV0V0ME91TmFNRG9FLVMwOGJxckR4NHNkc0xYTmdoOVpMZE9DMWgyZGF4bXkwYV9PbTVEOVI3V0Y4M3dtWDRya1puTlhfS3pzTDNfRHZGdkpnVDE3RXpCYzZwODQwUFdLQzBvb3AwT2x5bFpFR2FoR2U1UdIBrwFBVV95cUxPVXgzQjBqam4yNVNYNUYyV2xMWS1aQ24wLUhXOXRyQ19oend2MVdYcGlXOGhELWlkTFp5RHBVbVI1bC1IU1ZhRF9GUUJ0R0xRdUlvWG00cGxOc1lSaDBCWDdQT1l0OHd0akY4TUhGMmNZNWFCSjllUWVCVVZON2cwc1BBb1VQYW9kUHhYaDlkTS1BaHdBbUlRUzZqMDRXYzJUZTJGMlY0R0ZiU2RaMnRN?oc=5" target="_blank" rel="noopener">Player 2: por que o varejo deve entrar no universo gamer</a></h2>
-    
-    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="usina termelétrica de uong bi: aumentando a eficiência da produção e protegendo o meio ambiente. vietnam.vn ">
-    <small>Vietnam.vn · 22/12/2026, 03:03</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhIRGxGbEs4ajJyb3FNQ1FaM2dJR3FuazBYbTJLMllhZWw1WGt0dVhVeXE0NHUxcDNrMG41VmpPWTRNNGxvM0docFBGSVJGZlNScHJpZThXaWtyU2o4VjFSNlZmQ2FVMFNGM0JKRDJFLW1wVHo5SjZoZnFKdk5OZ1E2TmR2Qmx1Y0NFdllBWTFyRWVrWWFvQjVPa3U4dw?oc=5" target="_blank" rel="noopener">Usina Termelétrica de Uong Bi: Aumentando a eficiência da produção e protegendo o meio ambiente.</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="ano da proteína? marcas levam versões proteicas a novas categorias em 2026 mercado&amp;consumo ">
-    <small>Mercado&amp;Consumo · 22/12/2026, 03:02</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNenU5MDQwSEhxNnk3ckN4eThZNHVuMUxTNW1acFlWaTd4RFltYWlTbTNTMkhqOHVwUUVXUW4waFR1Nlk0X3ZxWjN2TTZqZ3pPZ21ER2REUTAxUmI4b3FyMmxNR2xaZXl0SEhjd21ZakJvUU1wUlJNNk5tMkJFNHRLV2F0X0lDVl9lQ1pFbktkSERXUDJONklmWV9WR3Q4TFFJM2RHYnVRSkZLbUNNZGFYSU9TbUV3aHdUMVQ4d2c3QjjSAcYBQVVfeXFMT3FmLVJISVJXS2lUN3M0UTlESFhzZU9SQm0xbFJtbTFIX2J4eWJ0cy0tQzlPR0RmREZrV2NUN2tsRTRKQUVNbW1NdnpVdkFTa3d1UmFOT0NaTjBqaTFBSTA3cUJDbVJmNmtfX3IzbGhuTmN4eHB5NlVxUDVQTGhlNTRmSzBmRG4zYTdZZFVfRU9SZlN2U2d2eElnTkZxZjlvMHFZbm01dDNjbTI1ekhQaFlGSmo3VGE5dFVWS0FyLXlJZkE2Q2xB?oc=5" target="_blank" rel="noopener">Ano da proteína? Marcas levam versões proteicas a novas categorias em 2026</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="o desenvolvimento de um sistema de varejo moderno está ligado à construção de um ambiente comercial civilizado. vietnam.vn ">
-    <small>Vietnam.vn · 22/12/2026, 02:40</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONXRsQmR5LUx1bTZRN3hSa3M2QWprUS1YN0wxeFI5cFpXZmVicjE4RmF1dUlKZlU0elBWT2ZkQy1HT1E4ZTJ2YTRkbC1MdlpobWF2Y3EzczhnbWFxc3cyMVd1UXloYURhNE5lNVNkdnFmSjdza1JfMEhMOXpidFlrakEzOFlIXy05LUhBME5iZkR3WVVfaGo0WWhiMVFYN3M?oc=5" target="_blank" rel="noopener">O desenvolvimento de um sistema de varejo moderno está ligado à construção de um ambiente comercial civilizado.</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="23% das prefeituras devem fechar 2026 no vermelho, aponta pesquisa da cnm brasil 61 ">
-    <small>Brasil 61 · 22/12/2026, 02:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNHFnTUk4cFlDWXdReE40dW1hd3ZRTnBrTmZRNXRJNEl6UmpLakNLV2lZQVlkZ0t1VmlSbmI1bEZydTRIR0FXdkFFSTdzUkwwdWEzSjh6anNnOHRSWWNXbzBzYm90ZXB6YWk4dXRlVElqQUhpSXNHSTZFcHNoSDV4RzZGdUJ4ZzZVa0V1dlVTN19hNnQ1NlBIN05pa1Y0NFRLenVSbzkxbi1fQdIBrwFBVV95cUxPY3FxbzVWWUUzNmZYZnBxNS11LUg5eFk1S0J4Yk1taUl4US1KTzFuaVMweWZJRWhEcWsybXlha0pwUFhMdEpPeFdUVlBST1pZTklDcDhZSEpaazBnZk9qTFRHeURoYWtjaTNNSWM4WTNwalVCaDlKN1pQcVEzSlBaU1VzQ0kwdHdhQVdUN2p0TjZTZnFMdzNDTXh0dGdZdHdxNzRJYzd1YktWMml5bW9r?oc=5" target="_blank" rel="noopener">23% das prefeituras devem fechar 2026 no vermelho, aponta pesquisa da CNM</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="brasil projeta retorno do grau de investimento para 2036 com ajuste fiscal gazeta do povo ">
-    <small>Gazeta do Povo · 22/12/2026, 01:20</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2pka1FKWDg0am9JZzU5eUdSUTZ1dnZJVDJtOVdBSHcxczd1cVlyMXpBb3ppMW5YNG8waGV5U1NoVlBicEVSS0JwbXlHZFpyRmtwYVBSNXdVemtOSkVsb3dLSHJoYXY1bTFrYXo1MEY3NUxOWDhOZkl6M0Fad2dRYUkwMFRtZUJBX09fYTM0YjA4YmcyVUluSkZ6UHAtU0g5U2pDMjhYaHd1QkhkellvUTBkT3VMdw?oc=5" target="_blank" rel="noopener">Brasil projeta retorno do grau de investimento para 2036 com ajuste fiscal</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <div id="vz" hidden>Nenhuma notícia encontrada. Tente outra palavra ou outro assunto.</div>
 </main>
