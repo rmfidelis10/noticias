@@ -40,16 +40,22 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 27/12/2026, 02:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 27/12/2026, 05:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (12)</button><button data-t="Varejo" onclick="tema(this)">Varejo (13)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (2)</button><button data-t="Power BI" onclick="tema(this)">Power BI (2)</button><button data-t="Economia" onclick="tema(this)">Economia (30)</button><button data-t="Outros" onclick="tema(this)">Outros (66)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (13)</button><button data-t="Varejo" onclick="tema(this)">Varejo (13)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (2)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (30)</button><button data-t="Outros" onclick="tema(this)">Outros (66)</button></div>
     <div id="ct"></div>
   </div>
   
+  <article class="card" data-t="Outros" data-b="montadoras chinesas já fabricam um em cada quatro veículos emplacados no brasil o globo ">
+    <small>O GLOBO · 27/12/2026, 04:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdlRUWnNiQ2NqcmJJUDRUMENDSVRGc3ZZMV9zX05OMTNpbUhiSnJobzdFXzNGclNPMHZzMVdxZ29Bem1YdWRJVUdLX3MwaFBGcHllSW1SZGhNX1o4WTVtd2tmaFB2WHNUUWI4RzZhbnBHSklDcmpyRlVaeVVFSVkydjBEVzhzSUo3YVdYRXNjWjNyb3VYU1BTTDNpSXVteW5nemh6Z0l0TDQ3Ny1oOFlEUVlVTzB3a1ZpYzNmaVZRTmRrY1dzajhhOGRlZzFSQndncUdZM0RieWlMTXE4MnNzUdIB7wFBVV95cUxQT1RVRDJrTGlBWXpMazlrTHZ1SUczVE9TNDEtcWZsbW5EbHlxSGFjUFYxRkIwc21aQ3ZvcHYwSW83RmloQW1nbnlxTUhEeXN4NjlZYXBVOFp2NktjZV9LSl9kNEpyRDczZDFSU3BCNGFFVm5xdUJ1Uy15UTBvTllJR2x5QXZYR09VQnVlWU1FbG1JNXpKSmtCYTVQalN5NkNuelZnemJiQk0zbkJvNjFWWVFIQnc0LUVQYXlVMUlCYmlKMkxQVXJCSFZaTFRDOWRGX25wclpGWmFOVUxtYnN4amN1QnMxTS1mTE9jNnppQQ?oc=5" target="_blank" rel="noopener">Montadoras chinesas já fabricam um em cada quatro veículos emplacados no Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="brasil fica a us$ 11 bi da itália no ranking das maiores economias tv sim brasil ">
     <small>TV Sim Brasil · 27/12/2026, 01:52</small>
     <h2><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQQURZSVBud3VZbGhMNXQ5Ymp5cW1SelVzOGFfWFkzYzhFbEJvTk5TbXNlN2R1dVZGMF9EMXY2V2xMRUxlYnpZVDFIdjcycDBVNWU5em84eXFkcFFwVXlKSnZXSm1FcFRmUDlEQm9yRXVOS25PdDZKVDZzMnZrcnIxSTVabzVSUGVDVm92OWJ1ZURIMWN3RXdDRGZxOGFtcEt1ek9YZGVia1dhX2lNLWFEaWFB?oc=5" target="_blank" rel="noopener">Brasil fica a US$ 11 bi da Itália no ranking das maiores economias</a></h2>
@@ -80,15 +86,15 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="concorrência chinesa pressiona indústria nacional e será desafio para lula 4 folha de s.paulo ">
-    <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5" target="_blank" rel="noopener">Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="comércio exterior muda entre mandatos de lula, amplia vendas à china e enfrenta tarifas dos eua folha de s.paulo ">
     <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNlFRY2M2S1lVandfdFptYlBQUTFYRlZoWVJLYWlYUkVQcGVWMlF5UDQycnVTc2xVdjdoTmVLQ0tIeldMUWpmZmFUQXhGNTFvQWR6T0Z3WHd4d2pLLWJjaExQT2pka2tURWxmYmo5R0E2eXlTWndZQl9LYkZBMXdHZ3lUZ0gxalFzQXFMdkNoV1lISnBKYTBkX3paakowRTNzeWJ2WU9USWtrWGxDVUxKN3RLRlcxdTB6Y2RsR2hBN19zVXo5NkppZmpfZDU3dllXcDM0NG9zaFdrT0xuLWhF?oc=5" target="_blank" rel="noopener">Comércio exterior muda entre mandatos de Lula, amplia vendas à China e enfrenta tarifas dos EUA</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="concorrência chinesa pressiona indústria nacional e será desafio para lula 4 folha de s.paulo ">
+    <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5" target="_blank" rel="noopener">Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -97,12 +103,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNSGxIMVBCWXZoWWlKQTVBaEFzem1tM2ItemVMSi1kTzBQTWd6TWN0aFJHUEhEX0p2V3c5S2wta2NRbHZmdkg0ZmtvVXY5Z1RvdWtweGFxUk5vMTNiSWdxNFhxZ2gzRDhxYlZza2lISkN3aG1Bbnp1ajRwWHVaZXphQi1rcXZDQ1JjUDVOd0lxa1NGYzBkWTN5Slh1U2VtZGctZGpIVGtNejVuZnR1MHh4TWt4MndTSUN2enIxV00xdjFCTm5YdHBF?oc=5" target="_blank" rel="noopener">Opinião - Sylvia Colombo: Com popularidade em queda, Paz tenta mudar economia da Bolívia</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="opinião - ana paula vescovi: instituições que aprendem e ensinam folha de s.paulo ">
-    <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmwyU2VCVFA1Zmt3dzRxOVplaWYtYWZncFFkdDNhbzBMZVdvMmI5dWZNcGFieFhDQTNDRWdIVjc0V203SkFLeUtwODQ3Q1B3emw3bUlSa3pfQ0tQWWYwN2hQTTMxTHlUOXFBS1JEYlNjcWw1U3pXUmhETk52U0wxUmFZLTdsUWlHYmdwcTc3RmJRSUhkdmE3SG4zNFhRakNrV2F5d2o4WEQ?oc=5" target="_blank" rel="noopener">Opinião - Ana Paula Vescovi: Instituições que aprendem e ensinam</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="paraguai projeta crescer 5%, ante 1,7% do brasil real news ">
     <small>Real News · 26/12/2026, 21:53</small>
@@ -140,6 +140,12 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="presidente lula decide criar assessoria especial para assuntos econômicos no palácio do planalto portal vv8 ">
+    <small>Portal VV8 · 26/12/2026, 20:03</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWG1rYzRvZ2hSUlMtaEhrMmh3ZllrTWhwYWZTT1ZkNkFORWsxTURXdy11YTJqSG9zM2RGTktqREFYNTBQbFBRMGY4cjlQZ1dXWEdQNV9oMU1UQ1lBcS1NcmhJZHhFcFdINDBRT25BRUNrS0VlUGliT0ZXclBkXzI2NkVjdWlRS2VyYk5FWkcxZnpRUVdkYkZwcWh5THRocW02ZU8yVzY5NlliMDJNWFhTVUptVXBnZjdXVk92MlpwNHB5cGxpV0RGSmp6NXBtM2xq?oc=5" target="_blank" rel="noopener">Presidente Lula decide criar assessoria especial para assuntos econômicos no Palácio do Planalto</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="custo para tirar a cnh cai 61% e gera economia de r$ 8,2 bilhões em um ano d24am ">
     <small>D24AM · 26/12/2026, 20:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVBiVy04V3IzSmRlUkFuUmxlbjVrNzY0MlJoRjJqaHNsSHgzbFBKX01nODRnU21GeFBseFF3ZVJRbFpTZ05DOWdBWkVQMzFlM1Ftam1uNlBwMk85MHFEcmJuZ1JpUnJ2R2FHb0V5QTV5cFM0UTZhS0daYk1Mc2ZSMjRDNU1mZ2hfd1JyVjlOYzVTQy1hTnJvcXFnN2JQUndL?oc=5" target="_blank" rel="noopener">Custo para tirar a CNH cai 61% e gera economia de R$ 8,2 bilhões em um ano</a></h2>
@@ -170,9 +176,21 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="projeto quer retirar de circulação notas de r$ 50, r$ 100 e r$ 200 no brasil: maior passa a ser de r$ 20 jornal correio ">
+    <small>Jornal Correio · 26/12/2026, 19:13</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV3pnMURlbkluZUFZOUhadWRZWWNia3V0c3JfNDVJdnFvUHBHa21seHRsRWxqeG10UmwzZEZtZ28tRDE3dl9mQk5sUEFZUGZUTTd4UTNVc09UZlhwYWRYeVlkd192ei0xS3NzdjZvMlY1azB3aWd2TW5vV3QycFpobVNVdTVPdmtfOWF6UlNEcmVvR1piYVlqOG5XczRpT1NhVXZtMER0aHlaaDdSTzFTbzJGSnFtdG5wcG1TcV9uaXdWd3AtR19FUFR2Nk5SdVhnczJWRk44X3ZyUHlqQWNJ?oc=5" target="_blank" rel="noopener">Projeto quer retirar de circulação notas de R$ 50, R$ 100 e R$ 200 no Brasil: maior passa a ser de R$ 20</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="lula voltará ao fórum de davos após ausências correio do povo penedo ">
     <small>Correio do Povo Penedo · 26/12/2026, 19:12</small>
     <h2><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZPNFN1eFNEOWQxSHVsYlFZbnlPcXhlVmcyTXNMZ1dqc3pwRWRSQkYzUW5nRUNFMHZYZDdkM1U2UDN6QXlMVkItRlJHUjhkeXhIenc1RkU5YWFJSDNXTDBWZkY1OVI2RVRzb1pXTFItcmpXb0dtYWNCZGw5c3NOUjJmUUt3cV80Yk9iTjZDN3lIRzlWZzQ3WFRmNHM?oc=5" target="_blank" rel="noopener">Lula voltará ao Fórum de Davos após ausências</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="brasil passa dos 3 milhões de carros produzidos em 2026- recorde depois de 12 anos novo momento ">
+    <small>Novo Momento · 26/12/2026, 19:11</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOakJkUE1QSTJZLUIxU0RlQVR5Wm53bTlXajVkWFloQ1VMS0U0WDFzMl80TTBpQUN4b3dXSlI5blRRSGdzN25lWUlGMERmWENuSWRGNVlTQkxwMnl2bmVwc1VOWEpuNDhHYWtPOWs0cTRycmhNbUx5ZVdfRlRMLWprdQ?oc=5" target="_blank" rel="noopener">Brasil passa dos 3 milhões de carros produzidos em 2026- recorde depois de 12 anos</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -266,12 +284,6 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="alckmin diz que mercosul não morreu e defende fortalecimento do bloco correio do povo ">
-    <small>Correio do Povo · 26/12/2026, 16:10</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxObjdWcEswcEM0SzJkcjBwTDFXNVFjeHdZSFlfc2tYbzk3UGt2dlZsQk81dlVlRG10anRFOXY4RE1NMmU3RTJ1cVk3YVdoS3RVVlBhVmFLUDhydGtXWWpEMU5jZkxEYlVKSDRUb3RZUVpNdWYwXzhMYzdNUk1DTDlOdUtHYmFqQXg3NnBLUzlRczFVVjhVenFOdVJxRWU5V2lTc3JlUGxPMFFNbHpCT3k0V0RpVXVBZkRtNDRlcldMaFM4YXRRTTVWTVVnNDRLa2Na?oc=5" target="_blank" rel="noopener">Alckmin diz que Mercosul não morreu e defende fortalecimento do bloco</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="lula confirma presença em davos após 20 anos de ausência tribuna do paraná ">
     <small>Tribuna do Paraná · 26/12/2026, 16:07</small>
     <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXF3QjBud0RDZFN5eDU0T3NxdnNBMWJlemtlX0lsS0JhRUU0cWxwVWJ5cHhfekxRNnpjTGJWOVhhRy1QQ08ya2tLX050UG1TSk1acXkzRkNzbDBhYndudGI5R0MzRlBfM1NoQi1IbmpHc2ZBU3VqaHloWWdfT25EajdXZjd4Y0F1WHlJN1c2WkdCbjMwa050dGJ6NWtSSHNFVVhqYm5CQ2RRX0pEell3ODdtTFRaZ9IBuwFBVV95cUxNQ3FGckZNU2xhSlhGallGRGRPXy1yZlB0YXNEblI5OFFSMTU4cmU3SFBXZEd5T1MzQ1lMVFUxcEtDaTlKOGdaOXV3Z0R6Q0J1RFVMY1Q1ZkN3M2dROGdPbWFiZ0pYWHg3Z3JaaEI1eE8yRjBBQ1pGLXRzalhZb3JWdzlKSlE1d2RBY0FuRmlVTUo2bkp6bHpSOFNZakpHNzk1dE9oZ2lsTlF2NFNwWXdFSnJobmdicERzMGZn?oc=5" target="_blank" rel="noopener">Lula confirma presença em Davos após 20 anos de ausência</a></h2>
@@ -287,12 +299,6 @@
   <article class="card" data-t="Outros" data-b="lula volta ao fórum de davos após 20 anos, dias depois da posse tv sim brasil ">
     <small>TV Sim Brasil · 26/12/2026, 15:59</small>
     <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXU2d2tHd1BCY0E3dnllcWFzZ29mM3g0bXBBMVVDYXRnZ05WQVRUclU0ZlJKT0tvYm83aFNrMG1waEZnbkxYRGNtNHF0NGlacFZvbklRYURXdVIwQkEzTm5TQ3NQamtzM09EZjNQWjBzOUFMWjBXRGhEeEI1bzFwazVPZ0dhbzA3cDZNZkVfMFk5ZXN2eGlfNUpZVkhGQnFINWRhTURsdC1NbnFwcUNNS0RzN3VIQQ?oc=5" target="_blank" rel="noopener">Lula volta ao Fórum de Davos após 20 anos, dias depois da posse</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="lula anuncia participação no fórum econômico mundial em davos em janeiro portal vv8 ">
-    <small>Portal VV8 · 26/12/2026, 15:38</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVJ5WEVFaktGNkFQSmU1V1JLa1ZNbnRmTGxFSTR2bnpjb1Y0TWJHb2tMdF9LYWk5TEpHaDVwcnFtbzVOR2tmZm8zMUVXdUdTVUtPelJsNlRsVkw4STlhS1RBYzNmb1JxYXhtSGtuQ0dXc1pyNHVWMFpwNVVoZ1hsaXlpRXdvQnlOS0hzbDVkMVBWODRnb0FjTmt2cE84UUdYY1JPYVRUaE4zdWZsbmlFdQ?oc=5" target="_blank" rel="noopener">Lula anuncia participação no Fórum Econômico Mundial em Davos em janeiro</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -380,6 +386,12 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="lula anuncia que voltará ao fórum econômico mundial, em davos, após 20 anos o globo ">
+    <small>O GLOBO · 26/12/2026, 13:37</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQS3F1RFVqTWN4RW1aQmNRMDhzcC16REV5ZGxIVERaVUJ5S3NBczlTaWtGZDMybktfaC0yNFR1Zk56dHg3LURUb2tHQ3hYSDhVNW5sU2p1ZGpqUmpnQjloMmVMeUJpakVheHVNRWtvbDB0QjRYYlFScHpoVDhGTHZSOF80OVRVbWtqclBXQUQ1MDRlQ0xpdjFobjU2cFhYbVFza2lZbjhOeXhianRKRXpvS0IzblhCR2NrYTgwUjBwTWtaaEhUYWxCZVFMS2XSAdsBQVVfeXFMTWF6UWJJSXBZR0h6WkE4REtDSm5kY3o2LXJzczZ5TTNURFdPd1N0WWVLMHpST3J3Q3JtNVgtS05hbTRDcHFhSkMyMlNtOFA2Q29WWHRWaVdVdTlGaGJRMHFsMzN0V3NOM1Z3OVZ0SkVuUXVHTEk4WWc3VmxaWU1DQkxFRldnbjNDRDVGTEpFTzM5S2JMODNsSUV6UmNXS3ROaDcxd3NIRlVDTWJOVTZxM2hISWF0cm1teXBLcjU2X0s1Z044OTJPMlFtY2hvY1AtcXo1YnlvVnNlbHZR?oc=5" target="_blank" rel="noopener">Lula anuncia que voltará ao Fórum Econômico Mundial, em Davos, após 20 anos</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="incerteza econômica volta ao topo das preocupações de executivos no brasil estadão ">
     <small>Estadão · 26/12/2026, 13:32</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0wzcmpiS1o0WHVnUGNENERLNjdyUjBtVnJKSzBHQ01lSjctUnR1WUhVMDZWSUxCUE9SdUg5Rjh4MlVfNWFnVFVDbFpOdTRLX1BsZ3FQcTY2bkFRSHlkMVpNa1VqMUEtd0xKZjdfOXBmV0RKbXA4ekY0YmNwbHlzbUhROHNIblJVcFpSYlZJRUNOaTZ1LUdtclVOelNwdm1KV3ZFa3RzS1UxUVh0d3FKWnhOejBxT1ptLUZ5YkhUdU9EUWU5aXZlQ2EtdWNJM3RO?oc=5" target="_blank" rel="noopener">Incerteza econômica volta ao topo das preocupações de executivos no Brasil</a></h2>
@@ -422,17 +434,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="brasil dobra número de trabalhadores com faculdade, mas salário cai 11% desde 2012 revista oeste ">
-    <small>Revista Oeste · 26/12/2026, 12:56</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2ppZTRURlh0R2JMeEdUR1h0UVpIM0ZwNUlxdExDOW5tSDJ1SzVUTXFfeXVJeDJvaDJVWXdCX0dSNzZaYXk1M2htaWVfNmxtSjJuQ1VyeElmbW1DR3JsRzRtbkxRN2tNTUZoN0JGMHpsMzk3cmVzNjFCZUp6WXNISXhPR18tNjZXekljWWVQcEpNcjNBN0RQTXZCVmdvTmRSWlpr?oc=5" target="_blank" rel="noopener">Brasil dobra número de trabalhadores com faculdade, mas salário cai 11% desde 2012</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Economia|Varejo" data-b="fundador do epa supermercados é velado neste sábado em bh hoje em dia ">
+  <article class="card" data-t="Diabetes|Varejo" data-b="fundador do epa supermercados é velado neste sábado em bh hoje em dia ">
     <small>Hoje em Dia · 26/12/2026, 12:56</small>
     <h2><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUVIV3QxamVNUExlTDg2MmJCLWRadVV2SjlmRy1UaFZSMmFFYkkwXzN2OXRMS2FNTE56SS1UaGJCNVhnY2NnQ2REVmV0R09MTjZxdU1vdzZJS0U0clBrczRfRHBUWTlRZ09fem0zX3lGYTNYLU4zN3l6ckhxSmh3YlVNMm40LWJYT0FjdFJvMnBlZXJHUVB1LWxVem80TTFZUFlYOA?oc=5" target="_blank" rel="noopener">Fundador do EPA Supermercados é velado neste sábado em BH</a></h2>
     
-    <div class="tg"><span>Economia</span><span>Varejo</span></div>
+    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="lula: quero, no mínimo, fazer o brasil voltar a investir 21% do pib em crescimento econômico uol economia ">
     <small>UOL Economia · 26/12/2026, 12:53</small>
@@ -517,12 +523,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmtHdmhneF9ld2xFZU9kZWpma2huZGVqUVlscHZjd1kwdjFkbzMzMkFQSDFfc3FDRkdLT29jRVI1NkVMbmpPWlVickNHQndpVzRNTzNyZHgtSE4wcjU4dnVfMTh0OXhKdTlFYW1sZHczZXJSNTRxQ09TZktyQXNZdk5WU0FyZGlBWDRuSmxzdHpISzVob3c0MU9IZnp0Ri1ScEpjWHZGZ0hRUjhVeUlNYnl6VVRHYVlLcjllU3JEa0R0MHRfWHFwa1JZSlhFQXc?oc=5" target="_blank" rel="noopener">CNH do Brasil: projeto idealizado por Renan Filho gera economia de R$ 8,2 bilhões aos brasileiros</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="pf aponta contradições em defesa de paulo guedes em suposta fraude com esquema de criptomoedas brasil 247 ">
-    <small>Brasil 247 · 26/12/2026, 10:24</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQeDhfUk5ONnlRT2JQRTlFYV9EMi1zTFYwam1xTmttTlpjQ3RpOWFtSTZNSXUzRUgyMDkweDRIZ25PNDNZckZUOXZKbjNKRHV3b29RNndEZ01oNEp1YVNCb2c3NEQzdndlMk91ckVrdXlPYVdIOExJa3JId0VkNmJTV3BYbjBfU0JGdWxyNXI0bmtxODhTR3UxSkVDbndQOVdyOTlwVXdpekNPdDJ2QVBfOWt5Q3d4NjhJUkZFSE1Vcl96TUp3Q0c4?oc=5" target="_blank" rel="noopener">PF aponta contradições em defesa de Paulo Guedes em suposta fraude com esquema de criptomoedas</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="lula retorna a davos após 20 anos para defender multilateralismo portal do holanda ">
     <small>Portal do Holanda · 26/12/2026, 10:14</small>
@@ -614,12 +614,6 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="taxar big techs vai ajudar a reequilibrar as contas públicas do brasil? acesse política ">
-    <small>Acesse Política · 26/12/2026, 08:35</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNTlJlbHliMXl2UlFIQUhOYTM2U09SVkotYWdWenB4eWZZNDRSZE5iaWZRRGhzXzB5S1lRWXMzTDltcFZmSno2ZlRPTkR3Q1Biajl6MUZIX0VpUXFSazFXdF9WekR2ZkVKeUFaaGxrQnRvY3dxNEJkQXp5R25LZ19jcXNFRWdRdll5Vms3azE1MzI2Um14MFBGWTVlYkpYRlpmLTJ3Y3lqZGhmMEJMdDVfdEtlOHdKUQ?oc=5" target="_blank" rel="noopener">Taxar big techs vai ajudar a reequilibrar as contas públicas do Brasil?</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="eólicas offshore: o brasil avança na regulamentação, mas perde projetos folha pe ">
     <small>Folha PE · 26/12/2026, 08:03</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFh3Qk5UOUdacTY2WWJyMV8walRVSHVsc3ZqYjVERU9JRjlwRVZaSlJ0WlA4OVpfdlE4WGItOXBZcmRPOVZUa2VkNEJ3Y28tQUZod1JGY0JnazhJbGVnVWxQdWVHc0tMeXNGRnBHUWozYXMzV0UwcG1kampLMi1CM1U1WU1Zc1FoTjVvMWtzZ2JuWjc3WC00OUVIQV9LbVFJUzZfSUs4NXFSd3RsTEVPUzdwVThEcUNrNnd0MDU3LWUyQdIBqwFBVV95cUxOZWhNV2ZicTZXamZQV1dwWlR2V2h1Tks4bUFYNF9KaFVTUFdPMEhZV0VVSHpQNEJxdFBBMy1RSlUzeVNlYVkzSnd3b1puWWdpUHN4MmJtR0lhYXQyVVJOTzRraFY5OXFNeE9YRVJGYWJnWTBsLWd4NHJfRGdqMms3WGk4eXN4VXRmd2JiMjlNRTJDT3ViX2IwMU1ydll2RmhUczdJdFd2VXpudTg?oc=5" target="_blank" rel="noopener">Eólicas offshore: o Brasil avança na regulamentação, mas perde projetos</a></h2>
@@ -643,6 +637,12 @@
     <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQemFoU0IweTBrRjNydWN1QkFLZkV4bm0tY3J0SjJDNmpQdzlMU1g0Z0xFaTQ2OEYtNl9fR0pwcnpvT1BUYzVIR0ZMNHgxZkhMN3VCS2NLYnBsZENDeGlvcTFlXzlpa283cUxQMHJBWFBiUmJtUGFvN2N5TDBoZ2UzMGdsYVFRd0V2YUpMVURtNmNKcE5URTZfX2dvUEt1UUp3S2d0OGdPbUQ?oc=5" target="_blank" rel="noopener">Caneta de insulina do SUS acumula queixas e recebe alerta técnico da Anvisa</a></h2>
     
     <div class="tg"><span>Diabetes</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="petróleo acima de us$ 100 pressiona economia e amplia desafios para o brasil vero notícias ">
+    <small>Vero Notícias · 26/12/2026, 06:09</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUdtSllTek9QMFd3RGpCSmdwNm5ZaVhwdVQ5UUV3TkIwcVdlenZ2UVVMblFpNXYtbnJMU1RjZDk1ZzhjZkt2TS11a1k2RFlHdGFBZ19qeC1pVVRJaFg2Q0dyb3h2cXRLLXlPdzlqS3hhdk9TaXRjOFpvOGJoRzY3MmNuMkdibUFLNmhHZ2kxdjFGRWllNXM4RldvbllOYWxzZ0ZieHpDNVMtbDR5endn?oc=5" target="_blank" rel="noopener">Petróleo acima de US$ 100 pressiona economia e amplia desafios para o Brasil</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="nova equipe da fazenda reúne correntes econômicas divergentes sbt news ">
     <small>SBT News · 26/12/2026, 06:00</small>
@@ -758,17 +758,17 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="setor de livros movimenta r$ 4 bilhões em salários e reúne mais de 73 mil empregos no brasil times brasil | cnbc ">
+    <small>Times Brasil | CNBC · 25/12/2026, 17:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdnNJOWxEUkNhbXUxanpicjJZU29NZWIzT250Y0xTbzdoNldZb19kT0VHV05LNEdfT1ZyMjJzaWRneTE2TWRoUG8zZk5MdlJlaFhXR1lqandPN2dkTEdac0NCVGh0bThnTHVlMkstU292emNFTHc5a0dNVXNHSFRDX2NJSDlWbXJwSDRja2JBeHp4aWN5a0lMcmNPMjR4MkdYWnREeGxFNEdIY3hRUVczb1BrVEFncUwzN1Ywd1FwaUoxRGUyelhLMEhfYnlPTUIzWlpkTXpScGlEamlURm1B?oc=5" target="_blank" rel="noopener">Setor de livros movimenta R$ 4 bilhões em salários e reúne mais de 73 mil empregos no Brasil</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="vale abre vaga afirmativa para mulheres em controle e processo em canaã dos carajás portal canaã ">
     <small>Portal Canaã · 25/12/2026, 16:50</small>
     <h2><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2swaXFQOWlkV0hDRDIyZmU5eHlDbFB1ZW1VM3Jlem5kWHJhdUhwcUp0dWNBbHppMWdLWHRJbF8wZE5pM2htdW9pR2JpOHdEUHp1WFFtbWt6RDYxUVFYVnhQY3JIOUlPQ0tkeFVsYTRJNGNaMmlxQUI0MS1OTHdzWWIxR1c2dHM0YUtfYkVQNlpTRHJCaU1VLTRYdHNBTkUyQnI4QV9xbVB1QzU2QUtPdHQ5TXNMOGd4eTlzQUEteWRrWG0yckV3YkR3OW12dw?oc=5" target="_blank" rel="noopener">Vale abre vaga afirmativa para mulheres em Controle e Processo em Canaã dos Carajás</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Power BI" data-b="power bi, guia completo dos ficheiros csv ao relatório partilhado pasquale pillitteri ">
-    <small>Pasquale Pillitteri · 25/12/2026, 16:49</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTZUSk9YWkNOQkRvVHhxVVVvVWxrMk9FS3g5M3J2bFozbC1jQ1lWSjZGSXJ2aVdjQ1RpWmxoWFNKcnZ1U0cwQzEzN1JiWFQ3NWtNTElNRjd1a0dFXzVfQVFaeG44aTFZeVAwSUNNbktlbzV6bGs1U0h1YkpabVNJRmxfem02djcyZ0REMmczUFdFeDdFV3c?oc=5" target="_blank" rel="noopener">Power BI, guia completo dos ficheiros CSV ao relatório partilhado</a></h2>
-    
-    <div class="tg"><span>Power BI</span></div>
   </article>
   <div id="vz" hidden>Nenhuma notícia encontrada. Tente outra palavra ou outro assunto.</div>
 </main>
