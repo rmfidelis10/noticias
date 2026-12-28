@@ -40,16 +40,28 @@
 </style></head>
 <body>
 <header>
-  <div><h1>Notícias</h1><small id="upd">Atualizado em 28/12/2026, 02:00 · a cada 3 horas</small></div>
+  <div><h1>Notícias</h1><small id="upd">Atualizado em 28/12/2026, 05:00 · a cada 3 horas</small></div>
   <button id="bt" onclick="atualizar()" aria-label="Atualizar">↻</button>
 </header>
 <main>
   <div class="bar">
     <input id="q" type="search" placeholder="Buscar por assunto ou fonte…" oninput="filtra()" autocomplete="off">
-    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (10)</button><button data-t="Varejo" onclick="tema(this)">Varejo (14)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (40)</button><button data-t="Outros" onclick="tema(this)">Outros (58)</button></div>
+    <div class="chips" id="ch"><button class="on" data-t="" onclick="tema(this)">Todas (120)</button><button data-t="Diabetes" onclick="tema(this)">Diabetes (9)</button><button data-t="Varejo" onclick="tema(this)">Varejo (15)</button><button data-t="Laticínios" onclick="tema(this)">Laticínios (1)</button><button data-t="Power BI" onclick="tema(this)">Power BI (1)</button><button data-t="Economia" onclick="tema(this)">Economia (42)</button><button data-t="Outros" onclick="tema(this)">Outros (57)</button></div>
     <div id="ct"></div>
   </div>
   
+  <article class="card" data-t="Economia" data-b="lula chega ao quarto mandato com militância mobilizada e pressão na economia folha de s.paulo ">
+    <small>Folha de S.Paulo · 28/12/2026, 04:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXJobDRKSFptOEZTSy1Dbjl5bE16dVZrXzJPZXFUX3ZSS0lyaHo3dGxHdEJ0clFFQ0NSV3BFOWJPSE0tazVuM0k0UkNxNHBPRlZDN29Ka29UMklTWXVoSmpwbEZVRTlkWjFYV0k0ZjcydElobUNMS0xvX0FTa1VtUU9BcmFfdWs1b28tREM4ZVd6cklZUDlIR0FDM1NPMzBESGluZm9qRm52bGpoaDJCRXJGTGlQd2VOaGNvcDF1S3VibnI4RzBvMV9TYzBiQmZYUjRUbU9KdUkydlJ6QUdkbTI3MU1Qc1hXbGRJ?oc=5" target="_blank" rel="noopener">Lula chega ao quarto mandato com militância mobilizada e pressão na economia</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="as 20 maiores redes de supermercados faturam r$ 460,7 bi agrolink ">
+    <small>Agrolink · 28/12/2026, 02:59</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdEF5eTAtbmhUUGdvZGFYOThGYTRqUHcwckIyLUQxM2Rud1huV3RGZFNFam1nS1psdGtvcVBtZ3ZRMU1uQl9jdjZOZjREdWZ0QjE4V1BuNGJuMVg1bDRZRjBySE5veUxNT1dmM1U0MUhJbDZpYi1NYVU4Wnk3Mmp3X0EzUGI1MDd3dFg1VVlfRXNJQlFzWFZldVFieHVPbV9obDZ5bGJuTG0?oc=5" target="_blank" rel="noopener">As 20 maiores redes de supermercados faturam R$ 460,7 bi</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="o vice-secretário do comitê provincial do partido, nguyen manh hung, participou da cerimônia de inauguração e lançamento de dois projetos de energia eólica. vietnam.vn ">
     <small>Vietnam.vn · 28/12/2026, 02:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQy0wWVQ5YUYxTGlpM2E2VG1rMmRRZjhkS3dOUG91TzBsZ1pOaXVwc0JCRU9rbUtHaWZFeVhVNlVkbEVTd055Q3JKODVZb3d2V0NNMmJ4d3djZUJoUTlqU2phRmVpMDltVWNSRmRXdFBVQ1U5Zm9rRnNWQnUzWXQ1c2xFRV9TU0FlU0dHVlk0MzdvNEVjc1k4MzYtZXNrT1BnWHdQVFBLa0h3MHp1STFDTWNLSkVMcUJfSXRB?oc=5" target="_blank" rel="noopener">O vice-secretário do Comitê Provincial do Partido, Nguyen Manh Hung, participou da cerimônia de inauguração e lançamento de dois projetos de energia eólica.</a></h2>
@@ -103,12 +115,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE10R1Y0VF9IaWFNa1M3S0NlempiSmYtWWt2cWhncm14UmV5TTlSWFJsUkxZNjNKM3ZXREplNk9kVTBCNEo5eVBVTm0xT2JxRHgwcURBS1JYR0gtaXFVVUV6ZmNtdXFmd0FtRVNxV1VNUkY4SXR0RGRzSmRuYVdEdw?oc=5" target="_blank" rel="noopener">Brasil busca elevar taxa de investimento a 20% do PIB</a></h2>
     
     <div class="tg"><span>Economia</span></div>
-  </article>
-  <article class="card" data-t="Varejo" data-b="a era do clique no corredor: como os apps de diárias estão redesenhando o trabalho nos supermercados pravdapt.com ">
-    <small>pravdapt.com · 27/12/2026, 21:08</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBnazlNWGVneXJYZ0tCZEJKaFJ3M1kzSmFfN2dKVDVkSEVQNW1hQTlOdHA1R2pEYl9qWDk5Y0tUa3FtQVlCSDA4QWhIMGc2SmhjeEFUbmRCOF9CdkR6ZGZ3dl82dTVmOGpRelF0SXFwUWxJN081b1VN?oc=5" target="_blank" rel="noopener">A era do clique no corredor: como os apps de diárias estão redesenhando o trabalho nos supermercados</a></h2>
-    
-    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="brasil aumenta exportações, mas ainda enfrenta rombo de us$ 61,8 bilhões nas contas externas times brasil | cnbc ">
     <small>Times Brasil | CNBC · 27/12/2026, 20:52</small>
@@ -254,6 +260,12 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
+  <article class="card" data-t="Economia" data-b="apesar das tarifas de donald trump, das incertezas eleitorais no brasil e nos estados unidos e de sinais de desaceleração econômica global, o comércio exterior brasileiro avançou ao longo de 2026. mas juros altos e inflação persistente no mundo colocam instagram ">
+    <small>Instagram · 27/12/2026, 15:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CZk9EajVuLXZuTGdQMm9MZkt5ZWZDUk52R3FqQzRIQjdRZ2hqZzFLeE90UFRIZm03ZmxHWlFHNEFGQjNzWlZaRzc2SllDOS1JT1E?oc=5" target="_blank" rel="noopener">Apesar das tarifas de Donald Trump, das incertezas eleitorais no Brasil e nos Estados Unidos e de sinais de desaceleração econômica global, o comércio exterior brasileiro avançou ao longo de 2026. Mas juros altos e inflação persistente no mundo colocam</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
   <article class="card" data-t="Economia" data-b="cnh do brasil gera economia de r$ 8,2 bilhões em um ano vrum ">
     <small>Vrum · 27/12/2026, 15:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTV4Yms3UmlpcDZ3blFZR3JVeDlpUDk3N0FnQ1haZ1BFZkZEUWI1Y3BhZmdLYm50SVhRSDlsN2lKVDRaUTY5dzZ0ek9STmRKbEFKSGF2X24wZzVkUVRpY1duNG9ISkdjclJlVnRCcmlwMFdpWUZJOHl0Q1JZMHhRMmNPUzhOLWI0Nncwem5sWWpTc1QzTlViUlZxS0Fza1hnUTFMZ2x4eDVoSnR6?oc=5" target="_blank" rel="noopener">CNH do Brasil gera economia de R$ 8,2 bilhões em um ano</a></h2>
@@ -303,6 +315,12 @@
     <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="o que impede o brasil de elevar a taxa de investimento a 20% do pib como deseja o presidente lula? estadão ">
+    <small>Estadão · 27/12/2026, 14:06</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQekpLR0hkZ0FKWlllYTRfLU9neWR5aHltMWpWUDF5ay1DM1d3UkhMMTRuMEVFbXZRSy1PSW5hSnJMaGZUQjBmcUhnR2JmTm1lOWVPRVF5WEZwVzc3bkFzelJ0MVMwYmMzakcyOHcydk9TaHNWZTZDV3RqVTJzU0tMRndIdFYyQVBVMUE?oc=5" target="_blank" rel="noopener">O que impede o Brasil de elevar a taxa de investimento a 20% do PIB como deseja o presidente Lula?</a></h2>
+    
+    <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Economia" data-b="o que impede o brasil de elevar a taxa de investimento a 20% do pib como deseja o presidente lula? estadão ">
     <small>Estadão · 27/12/2026, 14:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdXVYN0FjbEw0b1YwMmFqcUZkcjA4LXpJWWE5WUpQcFZ3TXBzWHZuclJoaGxJZUliM0RRV2FaN21YRENYOU1lOFhUT2loeXVnM0RmMU9PbDUwbmtWZTc4OGhnVGZ6WmhaMjJ6UzZBeU5tc3NnSkxlUi1iZWFnWDDSAYQBQVVfeXFMT3hIa1JnUmdLdXRackpHU1hxNlprMVhUWEZKWGpheDcyRFRTYjU2SG9EdjRCY1BOVmJ0enNERkx6RWFTT3BiZU9DeExxNktOZkpBYVBSV2VyMGxiZ284bVRYcUZTSmFlYmVORTdib3NUUzVaSXF0NnZHaWRrc0pCM0tfdTBB?oc=5" target="_blank" rel="noopener">O que impede o Brasil de elevar a taxa de investimento a 20% do PIB como deseja o presidente Lula?</a></h2>
     
@@ -314,11 +332,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Power BI|Varejo" data-b="incêndio atinge o bh atacado e varejo em guanambi iguanambi ">
+  <article class="card" data-t="Economia|Varejo" data-b="incêndio atinge o bh atacado e varejo em guanambi iguanambi ">
     <small>iGuanambi · 27/12/2026, 13:36</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWF95SFllWnNhcFRpbXFsek9SWjczbDQybmp3d01qNzFiTlBBcHhIRWhMcXFyMnlIdldxUG5jemo2SXJ1UFJHOVh1Q2p2OWNnR21DWWtYTWdBMUF1NGhIbFNXTzVBNE8wT0o0RUY3elY1a25Rby1qS0YtMm9tc3JscWdkSi1hZXhRX0RRaDBxZHo0QVROaVVhZERGZ19SVUFnM1MxeE5GeE1PRlhHNHVTRGJnTmFlNjNhZ01j0gHAAUFVX3lxTE9Rc0RYNGphcW1qOFowcWlUTHF1dTNCcWpOaE5Od1ROaDdKWW1Sb1dUc3B1bWo3bl9wN1Y4Vm12ZldzT0JCTEIxV19FMmlER18xWjNmYndIUk5vLXdOV0lsZEFaREd3T1VmUm1XU1NmalpnT3JWUVZqRGt0enFnOWVLcXFRZ1Fkb2N2ZE9ESk8zQ0ozWHZBWWJ0bjJuOHY0eGNBQnRrZm0wQUtEeUNnOUJ0UTB4NkxUQk1RTmdOdDJPTQ?oc=5" target="_blank" rel="noopener">Incêndio atinge o BH Atacado e Varejo em Guanambi</a></h2>
     
-    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
+    <div class="tg"><span>Economia</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="bolha de ia a petróleo: 8 riscos que podem mudar o rumo da economia em 2027 bloomberg línea brasil ">
     <small>Bloomberg Línea Brasil · 27/12/2026, 13:32</small>
@@ -350,17 +368,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Varejo" data-b="trabalho por diária em supermercados tem fila de até 3 meses poder360 ">
+  <article class="card" data-t="Power BI|Varejo" data-b="trabalho por diária em supermercados tem fila de até 3 meses poder360 ">
     <small>Poder360 · 27/12/2026, 12:56</small>
     <h2><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHRUUXpwNG1fQTVsUHp0V1J6dzlsMDg3OXdDc2V4LXNwdl82bWlZMElFUXY3U2x1RU1QT016Tk1mU0hNU0taNzRSQTdwdTE2T3liUDhyNUNwM0dZNDVVVGdmM3JIdDRjbTV5bzlRSVl2Q2hTdzRFYmZOcThOUEROZXJwTGM4WV84Rzg3UTczaEdVT0FGSk1hLTcyOGNULXh2VzdXdEpCRQ?oc=5" target="_blank" rel="noopener">Trabalho por diária em supermercados tem fila de até 3 meses</a></h2>
     
-    <div class="tg"><span>Varejo</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="a viagem circular - a terra e redonda ">
-    <small>A Terra e Redonda · 27/12/2026, 12:31</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WWXZoc0k5VGpzRXhGZkt4ZmwxZWpCR0Rmd19tQ3VHWVZyU0NSVnU3eC1JcWYxVEhnZ1Z5Qko5NmxpNWNyUHlXLWZsMUE3eUFZdFR3MzRMOWdpanFm?oc=5" target="_blank" rel="noopener">A viagem circular -</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
+    <div class="tg"><span>Power BI</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Outros" data-b="b3 terá só três pregões e bancos fecham na quinta, veja a agenda econômica da semana diário da manhã ">
     <small>Diário da Manhã · 27/12/2026, 12:14</small>
@@ -428,17 +440,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="mais de um terço dos brasileiros enxerga apostas como investimento estadão ">
-    <small>Estadão · 27/12/2026, 09:13</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHNZMFgyaTBhVW44ZXhNby1TNV9lWkhlWGVNbzU4ZF9ZdTRSRXhubUtKSURZOG4ycUpzcFo4M0Uxa3BtblFZN1htczVTQkZ3eUZRVHQ3NldINGlkOWdXbGV0bUJ0VUt1TzBPdFVjc181MnRGcG0zcncxclh1VjdsQXl3OGJDTlA0UXo0ZUJlcndjVV9TV2JJbw?oc=5" target="_blank" rel="noopener">Mais de um terço dos brasileiros enxerga apostas como investimento</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="gigante de r$ 17 bilhões abre primeiro fort atacadista em são paulo exame ">
+  <article class="card" data-t="Outros" data-b="gigante de r$ 17 bilhões abre primeiro fort atacadista em são paulo exame ">
     <small>Exame · 27/12/2026, 08:47</small>
     <h2><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEw0SjRTYlNVdnV5R1hUUGJGdUhYZGpTM0IxNjlQU2FXdlJpcnN4QW54dWN1akRHaUhZLTFBalBzQUpSdU0zSTkxdnRuYjhISHg2RzgwbWtPZG9JNV92ZzJseFJjbGRnQ3JkUkp0YkM3OUpXMUo5OXU2VDBwcWdxUnNWUnZTSFNqNkRnczVuLUZpOTJIeHFjRFR3?oc=5" target="_blank" rel="noopener">Gigante de R$ 17 bilhões abre primeiro Fort Atacadista em São Paulo</a></h2>
     
-    <div class="tg"><span>Diabetes</span></div>
+    <div class="tg"><span>Outros</span></div>
   </article>
   <article class="card" data-t="Economia" data-b="além da economia, o ministro trabuco terá que administrar o “fogo amigo” correio braziliense ">
     <small>Correio Braziliense · 27/12/2026, 08:37</small>
@@ -536,15 +542,15 @@
     
     <div class="tg"><span>Economia</span></div>
   </article>
-  <article class="card" data-t="Outros" data-b="concorrência chinesa pressiona indústria nacional e será desafio para lula 4 folha de s.paulo ">
-    <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5" target="_blank" rel="noopener">Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
   <article class="card" data-t="Outros" data-b="comércio exterior muda entre mandatos de lula, amplia vendas à china e enfrenta tarifas dos eua folha de s.paulo ">
     <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
     <h2><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNlFRY2M2S1lVandfdFptYlBQUTFYRlZoWVJLYWlYUkVQcGVWMlF5UDQycnVTc2xVdjdoTmVLQ0tIeldMUWpmZmFUQXhGNTFvQWR6T0Z3WHd4d2pLLWJjaExQT2pka2tURWxmYmo5R0E2eXlTWndZQl9LYkZBMXdHZ3lUZ0gxalFzQXFMdkNoV1lISnBKYTBkX3paakowRTNzeWJ2WU9USWtrWGxDVUxKN3RLRlcxdTB6Y2RsR2hBN19zVXo5NkppZmpfZDU3dllXcDM0NG9zaFdrT0xuLWhF?oc=5" target="_blank" rel="noopener">Comércio exterior muda entre mandatos de Lula, amplia vendas à China e enfrenta tarifas dos EUA</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
+  <article class="card" data-t="Outros" data-b="concorrência chinesa pressiona indústria nacional e será desafio para lula 4 folha de s.paulo ">
+    <small>Folha de S.Paulo · 26/12/2026, 23:00</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPX01XaUg2YzZFdDJFOTFlMWU2X3JUazMwZnJtVWoybGF3SmV2R0Q4M0VRVlFBRkJtRnJZV3JoTjNxb1Y5TTRGdERBWmtHOTlra2RFS3NtdElVSkJtVTNpM3lWa3ZiZkk2T09FUU51c3VuZk02TXp6VGIxbm0xc1N2Mzd2LU12eWRvdVdwUVpjU0x2RHlJYjVId293ZGFWOGhFQlRyNlozUkpmTzJVUnV4RDZrTnJxZ19IYlMzRFhQQlhJTHotRlVB?oc=5" target="_blank" rel="noopener">Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4</a></h2>
     
     <div class="tg"><span>Outros</span></div>
   </article>
@@ -638,6 +644,12 @@
     
     <div class="tg"><span>Varejo</span></div>
   </article>
+  <article class="card" data-t="Outros" data-b="lula ironiza davos e diz que levará &quot;lições&quot; aos participantes do fórum gazeta do povo ">
+    <small>Gazeta do Povo · 26/12/2026, 15:31</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkpGSHRVUjh5U2dGMWRibTJmbU1EdjRld0FLVnJVdG55RWNKQm1RX3pZTXpnemQ4RTlQR1VsLU4xQ0E4R0FIT0NVdGhKYVl1YUZ4Szg3VmE3ajFSeGl3YUllMkp4Q2I0akFCTWNyc2xzQXMtOE1vVWhNOXpBR240YUVzSHFZMGJudlZRejVKc2dKYXJqNm1Uaw?oc=5" target="_blank" rel="noopener">Lula ironiza Davos e diz que levará &quot;lições&quot; aos participantes do fórum</a></h2>
+    
+    <div class="tg"><span>Outros</span></div>
+  </article>
   <article class="card" data-t="Outros" data-b="plataforma da petrobras em búzios atinge capacidade máxima de 180 mil barris por dia times brasil | cnbc ">
     <small>Times Brasil | CNBC · 26/12/2026, 15:30</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0cyTGhEWWFEVy1FdkRHbmVBaEtJczdBTEdVTTJVLS10QWM3M25iNFFiSzdkSXFTUUJzT2NPSlNic2htT0pla19ncFo1NDRpbmQ0U0NmNEIyMmxsWWFFc0Q0SjFwbmRDZmY3R2dNemRBemtOU0lpZHZzeXAyX3FwWjVPd2gyQ3d6WU9Dd2RUQzI5c3NoS2EwR3JubTNBdFEwYmdzN0xjN08?oc=5" target="_blank" rel="noopener">Plataforma da Petrobras em Búzios atinge capacidade máxima de 180 mil barris por dia</a></h2>
@@ -656,11 +668,11 @@
     
     <div class="tg"><span>Outros</span></div>
   </article>
-  <article class="card" data-t="Economia|Varejo" data-b="supermercados do amazonas se preparam para desafios de 2027 jornal do commercio do amazonas ">
+  <article class="card" data-t="Diabetes|Varejo" data-b="supermercados do amazonas se preparam para desafios de 2027 jornal do commercio do amazonas ">
     <small>Jornal do Commercio do Amazonas · 26/12/2026, 14:51</small>
     <h2><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1iTWJJT2FPcmdBdFRoS3RoblJzYzhnbGVhVENZZ3RPYXJvVzY0YkFFX2tLX1VrVGd2RWNhOHZHME9RUEduUmx0SGl2VG13c2pmVVowb05odUxzd2N4cnhiZVBYTlhSMFJpVkowTjFkblY1Sjgzd0tUNno4TmhhZS1uQQ?oc=5" target="_blank" rel="noopener">Supermercados do Amazonas se preparam para desafios de 2027</a></h2>
     
-    <div class="tg"><span>Economia</span><span>Varejo</span></div>
+    <div class="tg"><span>Diabetes</span><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Diabetes" data-b="lei do diabetes tipo 1 entra em vigor e garante direitos na escola e no trabalho fatos de mato grosso ">
     <small>Fatos de Mato Grosso · 26/12/2026, 14:45</small>
@@ -734,17 +746,17 @@
     
     <div class="tg"><span>Varejo</span></div>
   </article>
-  <article class="card" data-t="Economia" data-b="lula: quero, no mínimo, fazer o brasil voltar a investir 21% do pib em crescimento econômico uol economia ">
-    <small>UOL Economia · 26/12/2026, 12:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDdERms4bFVBaWZ3VDBSNmVTOVljQlRQaE9jaWtPNkZTUC1ST1NGWUpNMWVYN3hlaFMwNGZiN2V4ZVoyOF9PbTc1Z1RZQlk5dDktY0tqb1VLLWhVLWlGWHRaazU1VlIyYnlwOXcyVkM4Z3RlbFRfcHVyWmpTVTNuWUZCaWlnZFNkdzlkYm01dExLbmxxQVhSLXJ3ZmZCN0JUUDl1ejFIeFNNX1c3OVVNNmNOeU8xdnA3b0FwNGkzaGxzN191blVDbGx3SzdyU2FSOUVMLUJFYzYwYzZHYzUweWxHNFhfcFg3a1FRQ21n?oc=5" target="_blank" rel="noopener">Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento econômico</a></h2>
-    
-    <div class="tg"><span>Economia</span></div>
-  </article>
   <article class="card" data-t="Economia" data-b="lula: quero, no mínimo, fazer o brasil voltar a investir 21% do pib em crescimento infomoney ">
     <small>InfoMoney · 26/12/2026, 12:53</small>
     <h2><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnJwbzhwZEUwN0l3SUM5cFFwV2ZNYUNjYkFKMVRwQW93VmZMR1pMZDdkVU8ySkgybERIWks4Ym43NXRRN0U0MTM0LXF4UmVBY3hUSEpWVmFqQzZObWROMVpCZzhRcllYVE82M19ZMnlDYmlxVWxKM3pVdDltX1hjTFk0Q0swUEk0TV8xeEpZSjFpM3N3OWFGNGZoUmlVanlvdUU2XzhHbHF6QWdrbmFva3dmX3Jac1JE0gG-AUFVX3lxTE83QnVLa2NXUVVVQkNPZDJZTElJM0NjT2t3b3NKYjZldjVEc29fYTA4MnAzS2NILTR5V2I4WS0zTEVrRlRrMmplV0RZWTBzQnNUQWt0ZjViRkdJN0FxR2pMaHVpazN6SG9sb2hTOFA0MTIwd0NIalZXaGhPeGFvMEtNNUxDLXluV3FIbWRBSkFIWG8tWHRpUUV1RFBuWGE3WkZ5WFBlRXpvdS1TV0dVZXdLRHZlNXROWjJMbXM4N1E?oc=5" target="_blank" rel="noopener">Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento</a></h2>
     
     <div class="tg"><span>Economia</span></div>
+  </article>
+  <article class="card" data-t="Varejo" data-b="varejo do pará recua 0,3% em outubro e fica abaixo do resultado do brasil portal canaã ">
+    <small>Portal Canaã · 26/12/2026, 12:42</small>
+    <h2><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTzRteEhpdXhDQmdGT2RoR0cyYW9jTFZHZ1R2TEpoU1haQy1rSzcxRDdfd3lfOHpET09BeVFiWE01YURTdXgyV29Qa3l0VG9RYklRemE5XzMweFV1YUs4XzJRcl93TXZ2LUtaOVRtM2lBQ2sxX21DaUJZRzFBZzI3SmZSNmUxYlplSFEtTzR1b0p1bEE3ZEllNjlUUHlRbXhfQk9RSDlqZlU1MU1m?oc=5" target="_blank" rel="noopener">Varejo do Pará recua 0,3% em outubro e fica abaixo do resultado do Brasil</a></h2>
+    
+    <div class="tg"><span>Varejo</span></div>
   </article>
   <article class="card" data-t="Diabetes" data-b="lei sobre diabetes tipo 1 entra em vigor e garante direitos na escola e no trabalho relata bahia ">
     <small>Relata Bahia · 26/12/2026, 12:24</small>
@@ -757,18 +769,6 @@
     <h2><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmgwdFV2dTFNSFZYQXBBaHNsemxmbUdFa2dnWUJITTdmRi1NaW1tbm1obEkwcmMwaWh2RHowTVlvREhMdTllYkJIUENxNERYbWNzbzYxemM2bEtIb0lqVkNrcHdrTjVNY0FkTGxlSnc2bjluaFY1WlIxRC0tQmwzWERKQzhuNnE0QXVmdDQ2MzF3am0ycDVQYW5YY3Npb0VnTThjTXJsSmhtMnptenRva0xpcWpibncwdkllWkVnVQ?oc=5" target="_blank" rel="noopener">Barcos da Previdência fazem mais de 58 mil atendimentos em 2026</a></h2>
     
     <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Outros" data-b="top trade 2026: as duas executivas de trade do ano live marketing news ">
-    <small>Live Marketing News · 26/12/2026, 12:00</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUc1RGptVFRrYTd1bG9TdUVWZVBwZzB0OGQ2RVZUaUFQaDJrdTZpWkZCM25BemFZLV9rZHNqSjBXeXNXZXloR2RFVUFvYTNLN0N2ekxPM1Rqb2VjQWoySXI4aUJ6NldOMFNMalZXZGdmV2pLS1RubENiOVB3Q3dfWmdXelQ5bndFRmlmYmNZTnBzV1RQODBac2d6T0NCZkI2N2l6X1JR?oc=5" target="_blank" rel="noopener">Top Trade 2026: as duas executivas de trade do ano</a></h2>
-    
-    <div class="tg"><span>Outros</span></div>
-  </article>
-  <article class="card" data-t="Diabetes" data-b="lei do diabetes tipo 1 entra em vigor hoje direitoce ">
-    <small>direitoce · 26/12/2026, 11:53</small>
-    <h2><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5DYWVvZXRJUnFJZUVrX3lJSjNaejRueGdDb1hqQS1pOWgyQnhIeXlXa2sxLVVzUGkyZnFCNzA1SEJGMF81TTFvZmFOcVhZU1BRWHVBdzVNVFpsTnZVZzU2aVRoc3NSdzBkN3k0OTBSY3JBSFU4UjNJ?oc=5" target="_blank" rel="noopener">Lei do diabetes tipo 1 entra em vigor hoje</a></h2>
-    
-    <div class="tg"><span>Diabetes</span></div>
   </article>
   <div id="vz" hidden>Nenhuma notícia encontrada. Tente outra palavra ou outro assunto.</div>
 </main>
